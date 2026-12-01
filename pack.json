@@ -1,10 +1,10 @@
 {
   "name": "Qbox Starter Pack",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "GLDNRMZ",
   "description": "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version.",
   "packRepo": "GLDNRMZ/qbox-starter-pack",
-  "packTag": "0.1.0",
+  "packTag": "0.1.1",
   "base": {
     "repo": "Qbox-project/txAdminRecipe"
   },
@@ -93,7 +93,7 @@
     {"id": "ps-adminmenu", "repo": "Project-Sloth/ps-adminmenu", "folder": "[admin]", "replaces": "qbx_adminmenu"},
     {"id": "sd-itemspawner", "repo": "Samuels-Development/sd-itemspawner", "folder": "[admin]"},
     {"id": "ps-dispatch", "repo": "Project-Sloth/ps-dispatch", "folder": "[police]"},
-    {"id": "ps-mdt", "repo": "Project-Sloth/ps-mdt", "folder": "[police]", "sql": ["sql/qbx.sql"]},
+    {"id": "ps-mdt", "repo": "Project-Sloth/ps-mdt", "folder": "[police]", "sql": ["sql/qbx.sql"], "sqlFix": true},
     {"id": "sd-policeradar", "repo": "Samuels-Development/sd-policeradar", "folder": "[police]"},
     {"id": "sd-policetape", "repo": "Samuels-Development/sd-policetape", "folder": "[police]", "images": "images"},
     {"id": "randol_fingerprint", "repo": "Randolio/randol_fingerprint", "folder": "[police]", "images": "image"},

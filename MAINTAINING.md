@@ -31,6 +31,7 @@ Python 3.10+ and Node 18+. Run `npm install` once in `tools/`.
 | `build_configs.py` | Applies `config_patches.py` (exact search/replace edits to creators' configs). A search that no longer matches fails the build. |
 | `build_sql.py` | Builds `sql/pack.sql`. |
 | `audit.py` | Static checks: missing dependencies, unbuilt UIs, SQL never imported, items/jobs used but not defined. |
+| `test_sql.mjs` | Runs every SQL import, in recipe order, against a real MySQL/MariaDB with the same driver and settings as txAdmin. Run by `build.py --db host:port:user:password`. **Use a throwaway server**: it drops and recreates the `qbox_pack_sqltest` database. SQL written for the `mysql` command-line client (`DELIMITER`) fails here just as it does in txAdmin; mark the resource `"sqlFix": true` in `pack.json`. |
 | `check_lua.mjs` | Lua syntax check (luaparse). |
 | `facts.py`, `gen_docs.py` | Extract facts from the installed resources and generate `docs/resources/*.md`, `INDEX.md` and `CREDITS.md`. Text comes from `resource_docs.py`. |
 
@@ -38,7 +39,7 @@ Python 3.10+ and Node 18+. Run `npm install` once in `tools/`.
 
 ```bash
 python tools/resolve.py --refresh          # or --only name1,name2
-python tools/build.py ../work              # must end with "Build OK"
+python tools/build.py ../work --db 127.0.0.1:3399:root:   # must end with "Build OK"
 python tools/facts.py ../work/server
 python tools/gen_docs.py
 ```

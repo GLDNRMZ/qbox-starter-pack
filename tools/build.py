@@ -7,7 +7,8 @@
   5. install the FULL server (with overrides) from a fresh folder  tools/run_recipe.py
   6. verify: Lua syntax of every override, then the static audit   tools/check_lua.mjs, tools/audit.py
 
-Usage: python tools/build.py <work_dir>
+Usage: python tools/build.py <work_dir> [--db host:port:user:password]
+  --db runs every SQL import against a real, THROWAWAY MySQL/MariaDB server (tools/test_sql.mjs).
   <work_dir> holds the download cache and the two test servers. Re-runs reuse the cache.
 Run tools/resolve.py first when you want newer versions of the resources.
 """
@@ -63,6 +64,12 @@ def main():
     run(*PY, os.path.join(TOOLS, 'run_recipe.py'), full, '--cache', cache, '--sql-out', os.path.join(work, 'server.sql'))
     run('node', os.path.join(TOOLS, 'check_lua.mjs'), os.path.join(ROOT, 'overrides'), os.path.join(ROOT, 'pack-resources'))
     run(*PY, os.path.join(TOOLS, 'audit.py'), full, '--sql', os.path.join(work, 'server.sql'))
+    if '--db' in sys.argv:
+        # Run every SQL import against a real (throwaway!) MySQL/MariaDB server: host:port:user:password
+        db = sys.argv[sys.argv.index('--db') + 1].split(':')
+        run('node', os.path.join(TOOLS, 'test_sql.mjs'), os.path.join(work, 'server.sql'), *db)
+    else:
+        print('\n(SQL not run against a database: pass --db host:port:user:password with a throwaway server)')
     print(f'\nBuild OK. Test server: {full}')
 
 

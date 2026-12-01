@@ -17,6 +17,14 @@ OVERRIDES = os.path.join(ROOT, 'overrides')
 DOCS_RES = os.path.join(ROOT, 'docs', 'resources')
 
 
+# (JavaScript regex, literal replacement) pairs for SQL written for the mysql CLI; see `sqlFix` in pack.json
+SQL_FIXES = [
+    (r'END\s*//\s*\r?\n\s*DELIMITER\s*;', 'END;'),
+    (r'DELIMITER\s*//\s*\r?\n', ''),
+    (r'NO_AUTO_CREATE_USER,?', ''),
+]
+
+
 def q(s):
     """Quote a scalar for YAML. JSON strings are valid YAML double-quoted scalars."""
     return json.dumps(s, ensure_ascii=False)
@@ -105,7 +113,15 @@ def main():
                 else:
                     r.task('move_path', src=f'{x}/{d}', dest=f'{dest_folder}/{d}', overwrite=True)
         for sql in res.get('sql', []):
-            r.task('query_database', file=f'{dest_folder}/{rid}/{sql}')
+            sql_file = f'{dest_folder}/{rid}/{sql}'
+            if res.get('sqlFix'):
+                # The file is written for the mysql command-line client: `DELIMITER //` blocks around triggers.
+                # txAdmin sends files straight to the server, which rejects DELIMITER. The server accepts a
+                # trigger's BEGIN...END body as a normal statement, so drop DELIMITER and end with `;`.
+                # NO_AUTO_CREATE_USER is also removed: MySQL 8 no longer accepts it.
+                for search, replace in SQL_FIXES:
+                    r.task('replace_string', mode='literal', file=sql_file, search=search, replace=replace)
+            r.task('query_database', file=sql_file)
         for p in res.get('remove', []):
             r.task('remove_path', path=f'{dest_folder}/{rid}/{p}' if not res.get('flatten') else f'{dest_folder}/{p}')
 

@@ -10,6 +10,7 @@ Usage:
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -135,6 +136,15 @@ def main():
                 p = safe(out, t['file'])
                 os.makedirs(os.path.dirname(p), exist_ok=True)
                 open(p, 'a' if t.get('append') in (True, 'true') else 'w', encoding='utf8').write(t['data'])
+            elif act == 'replace_string':
+                # txAdmin: original.replace(new RegExp(search, 'g'), replace). The patterns the pack uses are
+                # plain enough that Python's re reads them the same; the replacement is taken literally.
+                files = t['file'] if isinstance(t['file'], list) else [t['file']]
+                for fp in files:
+                    p = safe(out, fp)
+                    text = open(p, encoding='utf8', newline='').read()
+                    text = re.sub(t['search'], lambda _m: t['replace'], text)
+                    open(p, 'w', encoding='utf8', newline='').write(text)
             elif act == 'connect_database':
                 pass
             elif act == 'query_database':

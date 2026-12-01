@@ -2,7 +2,7 @@
 $engine: 3
 $onesync: on
 name: "Qbox Starter Pack"
-version: "0.1.0"
+version: "0.1.1"
 author: "GLDNRMZ"
 description: "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version."
 
@@ -18,15 +18,15 @@ tasks:
     src: "./tmp/x/qbox-base/txAdminRecipe-0a12aa7c3e023b9d22264db4fb200d5183321b56"
     dest: "./tmp/qbox"
 
-  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.0)
+  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.1)
   - action: download_file
-    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.0"
+    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.1"
     path: "./tmp/dl/pack.zip"
   - action: unzip
     src: "./tmp/dl/pack.zip"
     dest: "./tmp/x/pack"
   - action: move_path
-    src: "./tmp/x/pack/qbox-starter-pack-0.1.0"
+    src: "./tmp/x/pack/qbox-starter-pack-0.1.1"
     dest: "./tmp/pack"
   - action: move_path
     src: "./tmp/pack/server/server.cfg"
@@ -959,6 +959,21 @@ tasks:
     src: "./tmp/x/ps-mdt/ps-mdt"
     dest: "./resources/[police]/ps-mdt"
     overwrite: true
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[police]/ps-mdt/sql/qbx.sql"
+    search: "END\\s*//\\s*\\r?\\n\\s*DELIMITER\\s*;"
+    replace: "END;"
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[police]/ps-mdt/sql/qbx.sql"
+    search: "DELIMITER\\s*//\\s*\\r?\\n"
+    replace: ""
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[police]/ps-mdt/sql/qbx.sql"
+    search: "NO_AUTO_CREATE_USER,?"
+    replace: ""
   - action: query_database
     file: "./resources/[police]/ps-mdt/sql/qbx.sql"
   - action: download_file
