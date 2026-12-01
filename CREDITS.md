@@ -1,0 +1,286 @@
+# Credits
+
+The Qbox Starter Pack is a recipe: it downloads every resource below from its creator's GitHub, at the version listed, when you install it. None of their code is stored in this repository. All credit for these resources goes to their creators. Please star their repositories and support them.
+
+Licenses are as found in each release. Where a creator's README sets its own terms (for example "use on your server, do not redistribute"), those terms apply. Resources marked non-commercial (CC-BY-NC) are free to use; if you sell anything on your server, read their license or ask the creator first.
+
+## [AvarianKnight](https://github.com/AvarianKnight)
+
+| Resource | License | Version |
+|---|---|---|
+| [pma-voice](https://github.com/AvarianKnight/pma-voice) | MIT | commit `6c9d96ed7a` |
+
+## [BaziForYou](https://github.com/BaziForYou)
+
+| Resource | License | Version |
+|---|---|---|
+| [MugShotBase64](https://github.com/BaziForYou/MugShotBase64) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `9fac1e8783` |
+
+## [Bob74](https://github.com/Bob74)
+
+| Resource | License | Version |
+|---|---|---|
+| [bob74_ipl](https://github.com/Bob74/bob74_ipl) | MIT | commit `037dd6c71f` |
+
+## [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio)
+
+| Resource | License | Version |
+|---|---|---|
+| [bl_bridge](https://github.com/Byte-Labs-Studio/bl_bridge) | GPL-3.0 | commit `cf425c651f` |
+| [bl_ui](https://github.com/Byte-Labs-Studio/bl_ui) | MIT | release `v2.1.0` |
+| [bl_dialog](https://github.com/Byte-Labs-Studio/bl_dialog) | MIT | release `v1.1.0` |
+| [bl_houserobbery](https://github.com/Byte-Labs-Studio/bl_houserobbery) | MIT | commit `9ddd86c39b` |
+| [bl_idcard](https://github.com/Byte-Labs-Studio/bl_idcard) | GPL-3.0 | release `v2.0.0` |
+| [bl_sprites](https://github.com/Byte-Labs-Studio/bl_sprites) | GPL-3.0 | commit `dabb5c8086` |
+| [bl_vehiclemenu](https://github.com/Byte-Labs-Studio/bl_vehiclemenu) | MIT | commit `f077e05f9c` |
+
+## [D4isDAVID](https://github.com/D4isDAVID)
+
+| Resource | License | Version |
+|---|---|---|
+| [loadscreen](https://github.com/D4isDAVID/loadscreen) | MIT | release `v2.2.1` |
+
+## [GLDNRMZ](https://github.com/GLDNRMZ)
+
+| Resource | License | Version |
+|---|---|---|
+| [gldnrmz-aidoc](https://github.com/GLDNRMZ/gldnrmz-aidoc) | Custom (use on your server; no redistribution - see README) | commit `3e486c3423` |
+| [gldnrmz-housekeeper](https://github.com/GLDNRMZ/gldnrmz-housekeeper) | Custom (use on your server; no redistribution - see README) | commit `212113582f` |
+| [gldnrmz-greenskeeper](https://github.com/GLDNRMZ/gldnrmz-greenskeeper) | GPL-3.0 | commit `8462760e9b` |
+| [gldnrmz-hostage](https://github.com/GLDNRMZ/gldnrmz-hostage) | Custom (use on your server; no redistribution - see README) | commit `34c09faf9f` |
+| [gldnrmz-dumpsters](https://github.com/GLDNRMZ/gldnrmz-dumpsters) | GPL-3.0 | commit `ac4507111d` |
+| [gldnrmz-buyers](https://github.com/GLDNRMZ/gldnrmz-buyers) | Custom (use on your server; no redistribution - see README) | commit `023bb69dab` |
+| [gldnrmz-clawmachine](https://github.com/GLDNRMZ/gldnrmz-clawmachine) | Custom (use on your server; no redistribution - see README) | commit `25a62e71a5` |
+| [gldnrmz-openables](https://github.com/GLDNRMZ/gldnrmz-openables) | Custom (use on your server; no redistribution - see README) | commit `fdb8e57fd4` |
+| [gldnrmz-elevators](https://github.com/GLDNRMZ/gldnrmz-elevators) | Custom (use on your server; no redistribution - see README) | commit `8e12f01962` |
+| [gldnrmz-smallresources](https://github.com/GLDNRMZ/gldnrmz-smallresources) | Custom (use on your server; no redistribution - see README) | commit `94cb461158` |
+
+## [iLLeniumStudios](https://github.com/iLLeniumStudios)
+
+| Resource | License | Version |
+|---|---|---|
+| [illenium-appearance](https://github.com/iLLeniumStudios/illenium-appearance) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | release `v5.7.0` |
+
+## [itschip](https://github.com/itschip)
+
+| Resource | License | Version |
+|---|---|---|
+| [screencapture](https://github.com/itschip/screencapture) | AGPL-3.0 | release `v0.17.3` |
+
+## [jimathy](https://github.com/jimathy)
+
+| Resource | License | Version |
+|---|---|---|
+| [jim_bridge](https://github.com/jimathy/jim_bridge) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | release `v2.1.09` |
+| [jim-mining](https://github.com/jimathy/jim-mining) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | release `v3.0.12` |
+| [jim-recycle](https://github.com/jimathy/jim-recycle) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | release `v3.1.0` |
+| [jim-payments](https://github.com/jimathy/jim-payments) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `d05d8626c4` |
+| [jim-chairs](https://github.com/jimathy/jim-chairs) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `62dd66491d` |
+
+## [Lorenc95](https://github.com/Lorenc95)
+
+| Resource | License | Version |
+|---|---|---|
+| [pillbox](https://github.com/Lorenc95/pillbox) | Custom (see LICENSE file) | commit `8b0f64cd64` |
+
+## [Manason](https://github.com/Manason)
+
+| Resource | License | Version |
+|---|---|---|
+| [mana_audio](https://github.com/Manason/mana_audio) | GPL-3.0 | release `v1.1.1` |
+
+## [mkafrin](https://github.com/mkafrin)
+
+| Resource | License | Version |
+|---|---|---|
+| [PolyZone](https://github.com/mkafrin/PolyZone) | MIT | release `v2.6.2` |
+
+## [overextended](https://github.com/overextended)
+
+| Resource | License | Version |
+|---|---|---|
+| [ox_lib](https://github.com/overextended/ox_lib) | LGPL-3.0 | release `v3.42.2` |
+| [oxmysql](https://github.com/overextended/oxmysql) | LGPL-3.0 | release `v2.14.4` |
+| [ox_target](https://github.com/overextended/ox_target) | MIT | release `v1.18.1` |
+| [ox_doorlock](https://github.com/overextended/ox_doorlock) | GPL-3.0 | release `v1.23.0` |
+| [ox_inventory](https://github.com/overextended/ox_inventory) | GPL-3.0 | release `v2.48.1` |
+| [ox_fuel](https://github.com/overextended/ox_fuel) | GPL-3.0 | release `v1.5.4` |
+
+## [Project-Sloth](https://github.com/Project-Sloth)
+
+| Resource | License | Version |
+|---|---|---|
+| [ps_lib](https://github.com/Project-Sloth/ps_lib) | CC-BY-NC-SA-4.0 | commit `03ef1861d3` |
+| [ps-adminmenu](https://github.com/Project-Sloth/ps-adminmenu) | CC-BY-NC-SA-4.0 | commit `5157d513e2` |
+| [ps-dispatch](https://github.com/Project-Sloth/ps-dispatch) | GPL-3.0 | commit `d488316ae7` |
+| [ps-mdt](https://github.com/Project-Sloth/ps-mdt) | CC-BY-NC-SA-4.0 | release `3.1.4` |
+
+## [qbcore-framework](https://github.com/qbcore-framework)
+
+| Resource | License | Version |
+|---|---|---|
+| [qb-interior](https://github.com/qbcore-framework/qb-interior) | GPL-3.0 | commit `0af85e0467` |
+
+## [qbox-project](https://github.com/qbox-project)
+
+| Resource | License | Version |
+|---|---|---|
+| [mm_radio](https://github.com/qbox-project/mm_radio) | GPL-3.0 | release `v0.2.1` |
+| [qbx_core](https://github.com/qbox-project/qbx_core) | GPL-3.0 | release `v1.24.1` |
+| [qbx_vehicles](https://github.com/qbox-project/qbx_vehicles) | GPL-3.0 | release `v1.4.2` |
+| [qbx_scoreboard](https://github.com/qbox-project/qbx_scoreboard) | GPL-3.0 | commit `7fe041f640` |
+| [qbx_vehiclesales](https://github.com/qbox-project/qbx_vehiclesales) | GPL-3.0 | commit `123ede5499` |
+| [qbx_vehicleshop](https://github.com/qbox-project/qbx_vehicleshop) | GPL-3.0 | commit `9502c6494c` |
+| [qbx_hud](https://github.com/qbox-project/qbx_hud) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | release `v0.1.0` |
+| [qbx_seatbelt](https://github.com/qbox-project/qbx_seatbelt) | GPL-3.0 | commit `05d4d47a23` |
+| [qbx_management](https://github.com/qbox-project/qbx_management) | GPL-3.0 | release `v1.4.0` |
+| [qbx_weed](https://github.com/qbox-project/qbx_weed) | GPL-3.0 | commit `04fe6bac0f` |
+| [qbx_lapraces](https://github.com/qbox-project/qbx_lapraces) | GPL-3.0 | commit `5b7d8339ff` |
+| [qbx_garages](https://github.com/qbox-project/qbx_garages) | GPL-3.0 | release `v1.1.4` |
+| [qbx_ambulancejob](https://github.com/qbox-project/qbx_ambulancejob) | GPL-3.0 | commit `0c2ca3c291` |
+| [qbx_medical](https://github.com/qbox-project/qbx_medical) | GPL-3.0 | commit `b5649d28c9` |
+| [qbx_radialmenu](https://github.com/qbox-project/qbx_radialmenu) | GPL-3.0 | release `v0.1.0` |
+| [qbx_police](https://github.com/qbox-project/qbx_police) | GPL-3.0 | commit `7fa438fc17` |
+| [qbx_properties](https://github.com/qbox-project/qbx_properties) | GPL-3.0 | commit `9bbdb43d1c` |
+| [qbx_vehiclekeys](https://github.com/qbox-project/qbx_vehiclekeys) | GPL-3.0 | release `v1.0.2` |
+| [qbx_mechanicjob](https://github.com/qbox-project/qbx_mechanicjob) | GPL-3.0 | commit `df4f23fcd0` |
+| [qbx_vineyard](https://github.com/qbox-project/qbx_vineyard) | GPL-3.0 | commit `8a9214b2df` |
+| [qbx_scrapyard](https://github.com/qbox-project/qbx_scrapyard) | GPL-3.0 | commit `f175d09f2c` |
+| [qbx_towjob](https://github.com/qbox-project/qbx_towjob) | GPL-3.0 | commit `b396db0229` |
+| [qbx_streetraces](https://github.com/qbox-project/qbx_streetraces) | GPL-3.0 | commit `8495bcd1db` |
+| [qbx_storerobbery](https://github.com/qbox-project/qbx_storerobbery) | GPL-3.0 | commit `9ba1cc7f76` |
+| [qbx_spawn](https://github.com/qbox-project/qbx_spawn) | GPL-3.0 | release `v0.1.1` |
+| [qbx_smallresources](https://github.com/qbox-project/qbx_smallresources) | GPL-3.0 | release `v0.2.0` |
+| [qbx_diving](https://github.com/qbox-project/qbx_diving) | GPL-3.0 | release `v1.1.1` |
+| [qbx_divegear](https://github.com/qbox-project/qbx_divegear) | GPL-3.0 | release `v1.0.1` |
+| [qbx_cityhall](https://github.com/qbox-project/qbx_cityhall) | GPL-3.0 | commit `9c1cd7aefd` |
+| [qbx_truckrobbery](https://github.com/qbox-project/qbx_truckrobbery) | GPL-3.0 | release `v1.1.1` |
+| [qbx_pawnshop](https://github.com/qbox-project/qbx_pawnshop) | GPL-3.0 | commit `7ced9287b2` |
+| [qbx_taxijob](https://github.com/qbox-project/qbx_taxijob) | GPL-3.0 | commit `f386f56bd3` |
+| [qbx_busjob](https://github.com/qbox-project/qbx_busjob) | GPL-3.0 | commit `816f1aecec` |
+| [qbx_newsjob](https://github.com/qbox-project/qbx_newsjob) | GPL-3.0 | commit `f44e101b03` |
+| [qbx_jewelery](https://github.com/qbox-project/qbx_jewelery) | GPL-3.0 | commit `1cce647d37` |
+| [qbx_bankrobbery](https://github.com/qbox-project/qbx_bankrobbery) | GPL-3.0 | commit `8335ddd216` |
+| [qbx_garbagejob](https://github.com/qbox-project/qbx_garbagejob) | GPL-3.0 | commit `0702c5dc2f` |
+| [qbx_drugs](https://github.com/qbox-project/qbx_drugs) | GPL-3.0 | commit `997e5aa208` |
+| [safecracker](https://github.com/qbox-project/safecracker) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `9252ee803f` |
+| [mhacking](https://github.com/qbox-project/mhacking) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | release `v0.2.1` |
+
+## [Qbox-project](https://github.com/Qbox-project)
+
+| Resource | License | Version |
+|---|---|---|
+| [qbx_binoculars](https://github.com/Qbox-project/qbx_binoculars) | GPL-3.0 | release `v1.1.1` |
+| [qbx_carwash](https://github.com/Qbox-project/qbx_carwash) | GPL-3.0 | commit `25193dbed7` |
+| [qbx_fireworks](https://github.com/Qbox-project/qbx_fireworks) | GPL-3.0 | release `v1.3.0` |
+| [qbx_customs](https://github.com/Qbox-project/qbx_customs) | GPL-3.0 | release `v0.1.0` |
+| [qbx_chat_theme](https://github.com/Qbox-project/qbx_chat_theme) | GPL-3.0 | commit `2be7c7a8e1` |
+
+## [QuantumMalice](https://github.com/QuantumMalice)
+
+| Resource | License | Version |
+|---|---|---|
+| [vehiclehandler](https://github.com/QuantumMalice/vehiclehandler) | GPL-3.0 | release `v1.4.7` |
+
+## [Randolio](https://github.com/Randolio)
+
+| Resource | License | Version |
+|---|---|---|
+| [randol_fingerprint](https://github.com/Randolio/randol_fingerprint) | Custom (use on your server; no redistribution - see README) | commit `dd35936646` |
+| [randol_pulsecheck](https://github.com/Randolio/randol_pulsecheck) | Custom (use on your server; no redistribution - see README) | commit `d43edff8af` |
+| [randol_grandma](https://github.com/Randolio/randol_grandma) | Custom (use on your server; no redistribution - see README) | commit `7a0dd8d033` |
+| [randol_pizzajob](https://github.com/Randolio/randol_pizzajob) | Custom (use on your server; no redistribution - see README) | commit `a1a7cc1ede` |
+| [randol_burgershot](https://github.com/Randolio/randol_burgershot) | Custom (use on your server; no redistribution - see README) | commit `7c85ab98a8` |
+| [randol_cityworker](https://github.com/Randolio/randol_cityworker) | Custom (use on your server; no redistribution - see README) | commit `63361ecc3c` |
+| [randol_newspaper](https://github.com/Randolio/randol_newspaper) | Custom (use on your server; no redistribution - see README) | commit `b5eaef0fa5` |
+| [randol_cargo](https://github.com/Randolio/randol_cargo) | Custom (use on your server; no redistribution - see README) | commit `666359c992` |
+| [randol_trucking](https://github.com/Randolio/randol_trucking) | Custom (use on your server; no redistribution - see README) | commit `09408992d9` |
+| [randol_carheist](https://github.com/Randolio/randol_carheist) | Custom (use on your server; no redistribution - see README) | commit `858842631a` |
+| [randol_subheist](https://github.com/Randolio/randol_subheist) | Custom (use on your server; no redistribution - see README) | commit `b6e39695b2` |
+| [randol_moneywash](https://github.com/Randolio/randol_moneywash) | Custom (use on your server; no redistribution - see README) | commit `2dc34d9045` |
+| [randol_pickpocket](https://github.com/Randolio/randol_pickpocket) | Custom (use on your server; no redistribution - see README) | commit `d4357ed025` |
+| [randol_vehhack](https://github.com/Randolio/randol_vehhack) | Custom (use on your server; no redistribution - see README) | commit `bcb1a3bb3d` |
+| [randol_exporting](https://github.com/Randolio/randol_exporting) | Custom (use on your server; no redistribution - see README) | commit `a32300cd4a` |
+| [randol_meth](https://github.com/Randolio/randol_meth) | Custom (use on your server; no redistribution - see README) | commit `12c6387a67` |
+| [randol_skydiving](https://github.com/Randolio/randol_skydiving) | Custom (use on your server; no redistribution - see README) | commit `859ed40257` |
+| [randol_carmeet](https://github.com/Randolio/randol_carmeet) | Custom (use on your server; no redistribution - see README) | commit `a4f88276e9` |
+| [randol_ghosthunting](https://github.com/Randolio/randol_ghosthunting) | Custom (use on your server; no redistribution - see README) | commit `db5ff35517` |
+| [randol_gscache](https://github.com/Randolio/randol_gscache) | Custom (use on your server; no redistribution - see README) | commit `20c035586a` |
+| [randol_lanterns](https://github.com/Randolio/randol_lanterns) | Custom (use on your server; no redistribution - see README) | commit `b7025c1853` |
+| [randol_tutorial](https://github.com/Randolio/randol_tutorial) | Custom (use on your server; no redistribution - see README) | commit `707d19984d` |
+| [randol_carry](https://github.com/Randolio/randol_carry) | Custom (use on your server; no redistribution - see README) | commit `56de25b0d1` |
+| [randol_knockout](https://github.com/Randolio/randol_knockout) | GPL-3.0 | commit `b6875dbdb2` |
+| [randol_combatlog](https://github.com/Randolio/randol_combatlog) | Custom (use on your server; no redistribution - see README) | commit `3eeb160ce0` |
+| [randol_notes](https://github.com/Randolio/randol_notes) | Custom (use on your server; no redistribution - see README) | commit `6a743b5117` |
+| [randol_multijob](https://github.com/Randolio/randol_multijob) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `4962ae1055` on branch `qbox` |
+
+## [Renewed-Scripts](https://github.com/Renewed-Scripts)
+
+| Resource | License | Version |
+|---|---|---|
+| [Renewed-Banking](https://github.com/Renewed-Scripts/Renewed-Banking) | CC-BY-NC-SA-4.0 | release `v2.1.4` |
+| [Renewed-Weathersync](https://github.com/Renewed-Scripts/Renewed-Weathersync) | GPL-3.0 | release `v1.1.8` |
+
+## [Samuels-Development](https://github.com/Samuels-Development)
+
+| Resource | License | Version |
+|---|---|---|
+| [sd_lib](https://github.com/Samuels-Development/sd_lib) | LGPL-3.0 | commit `a009ce95c1` |
+| [sd-interact](https://github.com/Samuels-Development/sd-interact) | GPL-3.0 | release `v1.0.2` |
+| [sd-phone](https://github.com/Samuels-Development/sd-phone) | GPL-3.0 | release `v1.1.2` |
+| [sd-phone-props](https://github.com/Samuels-Development/sd-phone-props) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `7252bdefd3` |
+| [sd-tablet](https://github.com/Samuels-Development/sd-tablet) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | release `v1.0.8` |
+| [sd-tablet-props](https://github.com/Samuels-Development/sd-tablet-props) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `c45d4baf58` |
+| [sd-itemspawner](https://github.com/Samuels-Development/sd-itemspawner) | GPL-3.0 | release `v1.0.0` |
+| [sd-policeradar](https://github.com/Samuels-Development/sd-policeradar) | GPL-3.0 | release `v3.0.3` |
+| [sd-policetape](https://github.com/Samuels-Development/sd-policetape) | GPL-3.0 | release `v1.0.2` |
+| [sd-levels](https://github.com/Samuels-Development/sd-levels) | GPL-3.0 | commit `d822c0119f` |
+| [sd-trapphone](https://github.com/Samuels-Development/sd-trapphone) | GPL-3.0 | release `v1.0.1` |
+| [sd-parceltheft](https://github.com/Samuels-Development/sd-parceltheft) | GPL-3.0 | commit `2240c033e0` |
+| [sd-3dme](https://github.com/Samuels-Development/sd-3dme) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `11f6c2756e` |
+| [sd-signs](https://github.com/Samuels-Development/sd-signs) | GPL-3.0 | release `v1.1.0` |
+| [sd-selfstorage](https://github.com/Samuels-Development/sd-selfstorage) | GPL-3.0 | commit `8d1d9d165d` |
+| [sd-gunracks](https://github.com/Samuels-Development/sd-gunracks) | GPL-3.0 | release `v1.0.0` |
+| [sd-density](https://github.com/Samuels-Development/sd-density) | GPL-3.0 | commit `3e7a5a0c70` |
+
+## [Scullyy](https://github.com/Scullyy)
+
+| Resource | License | Version |
+|---|---|---|
+| [scully_emotemenu](https://github.com/Scullyy/scully_emotemenu) | GPL-3.0 | commit `494cd18b8a` |
+
+## [snipe-scripts](https://github.com/snipe-scripts)
+
+| Resource | License | Version |
+|---|---|---|
+| [snipe-boombox](https://github.com/snipe-scripts/snipe-boombox) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `ab08fe6999` |
+| [snipe-carrental](https://github.com/snipe-scripts/snipe-carrental) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `dc4dd55308` |
+| [snipe-sitting](https://github.com/snipe-scripts/snipe-sitting) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `87c918054e` |
+
+## [TheOrderFivem](https://github.com/TheOrderFivem)
+
+| Resource | License | Version |
+|---|---|---|
+| [community_bridge](https://github.com/TheOrderFivem/community_bridge) | GPL-3.0 | release `0.13.6` |
+
+## [ultrahacx](https://github.com/ultrahacx)
+
+| Resource | License | Version |
+|---|---|---|
+| [ultra-voltlab](https://github.com/ultrahacx/ultra-voltlab) | CC-BY-NC-SA-4.0 | commit `f673755f71` |
+
+## [wasabirobby](https://github.com/wasabirobby)
+
+| Resource | License | Version |
+|---|---|---|
+| [wasabi_fishing](https://github.com/wasabirobby/wasabi_fishing) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `93081d6d23` |
+
+## [xT-Development](https://github.com/xT-Development)
+
+| Resource | License | Version |
+|---|---|---|
+| [xt-prison](https://github.com/xT-Development/xt-prison) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | release `v1.4.9` |
+
+## Item definitions
+
+The pack's `ox_inventory/data/items.lua` starts from Qbox's recipe list and adds the item definitions each creator publishes (README, item files, or their install docs), credited per section. A few items no creator publishes were written for the pack.

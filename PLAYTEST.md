@@ -1,0 +1,49 @@
+# Play-test checklist
+
+Run through this on a fresh install before each release. Note anything that fails with the **first** console error (server console and F8).
+
+## Install
+- [ ] txAdmin deploys the recipe with no failed task.
+- [ ] Server starts; no red errors in the console after startup settles. Note any warnings.
+- [ ] `bl_bridge` reports Qbox (not ox_core) on start.
+
+## New character
+- [ ] Character creation and appearance editor work; apartment selection works.
+- [ ] Spawned with `phone_black`, `id_card`, `driver_license`, water, sandwiches.
+- [ ] Using the ID card fills in name/photo and shows it to nearby players.
+- [ ] **F1** opens sd-phone. Messages and calls between two players work. (Photos only with a Fivemanage key.)
+- [ ] `/tutorial` runs and can be skipped.
+- [ ] **Z** radial menu, **F10** multijob, **Left Alt** targeting, **Tab** inventory, **F2** hotbar.
+
+## Qbox basics
+- [ ] City Hall: get an ID card / licence (goes through the `qbx_idcard` shim to bl_idcard).
+- [ ] Buy a car at the dealership, store and take it out at a garage, keys work (**L**).
+- [ ] Fuel, seatbelt (**B**), vehicle menu (**End**).
+- [ ] Bank / ATM (Renewed-Banking). jim-payments receipts cash in at a bank.
+- [ ] Item images show for items from every category (phone, mining, Burgershot, chairs, fishing, trash).
+
+## Jobs
+- [ ] Pizza, newspaper (newspaper throwable works), city worker, trucking, cargo.
+- [ ] Burgershot: `/setjob <id> burgershot 0` as admin; cook and serve.
+- [ ] Mining: buy pickaxe, mine, smelt; sell jewellery at the gldnrmz-buyers pawn shop.
+- [ ] Recycling, fishing (and the Del Perro fish buyer), housekeeper, greenskeeper.
+- [ ] Hold two jobs and switch with **F10**.
+
+## Police / EMS
+- [ ] Police: on duty, MRPD doors lock/unlock for police only, MDT (**F11**), radar, tape, fingerprint (`policetablet`), dispatch alerts arrive from robberies.
+- [ ] Police starter kit (`pdstarterbox`, give it as admin) opens for police only.
+- [ ] EMS: revive, pulse check. With no EMS on duty: `/help` brings the AI ambulance; Grandma revives.
+
+## Crime
+- [ ] Store robbery, house robbery (bl_houserobbery), parcel theft, pickpocket, meth van, car heist, money wash.
+- [ ] Dumpster diving gives loot with images; sell trash to a homeless ped.
+- [ ] Drug dealer (night) buys drugs; pawn shop buys robbery loot.
+- [ ] Trap phone, vehicle hacking, hostage.
+
+## Activities and the rest
+- [ ] Skydiving, car meet interior loads, ghost hunting camera, claw machine prizes, boombox, car rental demo station.
+- [ ] Chairs, sitting, `/me`, signs, self storage, gun racks, notes, elevators.
+- [ ] Admin: `/admin` (ps-adminmenu), sd-itemspawner.
+
+## After a restart
+- [ ] Characters, items, vehicles, doors and placed objects persist.

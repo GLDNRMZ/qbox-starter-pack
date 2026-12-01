@@ -1,0 +1,159 @@
+"""Generate recipe.yaml from pack.json + pack.lock.json.
+
+Every download goes through codeload.github.com or GitHub release assets, never api.github.com:
+txAdmin's download_github action uses the API zipball endpoint, which is limited to 60 requests
+per hour per IP. A pack this size would hit that limit part-way through the install.
+
+Usage: python tools/gen_recipe.py
+"""
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import ROOT, load_pack, load_lock, source_for, repo_name  # noqa: E402
+
+OVERRIDES = os.path.join(ROOT, 'overrides')
+DOCS_RES = os.path.join(ROOT, 'docs', 'resources')
+
+
+def q(s):
+    """Quote a scalar for YAML. JSON strings are valid YAML double-quoted scalars."""
+    return json.dumps(s, ensure_ascii=False)
+
+
+class Recipe:
+    def __init__(self):
+        self.lines = []
+
+    def comment(self, text):
+        self.lines.append('')
+        self.lines.append(f'  # {text}')
+
+    def task(self, action, **opts):
+        self.lines.append(f'  - action: {action}')
+        for k, v in opts.items():
+            if isinstance(v, bool):
+                self.lines.append(f'    {k}: {"true" if v else "false"}')
+            elif isinstance(v, (int, float)):
+                self.lines.append(f'    {k}: {v}')
+            else:
+                self.lines.append(f'    {k}: {q(v)}')
+
+
+def tag_archive_folder(repo, tag):
+    # GitHub names tag archives "<repo>-<tag without a leading v>"
+    return f"{repo_name(repo)}-{tag[1:] if tag[:1] in 'vV' and tag[1:2].isdigit() else tag}"
+
+
+def main():
+    pack, lock = load_pack(), load_lock()
+    r = Recipe()
+
+    # ---- base files: Qbox's own recipe repo (items.lua, qbox.sql, cfg files) ----
+    base_sha = lock['__base__']['commit']
+    base_repo = pack['base']['repo']
+    r.comment(f'Qbox base files ({base_repo} @ {base_sha[:10]})')
+    r.task('download_file', url=f'https://codeload.github.com/{base_repo}/zip/{base_sha}', path='./tmp/dl/qbox-base.zip')
+    r.task('unzip', src='./tmp/dl/qbox-base.zip', dest='./tmp/x/qbox-base')
+    r.task('move_path', src=f'./tmp/x/qbox-base/{repo_name(base_repo)}-{base_sha}', dest='./tmp/qbox')
+
+    # ---- this pack's own files: configs, docs, server cfgs, sql ----
+    pr, pt = pack['packRepo'], pack['packTag']
+    r.comment(f'Starter pack files ({pr} @ {pt})')
+    r.task('download_file', url=f'https://codeload.github.com/{pr}/zip/refs/tags/{pt}', path='./tmp/dl/pack.zip')
+    r.task('unzip', src='./tmp/dl/pack.zip', dest='./tmp/x/pack')
+    r.task('move_path', src=f'./tmp/x/pack/{tag_archive_folder(pr, pt)}', dest='./tmp/pack')
+
+    for f in ('server.cfg', 'permissions.cfg', 'ox.cfg', 'voice.cfg', 'misc.cfg', 'pack.cfg'):
+        r.task('move_path', src=f'./tmp/pack/server/{f}', dest=f'./{f}', overwrite=True)
+    r.task('move_path', src='./tmp/pack/server/myLogo.png', dest='./myLogo.png', overwrite=True)
+
+    r.comment('Database')
+    r.task('connect_database')
+    r.task('query_database', file='./tmp/qbox/qbox.sql')
+
+    # ---- resources ----
+    current_folder = None
+    for i, res in enumerate(pack['resources']):
+        rid, folder = res['id'], res['folder']
+        if folder != current_folder:
+            r.comment(f'{folder}')
+            current_folder = folder
+        src = source_for(res, lock[rid])
+        dl = f'./tmp/dl/{rid}.zip'
+        x = f'./tmp/x/{rid}'
+        r.task('download_file', url=src['url'], path=dl)
+        r.task('unzip', src=dl, dest=x)
+        dest_folder = f'./resources/{folder}'
+        if src['kind'] == 'commit':
+            inner = f"{x}/{src['top']}"
+            if res.get('subpath'):
+                inner += '/' + res['subpath']
+            if res.get('dest'):
+                target = f"./resources/{res['dest']}"
+            elif res.get('flatten'):
+                target = dest_folder
+            else:
+                target = f'{dest_folder}/{rid}'
+            r.task('move_path', src=inner, dest=target, overwrite=True)
+        else:
+            dirs = lock[rid]['release'].get('dirs') or [rid]
+            for d in dirs:
+                if d == '':
+                    r.task('move_path', src=x, dest=f'{dest_folder}/{rid}', overwrite=True)
+                else:
+                    r.task('move_path', src=f'{x}/{d}', dest=f'{dest_folder}/{d}', overwrite=True)
+        for sql in res.get('sql', []):
+            r.task('query_database', file=f'{dest_folder}/{rid}/{sql}')
+        for p in res.get('remove', []):
+            r.task('remove_path', path=f'{dest_folder}/{rid}/{p}' if not res.get('flatten') else f'{dest_folder}/{p}')
+
+    # ---- pack overlays: pre-tuned configs, items, jobs ----
+    r.comment('Item images: each creator ships icons for their items; Qbox images are kept when names clash')
+    for res in pack['resources']:
+        if res.get('images'):
+            r.task('copy_path', src=f"./resources/{res['folder']}/{res['id']}/{res['images']}",
+                   dest='./resources/[ox]/ox_inventory/web/images', overwrite=False)
+
+    r.comment('Pack configuration (pre-tuned config files, items, jobs, images)')
+    r.task('copy_path', src='./tmp/pack/overrides/resources', dest='./resources', overwrite=True)
+    r.task('move_path', src='./tmp/pack/pack-resources', dest='./resources/[pack]', overwrite=True)
+    r.task('copy_path', src='./tmp/qbox/myLogo.png', dest='./resources/[standalone]/loadscreen/html/assets/logo.png', overwrite=True)
+    r.task('query_database', file='./tmp/pack/sql/pack.sql')
+
+    # ---- docs ----
+    r.comment('Documentation: one PACK_README.md next to each resource, plus the guides in ./docs')
+    for res in pack['resources']:
+        if res.get('docs') is False:
+            continue
+        rid = res['id']
+        src = source_for(res, lock[rid])
+        dirs = (lock[rid]['release'].get('dirs') if src['kind'] == 'release' else None) or [rid]
+        main_dir = rid if rid in dirs or '' in dirs else dirs[-1]
+        r.task('copy_path', src=f'./tmp/pack/docs/resources/{rid}.md',
+               dest=f"./resources/{res['folder']}/{main_dir}/PACK_README.md", overwrite=True)
+    r.task('move_path', src='./tmp/pack/docs', dest='./docs', overwrite=True)
+
+    r.comment('Clean up')
+    r.task('remove_path', path='./tmp')
+
+    header = [
+        '# Generated by tools/gen_recipe.py from pack.json and pack.lock.json. Do not edit by hand.',
+        '$engine: 3',
+        '$onesync: on',
+        f'name: {q(pack["name"])}',
+        f'version: {q(pack["version"])}',
+        f'author: {q(pack["author"])}',
+        f'description: {q(pack["description"])}',
+        '',
+        'tasks:',
+    ]
+    out = '\n'.join(header + r.lines[1:]) + '\n'
+    open(os.path.join(ROOT, 'recipe.yaml'), 'w', encoding='utf8', newline='\n').write(out)
+    n = sum(1 for l in r.lines if l.startswith('  - action'))
+    print(f'recipe.yaml written: {n} tasks, {len(pack["resources"])} resources')
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,245 @@
+"""Hand-written text for each resource's PACK_README.md. gen_docs.py combines it with facts read from the
+pinned code (version, license, commands, keybinds, items, config files, dependencies).
+
+Each entry:
+  what   - what the resource does, in plain words for new server owners
+  play   - how players use it in game (list of short lines)
+  pack   - what this pack set up or changed for it (list), beyond the generated facts
+  notes  - anything an owner should know: optional keys, limits, things to set (list)
+Leave a field out when there is nothing useful to say.
+"""
+
+DOCS = {
+    # ------------------------------------------------------------------ ox
+    'ox_lib': {
+        'what': 'The shared library almost every resource in this pack is built on: menus, notifications, progress bars, input dialogs, zones and callbacks.',
+        'notes': ['Colours and language are set in `ox.cfg` (`ox:primaryColor`, `ox:locale`).',
+                  'This release also contains `cfxlua-require`, a small helper resource installed next to it in `[ox]`.'],
+    },
+    'oxmysql': {
+        'what': 'Connects the server to your MySQL/MariaDB database. Every resource that saves data goes through it.',
+        'notes': ['The connection string is written into `server.cfg` by txAdmin during setup (`mysql_connection_string`).'],
+    },
+    'ox_target': {
+        'what': 'The "third eye" interaction system. Hold the target key to see what you can interact with on peds, objects, vehicles and zones.',
+        'play': ['Hold **Left Alt** and look at something to see its options, then click one.'],
+        'notes': ['Hotkey and behaviour are set in `ox.cfg` (`ox_target:defaultHotkey`, `ox_target:toggleHotkey`).'],
+    },
+    'ox_doorlock': {
+        'what': 'Locks and unlocks doors, with access by job, item or player.',
+        'play': ['Press **E** at a door you have access to.', 'Admins: `/doorlock` opens the door editor to add new doors.'],
+        'pack': ['Mission Row PD doors are pre-installed for police (from ox_doorlock\'s own default set), alongside the heist doors Qbox adds.'],
+    },
+    'ox_inventory': {
+        'what': 'The inventory: slots, weight, item metadata, stashes, shops, drops and weapons.',
+        'play': ['**Tab** opens your inventory, **1-5** use the hotbar.'],
+        'pack': ['`data/items.lua` is the Qbox list plus every item the pack\'s resources need, using the definitions each creator publishes, grouped by resource with credit.',
+                 '`data/weapons.lua` adds the newspaper throwable for randol_newspaper.',
+                 'Item images from each resource are copied into `web/images` during install (Qbox images win on name clashes).'],
+        'notes': ['Inventory size, weight and keys are in `ox.cfg`.', 'Add your own items at the bottom of `data/items.lua`.'],
+    },
+    'ox_fuel': {
+        'what': 'Fuel for vehicles: vehicles use fuel as they drive and refuel at gas stations or with a jerry can.',
+        'play': ['Park at a pump, get out and target the pump (or press **E**) to refuel.'],
+    },
+    'qbx_invimages': {'what': 'Item images for Qbox\'s base items. Installed straight into ox_inventory\'s image folder.'},
+
+    # ------------------------------------------------------------------ voice
+    'pma-voice': {
+        'what': 'Proximity voice chat, radio channels and phone call audio.',
+        'play': ['Push-to-talk uses your FiveM voice key.', 'Press **`** (the key left of 1) to cycle whisper / normal / shout.'],
+        'notes': ['Settings are in `voice.cfg`.'],
+    },
+    'mm_radio': {
+        'what': 'A handheld radio with channels, built on pma-voice.',
+        'play': ['Use the **radio** item or press **=** to open it.', '**,** and **.** switch to the previous / next channel.'],
+        'notes': ['Channels can be locked to jobs in its config.'],
+    },
+
+    # ------------------------------------------------------------------ qbx
+    'qbx_core': {
+        'what': 'The Qbox framework core: characters, jobs, gangs, money, permissions and the qb-core compatibility bridge many pack resources rely on.',
+        'pack': ['`config/shared.lua`: new characters start with a black sd-phone, a blank ID card and driver\'s licence (bl_idcard fills them in the first time they are used), plus water and sandwiches.',
+                 '`shared/jobs.lua`: Qbox\'s jobs plus a Burgershot job for randol_burgershot.',
+                 '`server.cfg` allows 3 jobs per player for randol_multijob.'],
+        'notes': ['Starting money, character slots and spawn are in `config/server.lua` and `config/shared.lua`.',
+                  'Give yourself admin with txAdmin, or `/addpermission <id> admin`.'],
+    },
+    'qbx_vehicles': {'what': 'Stores player-owned vehicles in the database. Used by garages, the dealership and other vehicle resources.'},
+    'qbx_scoreboard': {'what': 'A scoreboard showing players online and which jobs are on duty.', 'play': ['Hold the scoreboard key (default **Home**) to view it.']},
+    'qbx_vehiclesales': {'what': 'A used-car lot where players can sell their vehicles to other players.'},
+    'qbx_vehicleshop': {'what': 'Vehicle dealerships with test drives and financing.', 'play': ['Visit the dealership blip (Premium Deluxe Motorsport and others) and target a display car.']},
+    'qbx_hud': {'what': 'The on-screen HUD: health, armour, hunger, thirst, stress, fuel and speed.', 'play': ['`/resethud` if the HUD gets stuck.']},
+    'qbx_seatbelt': {'what': 'Seatbelts and harnesses. Without one you can fly through the windscreen in a crash.', 'play': ['Press **B** in a vehicle to buckle up.']},
+    'qbx_management': {'what': 'Boss menus for jobs and gangs: hire, fire, promote and manage the society account.', 'play': ['Bosses use the boss menu at their workplace.']},
+    'qbx_weed': {'what': 'Grow weed plants from seeds, feed and harvest them.', 'play': ['Use a weed seed item where you want to plant it.']},
+    'qbx_lapraces': {'what': 'Create and run lap races with checkpoints.', 'play': ['Race creators use `/togglesetup`.']},
+    'qbx_garages': {'what': 'Public, job, gang and house garages for storing and taking out vehicles, plus impound.', 'play': ['Go to a garage blip and target the garage marker.']},
+    'qbx_ambulancejob': {'what': 'The EMS job: hospital check-in, treating and reviving players, EMS vehicles and armory.', 'play': ['Downed players can check in at Pillbox reception if no EMS are on duty.', 'EMS: `/revivep` and `/heal` near a patient.']},
+    'qbx_medical': {'what': 'Health, injuries, bleeding, last stand and death. Other resources read death state from it.', 'play': ['Admins: `/revive`, `/aheal`.']},
+    'qbx_radialmenu': {'what': 'A radial menu with quick actions (vehicle, job, emotes, etc.), shown in ox_lib\'s radial menu.', 'play': ['Press **Z** to open it.']},
+    'qbx_police': {'what': 'The police job: cuffing, escorting, searching, evidence, impound, armory and police vehicles.', 'play': ['Officers find most actions in the radial menu and via ox_target.']},
+    'qbx_properties': {'what': 'Apartments and houses. New characters choose a starting apartment.', 'notes': ['Admins/realtors create properties with `/createproperty`.']},
+    'qbx_vehiclekeys': {'what': 'Vehicle keys and locks. You need keys to drive a car; NPC cars can be hotwired or lockpicked.', 'play': ['**L** locks/unlocks, **H** hotwires.']},
+    'qbx_mechanicjob': {'what': 'The mechanic job: repair vehicle parts and set vehicle status.'},
+    'qbx_vineyard': {'what': 'A legal job picking grapes at the vineyard and making wine / grape juice.'},
+    'qbx_scrapyard': {'what': 'Scrap specific vehicles at the scrapyard for materials.'},
+    'qbx_towjob': {'what': 'The tow truck job: pick up broken-down vehicles and deliver them to the depot.', 'play': ['Tow drivers use `/tow` to hook a vehicle.']},
+    'qbx_streetraces': {'what': 'Quick street races with a buy-in.', 'play': ['`/createrace <amount>`, then `/startrace`.']},
+    'qbx_storerobbery': {'what': 'Rob store cash registers and safes. Alerts police.'},
+    'qbx_spawn': {'what': 'The spawn selector when you load a character: last location, apartment or public spawns.'},
+    'qbx_smallresources': {'what': 'Many small gameplay features: consumables, crouch (**K**), cruise control, AFK kick, no NPC dispatch, tackling, vehicle push, recoil and more.', 'notes': ['Each feature has its own folder and config.']},
+    'qbx_diving': {'what': 'Dive for coral to sell, with police alerts for illegal diving.'},
+    'qbx_divegear': {'what': 'Diving gear items that let players breathe underwater and refill tanks.'},
+    'qbx_cityhall': {'what': 'City Hall: pick up ID cards and licences and choose a legal job.', 'pack': ['ID cards issued here come from bl_idcard, through the pack\'s small `qbx_idcard` compatibility resource.']},
+    'qbx_truckrobbery': {'what': 'Rob armoured money trucks.'},
+    'qbx_pawnshop': {'what': 'Qbox\'s pawn shop: sell valuables and melt gold.', 'notes': ['gldnrmz-buyers also runs a pawn shop that buys this pack\'s loot; both can run side by side.']},
+    'qbx_taxijob': {'what': 'The taxi job: pick up NPC passengers or drive players with a meter.'},
+    'qbx_busjob': {'what': 'The bus driver job: drive a route and pick up passengers.'},
+    'qbx_newsjob': {'what': 'The Weazel News job: news camera, microphone and boom mic.', 'play': ['`/newscam`, `/newsmic`, `/newsbmic`.']},
+    'qbx_jewelery': {'what': 'Rob the Vangelico jewellery store display cases.'},
+    'qbx_bankrobbery': {'what': 'Rob Fleeca banks and Pacific Standard using hacking devices and thermite.'},
+    'qbx_garbagejob': {'what': 'The garbage collector job: drive a route and collect bags.'},
+    'qbx_drugs': {'what': 'Sell drugs to NPCs on corners and run deliveries for dealers.'},
+    'qbx_binoculars': {'what': 'Use binoculars with zoom.', 'play': ['Use the binoculars item; **Backspace** closes them.']},
+    'qbx_carwash': {'what': 'Car washes around the map.'},
+    'qbx_fireworks': {'what': 'Firework items you can place and light.'},
+    'qbx_customs': {'what': 'Vehicle customisation shops (Los Santos Customs).'},
+    'qbx_chat_theme': {'what': 'A clean theme for the chat box.'},
+
+    # ------------------------------------------------------------------ standalone
+    'bob74_ipl': {'what': 'Loads GTA Online interiors and map changes (apartments, offices, the LS Car Meet, etc.). Several resources need its interiors.'},
+    'safecracker': {'what': 'A safe-cracking minigame used by robberies.'},
+    'screencapture': {'what': 'Takes in-game screenshots for other resources (phone camera, mugshots).'},
+    'mhacking': {'what': 'A hacking minigame used by robberies.'},
+    'scully_emotemenu': {'what': 'Emotes, walk styles and expressions.', 'play': ['`/e <emote>` or open the menu from the radial menu.']},
+    'ultra-voltlab': {'what': 'A voltage-matching minigame used by robberies.'},
+    'Renewed-Banking': {'what': 'Banking: personal and job/gang accounts, transfers and transaction history at banks and ATMs.', 'play': ['Target an ATM or a bank teller.']},
+    'illenium-appearance': {'what': 'Character creation and clothing: create your look, clothing stores, barbers, tattoo shops and saved outfits.'},
+    'MugShotBase64': {'what': 'Takes mugshot images of characters for other resources.'},
+    'Renewed-Weathersync': {'what': 'Syncs weather and time for every player.', 'play': ['Admins: `/weather`, `/time`, `/freezetime`, `/blackout`.']},
+    'xt-prison': {'what': 'Prison: jail sentences, prison jobs and prison breaks.', 'play': ['Police use `/jail`.']},
+    'vehiclehandler': {'what': 'Vehicle damage handling and repair/cleaning kits.', 'play': ['Use a repair kit or cleaning kit item next to a vehicle.']},
+    'loadscreen': {'what': 'The loading screen players see while joining.', 'notes': ['Colours are set in `server.cfg`; the logo is `myLogo.png` in the server folder.']},
+    'mana_audio': {'what': 'Plays native game sounds for other resources.'},
+    'pillbox': {'what': 'The Pillbox Medical Center interior used by the EMS job.'},
+
+    # ------------------------------------------------------------------ libs
+    'community_bridge': {'what': 'A shared bridge that lets GLDNRMZ resources work on any framework. It detects Qbox, ox_inventory, ox_target and ps-dispatch on its own.'},
+    'jim_bridge': {'what': 'Jimathy\'s bridge library, required by jim-mining, jim-recycle, jim-payments and jim-chairs.',
+                   'pack': ['`pack.cfg` sets its menu, notification, progress bar, text UI and skill check to ox_lib to match the rest of Qbox.']},
+    'sd_lib': {'what': 'Samuel\'s library, required by sd-parceltheft and some other sd- resources.'},
+    'bl_bridge': {'what': 'Byte Labs\' bridge, required by bl_idcard and bl_houserobbery.',
+                  'pack': ['`pack.cfg` sets `bl:framework "qbx"` and the ox modules. Its built-in default is ox_core, so without these settings bl_ resources fail on Qbox.']},
+    'ps_lib': {'what': 'Project Sloth\'s library, required by ps-mdt.'},
+    'PolyZone': {'what': 'Zone library still used by ps-dispatch.'},
+    'qb-interior': {'what': 'Interior shells used by gldnrmz-housekeeper\'s cleaning jobs.'},
+    'bl_ui': {'what': 'Byte Labs minigames and UI pieces used by other resources (e.g. randol_meth).'},
+    'bl_dialog': {'what': 'NPC dialogue windows, used by GLDNRMZ resources.'},
+    'sd-interact': {'what': 'Floating interaction prompts drawn on objects, used by sd- resources.'},
+
+    # ------------------------------------------------------------------ phone
+    'sd-phone': {
+        'what': 'The pack\'s phone: calls, messages, mail, maps, banking, photos, social apps, garages, services, racing, games and more. It replaces Qbox\'s default npwd phone.',
+        'play': ['Press **F1** (or use a phone item) to open the phone. Players can rebind it in Settings > Key Bindings > FiveM.',
+                 'New characters start with a black phone. More colours are sold at the Digital Den phone stores.',
+                 'The Racing app unlocks with a `racing_usb` item.'],
+        'pack': ['All 164 phone items (every colour and design), the phone case and the racing USB are in items.lua, from sd-phone\'s official item list.',
+                 'Item images from `images/` are copied into ox_inventory.'],
+        'notes': ['**Camera, Photos and Voice Memos need a free Fivemanage Media token**: set `sd_fivemanage_key` in `pack.cfg` (see docs/05-optional-keys.md).',
+                  'Video calls between players on different networks need a TURN server (optional, Cloudflare\'s is free).',
+                  'Also answers to the lb-phone, qb-phone and other phone export names, so scripts written for those phones work.'],
+    },
+    'sd-phone-props': {'what': 'The in-hand phone models, one per frame colour. Required by sd-phone.'},
+    'sd-tablet': {'what': 'A tablet that shares the phone\'s apps and data, on a bigger screen (no calls).',
+                  'play': ['Use a tablet item.'], 'pack': ['The 8 tablet items are in items.lua.']},
+    'sd-tablet-props': {'what': 'The in-hand tablet models. Required by sd-tablet.'},
+
+    # ------------------------------------------------------------------ admin
+    'ps-adminmenu': {'what': 'An admin menu: players, vehicles, teleports, items, money, server tools.',
+                     'play': ['`/admin` opens it (admins only).'], 'notes': ['Replaces Qbox\'s qbx_adminmenu. txAdmin\'s in-game menu is also available.']},
+    'sd-itemspawner': {'what': 'An admin item spawner for ox_inventory: browse every item with its picture, edit metadata, save loadouts.'},
+
+    # ------------------------------------------------------------------ police
+    'ps-dispatch': {'what': 'Police and EMS dispatch: alerts for shootings, robberies, 911 calls and more, with a call list and blips.',
+                    'play': ['Civilians: `/911` and `/311` (plus `/911a` and `/311a` for anonymous).', 'Police/EMS: `/dispatch` opens the call list.'],
+                    'notes': ['Other pack resources send their alerts here automatically (through community_bridge and sd_lib).']},
+    'ps-mdt': {'what': 'The police MDT: profiles, reports, warrants, BOLOs, vehicles, evidence, cases and court.', 'play': ['Officers press **F11** to open it while on duty.']},
+    'sd-policeradar': {'what': 'A vehicle radar for police: front and rear speed, lock and plate reader.', 'play': ['`/radar` toggles it in a police vehicle.']},
+    'sd-policetape': {'what': 'Police tape that hangs realistically between points, in many styles.', 'play': ['Use the `police_tape` item to start placing.'], 'pack': ['`police_tape` item and image added.']},
+    'randol_fingerprint': {'what': 'Mobile fingerprint scanner for police to identify a person on the spot.', 'play': ['Use the `policetablet` item near a person.'], 'pack': ['`policetablet` item and image added.']},
+
+    # ------------------------------------------------------------------ ems
+    'randol_pulsecheck': {'what': 'Lets police and EMS check the pulse of a downed player to see how they are.', 'play': ['Target a downed player and choose Check Pulse.']},
+    'randol_grandma': {'what': 'Grandma, a backwoods healer who revives downed players for a fee, without needing a hospital.', 'play': ['If you are downed near Grandma\'s house, or carried there, pay her to be revived.']},
+    'gldnrmz-aidoc': {'what': 'An AI ambulance crew that drives to downed players and performs CPR when too few EMS are on duty. If they cannot reach you in time, you are taken to the nearest hospital.', 'play': ['When downed and too few EMS are on duty, type `/help`.']},
+
+    # ------------------------------------------------------------------ jobs
+    'randol_pizzajob': {'what': 'Pizza delivery: pick up pizzas and deliver them around the city for tips.', 'play': ['Go to the pizza place blip and talk to the manager to start.']},
+    'randol_burgershot': {'what': 'Work at Burgershot: cook burgers, fries and drinks and serve customers.', 'play': ['Requires the `burgershot` job (hired by the boss or set by an admin).'],
+                          'pack': ['`burgershot` job added to qbx_core (Trainee to Owner).', 'All 15 Burgershot food and ingredient items and their images added.']},
+    'randol_cityworker': {'what': 'City worker job: drive to assigned locations and fix things with your target eye.'},
+    'randol_newspaper': {'what': 'Newspaper delivery inspired by GTA Online\'s acid packages: throw papers at houses from a bike.', 'pack': ['The `WEAPON_ACIDPACKAGE` newspaper is added to ox_inventory\'s weapons.lua, as the README requires.']},
+    'randol_cargo': {'what': 'GTA Online style cargo deliveries.'},
+    'randol_trucking': {'what': 'Trucking with a queue that generates routes to businesses around the map.', 'notes': ['Replaces Qbox\'s qbx_truckerjob. The `trucker` job still exists in qbx_core.']},
+    'gldnrmz-housekeeper': {'what': 'House cleaning job: 16 routes inside house interiors, with synced props, banked wages and loot.', 'pack': ['Loot table uses a Rolex in place of an item this pack does not have.']},
+    'gldnrmz-greenskeeper': {'what': 'Greenskeeper job: grab a golf cart, clean up litter around the golf course and get paid.'},
+    'jim-mining': {'what': 'Mining, gold panning and stone washing, with smelting and jewellery crafting.', 'play': ['Buy a pickaxe or drill at the mining store, mine ore, then smelt and craft.'],
+                   'pack': ['All mining items and images added (from Jimathy\'s install docs).', 'Jewellery sells at the gldnrmz-buyers pawn shop.']},
+    'jim-recycle': {'what': 'Recycling centre job: sort recyclable materials into useful scrap.', 'notes': ['Replaces Qbox\'s qbx_recyclejob.']},
+    'wasabi_fishing': {'what': 'Skill-based fishing with bait and a rod; sell your catch to the fish buyer.', 'play': ['Buy a rod and bait, use the rod near water.'], 'pack': ['Fishing items and images added.']},
+    'sd-levels': {'what': 'A skills/levels system with its own UI that other resources can award XP to.', 'play': ['`/levels` to view your skills.']},
+
+    # ------------------------------------------------------------------ crime
+    'randol_carheist': {'what': 'High-value car heist: get the papers, steal the target vehicle and deliver it.', 'pack': ['`heist_papers` item and image added.']},
+    'randol_subheist': {'what': 'Submarine heist.'},
+    'randol_moneywash': {'what': 'Wash dirty money into clean cash at a money washer ped, with optional fees.', 'notes': ['On Qbox with ox_inventory, dirty money is the `black_money` item.']},
+    'randol_pickpocket': {'what': 'Pickpocket NPCs in certain zones of the city.'},
+    'randol_vehhack': {'what': 'Sabotage vehicles in different ways with a hacking device.', 'pack': ['`carhackdevice` item added.']},
+    'randol_exporting': {'what': 'Steal requested vehicles and export them, with a twist.'},
+    'randol_meth': {'what': 'Cook meth in a van with a skill minigame, Breaking Bad style.', 'pack': ['`acetone` and `lithium` ingredient items added (written for the pack). Meth sells to the gldnrmz-buyers drug dealer.']},
+    'sd-trapphone': {'what': 'A burner trap phone that runs a street business: corner sales, drop-offs, plugs and turf.', 'pack': ['Trap phone items and images added.']},
+    'sd-parceltheft': {'what': 'Steal parcels from porches around the city and open them for loot.', 'pack': ['Parcel loot items added (written for the pack); they sell at the gldnrmz-buyers pawn shop.']},
+    'bl_houserobbery': {'what': 'House robbery: break into houses, avoid waking the owners, and carry out furniture.', 'play': ['Press **E** to pick up housing objects.'],
+                        'pack': ['Loot items from the README plus the ones it does not list (written for the pack); they sell at the gldnrmz-buyers pawn shop.'], 'notes': ['Replaces Qbox\'s qbx_houserobbery.']},
+    'gldnrmz-hostage': {'what': 'Take players or NPCs hostage at gunpoint, with police alerts.', 'play': ['Aim at someone and use `/takehostage` (or `/th`).']},
+    'gldnrmz-dumpsters': {'what': 'Search dumpsters and bins for tiered loot, sell trash to homeless peds, and use bins as stashes.', 'play': ['Target a dumpster to search it.'],
+                          'pack': ['Trash items from the README added (converted to ox_inventory format).', 'Loot, sell and steal lists changed to items that exist in this pack.']},
+    'gldnrmz-buyers': {'what': 'NPC buyers with server-side prices: a roaming drug dealer and a pawn shop.', 'play': ['The drug dealer moves around at night; the pawn shop has a blip.'],
+                       'pack': ['Rewritten shop lists that buy what this pack produces: drugs, mining jewellery, robbery and parcel loot.', 'Meat, pill and fish buyers removed (no matching resources; wasabi_fishing has its own buyer).', 'Pawn shop society cut off (there is no pawn society account).']},
+
+    # ------------------------------------------------------------------ activities
+    'randol_skydiving': {'what': 'Solo skydiving jumps based on GTA Online\'s Junk Energy jumps, with several paid jump spots, parachute styles and smoke trails.'},
+    'randol_carmeet': {'what': 'The LS Car Meet from GTA Online, using the game\'s own interior.', 'notes': ['Uses bob74_ipl\'s car meet interior. Configs for Gabz/Kiiya MLOs are included in the resource if you add one of those maps.']},
+    'randol_ghosthunting': {'what': 'GTA Online inspired ghost hunting: photograph ghosts at night.', 'pack': ['`ghostcam` item and image added.']},
+    'randol_gscache': {'what': 'G\'s Cache collectibles from GTA Online.'},
+    'randol_lanterns': {'what': 'GTA Online inspired lantern collecting.'},
+    'gldnrmz-clawmachine': {'what': 'Claw machines with server-checked item and cash prizes.', 'pack': ['Prize pool uses items that exist in this pack (food, gift boxes, jewellery, racing USB).']},
+    'snipe-boombox': {'what': 'A placeable boombox that plays YouTube links.', 'play': ['Use the `boombox` item to place it.']},
+    'snipe-carrental': {'what': 'Vehicle rental stations.', 'play': ['Rent a vehicle at a rental station.'], 'notes': ['A demo station is created on first start. Admins add more with `/rentalcreator` (**F7**).']},
+
+    # ------------------------------------------------------------------ qol
+    'randol_tutorial': {'what': 'A guided camera tour of useful places for new players.', 'play': ['`/tutorial` starts the tour; **Backspace** skips it.']},
+    'gldnrmz-openables': {'what': 'Items that open into rewards: ammo boxes, cigarette packs, job starter kits and gift boxes.', 'play': ['Use the item from your inventory.'],
+                          'pack': ['Rewritten list of openables and rewards for this pack: ammo boxes, police and EMS starter kits, cigarette packs and gift boxes.']},
+    'gldnrmz-elevators': {'what': 'Multi-floor elevators that can be locked by job, grade, item or citizen ID.'},
+    'gldnrmz-smallresources': {'what': 'Small toggleable gameplay tweaks: `/info`, `/autowalk`, `/propfix`, leap, look-at-talker and more.', 'pack': ['Its no-helmet feature is off, because qbx_smallresources already does it.']},
+    'randol_carry': {'what': 'Carry another player.', 'play': ['`/carry` near a player.']},
+    'randol_knockout': {'what': 'Get knocked out from fist fights instead of dying.'},
+    'randol_combatlog': {'what': 'When a player disconnects, a ghost-like clone of them stays where they were for a while, so combat logging is easy to spot.'},
+    'randol_notes': {'what': 'A notepad item: write notes, tear them out and hand them to others.', 'pack': ['`notepad` and `tornnote` items and images added.']},
+    'randol_multijob': {'what': 'Hold several jobs and switch between them.', 'play': ['**F10** opens the job menu.'],
+                        'pack': ['Installed from Randolio\'s `qbox` branch (made for Qbox).', '`server.cfg` allows 3 jobs per player and keeps old jobs when taking a new one.']},
+    'jim-payments': {'what': 'Payment terminals for businesses and receipts that pay commission.', 'pack': ['`terminal` and `payticket` items added.', 'Bank cashier peds off, because Renewed-Banking already has them. Receipts still cash in at banks.']},
+    'jim-chairs': {'what': '110 portable chairs you can place and sit on.', 'pack': ['All 110 chair items and images added.']},
+    'snipe-sitting': {'what': 'Sit on chairs and benches around the map.', 'play': ['Target a seat, or `/sit`.']},
+    'sd-3dme': {'what': '3D text above your head for roleplay actions.', 'play': ['`/me`, `/do`, `/med`, `/animal`.']},
+    'sd-signs': {'what': '3D channel-letter signs you type, colour and place.'},
+    'sd-selfstorage': {'what': 'Rentable self-storage units.'},
+    'sd-gunracks': {'what': 'Placeable gun racks that hold real weapons from your inventory.', 'pack': ['All 10 gun rack items and images added.']},
+    'sd-density': {'what': 'Controls NPC and traffic density.', 'notes': ['Replaces Qbox\'s qbx_density.']},
+    'bl_idcard': {'what': 'Physical ID cards and licences with the character\'s photo, shown in hand.', 'play': ['Use your ID card item to show it to people nearby.', 'New cards fill in your details and photo the first time you use them.'],
+                  'pack': ['Replaces qbx_idcard. A small pack resource named `qbx_idcard` forwards Qbox\'s calls (City Hall) to bl_idcard.', 'Items and images added; its database tables are imported.']},
+    'bl_sprites': {'what': 'Smooth on-screen indicators for interaction points.'},
+    'bl_vehiclemenu': {'what': 'A vehicle menu for doors, windows, seats and engine.', 'play': ['**End** or `/vehiclemenu` in a vehicle.']},
+}

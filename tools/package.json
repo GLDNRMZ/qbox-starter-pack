@@ -1,0 +1,10 @@
+{
+  "name": "qbox-starter-pack-tools",
+  "private": true,
+  "type": "module",
+  "description": "Dev tooling only: parses recipe.yaml with the same YAML library txAdmin uses.",
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "luaparse": "^0.3.1"
+  }
+}

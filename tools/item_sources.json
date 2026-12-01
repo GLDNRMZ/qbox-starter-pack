@@ -1,0 +1,92 @@
+{
+  "sd-phone": {
+    "credit": "Samuels-Development/sd-phone (GPL-3.0). From https://docs.samueldev.shop/resources/phone/installation",
+    "files": ["https://docs.samueldev.shop/configs/sd-phone-items-ox.lua"]
+  },
+  "sd-tablet": {
+    "credit": "Samuels-Development/sd-tablet. From https://docs.samueldev.shop/resources/tablet/installation",
+    "files": ["https://docs.samueldev.shop/resources/tablet/installation.md"]
+  },
+  "sd-policetape": {
+    "credit": "Samuels-Development/sd-policetape (GPL-3.0), README",
+    "files": ["[police]/sd-policetape/README.md"]
+  },
+  "randol_fingerprint": {
+    "credit": "Randolio/randol_fingerprint, README",
+    "files": ["[police]/randol_fingerprint/README.md"]
+  },
+  "jim-mining": {
+    "credit": "jimathy/jim-mining. From https://jixelpatterns.gitbook.io/docs/free-assets/jim-mining/installation",
+    "files": ["https://jixelpatterns.gitbook.io/docs/free-assets/jim-mining/installation.md"]
+  },
+  "jim-recycle": {
+    "credit": "jimathy/jim-recycle. From https://jixelpatterns.gitbook.io/docs/free-assets/jim-recycle/installation",
+    "files": ["https://jixelpatterns.gitbook.io/docs/free-assets/jim-recycle/installation.md"]
+  },
+  "wasabi_fishing": {
+    "credit": "wasabirobby/wasabi_fishing, Inventory_Items/QBCore/ox_inventory.txt",
+    "files": ["[jobs]/wasabi_fishing/Inventory_Items/QBCore/ox_inventory.txt"]
+  },
+  "randol_burgershot": {
+    "credit": "Randolio/randol_burgershot, README",
+    "files": ["[jobs]/randol_burgershot/README.md"]
+  },
+  "randol_newspaper": {
+    "credit": "Randolio/randol_newspaper, README (goes in weapons.lua, not items.lua)",
+    "target": "weapons",
+    "files": ["[jobs]/randol_newspaper/README.md"]
+  },
+  "randol_carheist": {
+    "credit": "Randolio/randol_carheist, README",
+    "files": ["[crime]/randol_carheist/README.md"]
+  },
+  "randol_vehhack": {
+    "credit": "Randolio/randol_vehhack, README",
+    "files": ["[crime]/randol_vehhack/README.md"]
+  },
+  "sd-trapphone": {
+    "credit": "Samuels-Development/sd-trapphone (GPL-3.0), items.md",
+    "files": ["[crime]/sd-trapphone/items.md"]
+  },
+  "sd-parceltheft": {
+    "credit": "Samuels-Development/sd-parceltheft (GPL-3.0), readme",
+    "files": ["[crime]/sd-parceltheft/readme.md"]
+  },
+  "bl_houserobbery": {
+    "credit": "Byte-Labs-Studio/bl_houserobbery (MIT), README",
+    "files": ["[crime]/bl_houserobbery/README.md"]
+  },
+  "gldnrmz-dumpsters": {
+    "credit": "GLDNRMZ/gldnrmz-dumpsters, README (qb-core format, converted to ox_inventory by the build)",
+    "format": "qb",
+    "files": ["[crime]/gldnrmz-dumpsters/README.md"]
+  },
+  "randol_ghosthunting": {
+    "credit": "Randolio/randol_ghosthunting, README",
+    "files": ["[activities]/randol_ghosthunting/README.md"]
+  },
+  "randol_notes": {
+    "credit": "Randolio/randol_notes, README",
+    "files": ["[qol]/randol_notes/README.md"]
+  },
+  "jim-payments": {
+    "credit": "jimathy/jim-payments. From https://jixelpatterns.gitbook.io/docs/free-assets/jim-payments/installation",
+    "files": ["https://jixelpatterns.gitbook.io/docs/free-assets/jim-payments/installation.md"]
+  },
+  "jim-chairs": {
+    "credit": "jimathy/jim-chairs. From https://jixelpatterns.gitbook.io/docs/free-assets/jim-chairs/installation",
+    "files": ["https://jixelpatterns.gitbook.io/docs/free-assets/jim-chairs/installation.md"]
+  },
+  "sd-gunracks": {
+    "credit": "Samuels-Development/sd-gunracks (GPL-3.0), items.md",
+    "files": ["[qol]/sd-gunracks/items.md"]
+  },
+  "bl_idcard": {
+    "credit": "Byte-Labs-Studio/bl_idcard (GPL-3.0), readme",
+    "files": ["[qol]/bl_idcard/readme.md"]
+  },
+  "vehiclehandler": {
+    "credit": "QuantumMalice/vehiclehandler, README",
+    "files": ["[standalone]/vehiclehandler/README.md"]
+  }
+}

@@ -1,0 +1,1313 @@
+{
+  "MugShotBase64": {
+    "repo": "BaziForYou/MugShotBase64",
+    "branch": "main",
+    "commit": "9fac1e8783f447666710a6518d4adef08f9cf300",
+    "release": null
+  },
+  "PolyZone": {
+    "repo": "mkafrin/PolyZone",
+    "branch": "master",
+    "commit": "0f9003080706d61ff29b9b3db5332d407632d4df",
+    "release": {
+      "tag": "v2.6.2",
+      "assets": [
+        "PolyZone.zip"
+      ],
+      "dirs": [
+        ""
+      ]
+    }
+  },
+  "Renewed-Banking": {
+    "repo": "Renewed-Scripts/Renewed-Banking",
+    "branch": "main",
+    "commit": "e4c3c63fdec03a6e40a964c11a6d1908f05baec3",
+    "release": {
+      "tag": "v2.1.4",
+      "assets": [
+        "Renewed-Banking.zip"
+      ],
+      "dirs": [
+        "Renewed-Banking"
+      ]
+    }
+  },
+  "Renewed-Weathersync": {
+    "repo": "Renewed-Scripts/Renewed-Weathersync",
+    "branch": "main",
+    "commit": "d36bf7ca1e95a1facef38e354de67dfcd4db2496",
+    "release": {
+      "tag": "v1.1.8",
+      "assets": [
+        "Renewed-Weathersync.zip"
+      ],
+      "dirs": [
+        "Renewed-Weathersync"
+      ]
+    }
+  },
+  "__base__": {
+    "repo": "Qbox-project/txAdminRecipe",
+    "branch": "main",
+    "commit": "0a12aa7c3e023b9d22264db4fb200d5183321b56",
+    "release": null
+  },
+  "bl_bridge": {
+    "repo": "Byte-Labs-Studio/bl_bridge",
+    "branch": "main",
+    "commit": "cf425c651ff4a6cbfe232f004d017a9c4231f700",
+    "release": null
+  },
+  "bl_dialog": {
+    "repo": "Byte-Labs-Studio/bl_dialog",
+    "branch": "main",
+    "commit": "fd33ea5e2cabb742cab3a8f746d237c1af271447",
+    "release": {
+      "tag": "v1.1.0",
+      "assets": [
+        "bl_dialog.zip"
+      ],
+      "dirs": [
+        ""
+      ]
+    }
+  },
+  "bl_houserobbery": {
+    "repo": "Byte-Labs-Studio/bl_houserobbery",
+    "branch": "main",
+    "commit": "9ddd86c39b610d5addcf9877f4078eaab74b7920",
+    "release": null
+  },
+  "bl_idcard": {
+    "repo": "Byte-Labs-Studio/bl_idcard",
+    "branch": "main",
+    "commit": "915b43e07f6bd4d0c10c86708ec2e5ecfea7b752",
+    "release": {
+      "tag": "v2.0.0",
+      "assets": [
+        "bl_idcard.zip"
+      ],
+      "dirs": [
+        "bl_idcard"
+      ]
+    }
+  },
+  "bl_sprites": {
+    "repo": "Byte-Labs-Studio/bl_sprites",
+    "branch": "main",
+    "commit": "dabb5c80866fc7fd92474cd2606c3246a1b5ea44",
+    "release": {
+      "tag": "v1.0.0",
+      "assets": []
+    }
+  },
+  "bl_ui": {
+    "repo": "Byte-Labs-Studio/bl_ui",
+    "branch": "main",
+    "commit": "0f7b449afa58f7eef9846c455e484c16ce79945f",
+    "release": {
+      "tag": "v2.1.0",
+      "assets": [
+        "bl_ui.zip"
+      ],
+      "dirs": [
+        "bl_ui"
+      ]
+    }
+  },
+  "bl_vehiclemenu": {
+    "repo": "Byte-Labs-Studio/bl_vehiclemenu",
+    "branch": "main",
+    "commit": "f077e05f9c4a53764c68411da95053c1df7843b0",
+    "release": null
+  },
+  "bob74_ipl": {
+    "repo": "Bob74/bob74_ipl",
+    "branch": "master",
+    "commit": "037dd6c71f6894be771e9343008223d7a3305d79",
+    "release": {
+      "tag": "2.7.1",
+      "assets": []
+    }
+  },
+  "cfx-server-data": {
+    "repo": "citizenfx/cfx-server-data",
+    "branch": "master",
+    "commit": "c6afa3909c763e3327ed76825e78453286c99f05",
+    "release": null
+  },
+  "community_bridge": {
+    "repo": "TheOrderFivem/community_bridge",
+    "branch": "main",
+    "commit": "8accf38f974067c89e20d1abe816c004ea826dda",
+    "release": {
+      "tag": "0.13.6",
+      "assets": [
+        "community_bridge.zip"
+      ],
+      "dirs": [
+        "community_bridge"
+      ]
+    }
+  },
+  "gldnrmz-aidoc": {
+    "repo": "GLDNRMZ/gldnrmz-aidoc",
+    "branch": "main",
+    "commit": "3e486c3423066dfd90b3512061668a196d50bfb7",
+    "release": null
+  },
+  "gldnrmz-buyers": {
+    "repo": "GLDNRMZ/gldnrmz-buyers",
+    "branch": "main",
+    "commit": "023bb69dabadcca740bbb55b93b30bcbc4e8a4ef",
+    "release": null
+  },
+  "gldnrmz-clawmachine": {
+    "repo": "GLDNRMZ/gldnrmz-clawmachine",
+    "branch": "main",
+    "commit": "25a62e71a58ab82cd7cedd3b95021a9229283dcd",
+    "release": null
+  },
+  "gldnrmz-dumpsters": {
+    "repo": "GLDNRMZ/gldnrmz-dumpsters",
+    "branch": "main",
+    "commit": "ac4507111da9b3f26eb485f8f70fe09953cfe582",
+    "release": null
+  },
+  "gldnrmz-elevators": {
+    "repo": "GLDNRMZ/gldnrmz-elevators",
+    "branch": "main",
+    "commit": "8e12f0196227ded4096a1f04086d3260f66f547d",
+    "release": null
+  },
+  "gldnrmz-greenskeeper": {
+    "repo": "GLDNRMZ/gldnrmz-greenskeeper",
+    "branch": "main",
+    "commit": "8462760e9bc66ea7dff84968959952e0e23f11f4",
+    "release": null
+  },
+  "gldnrmz-hostage": {
+    "repo": "GLDNRMZ/gldnrmz-hostage",
+    "branch": "main",
+    "commit": "34c09faf9fcbc08818cb922c2d0a2bd1cdbb26ad",
+    "release": null
+  },
+  "gldnrmz-housekeeper": {
+    "repo": "GLDNRMZ/gldnrmz-housekeeper",
+    "branch": "main",
+    "commit": "212113582f870e3b7d63c46e31f07f64f63e8ecc",
+    "release": null
+  },
+  "gldnrmz-openables": {
+    "repo": "GLDNRMZ/gldnrmz-openables",
+    "branch": "main",
+    "commit": "fdb8e57fd4187623c23b4255aa1db3ef826e5e64",
+    "release": null
+  },
+  "gldnrmz-smallresources": {
+    "repo": "GLDNRMZ/gldnrmz-smallresources",
+    "branch": "main",
+    "commit": "94cb461158ef9fcb8333f4369298cd2710609165",
+    "release": null
+  },
+  "illenium-appearance": {
+    "repo": "iLLeniumStudios/illenium-appearance",
+    "branch": "main",
+    "commit": "1b003ec169b15f145d519438ba7c6454bf746f27",
+    "release": {
+      "tag": "v5.7.0",
+      "assets": [
+        "illenium-appearance.zip"
+      ],
+      "dirs": [
+        "illenium-appearance"
+      ]
+    }
+  },
+  "jim-chairs": {
+    "repo": "jimathy/jim-chairs",
+    "branch": "main",
+    "commit": "62dd66491d9427628b8e674911d57b8c2cba2c15",
+    "release": {
+      "tag": "v2.0.02",
+      "assets": []
+    }
+  },
+  "jim-mining": {
+    "repo": "jimathy/jim-mining",
+    "branch": "main",
+    "commit": "ac033d200aa620cf6191ac84f3d33546d5094cb8",
+    "release": {
+      "tag": "v3.0.12",
+      "assets": [
+        "jim-mining-3.0.12.zip"
+      ],
+      "dirs": [
+        "jim-mining"
+      ]
+    }
+  },
+  "jim-payments": {
+    "repo": "jimathy/jim-payments",
+    "branch": "main",
+    "commit": "d05d8626c45360bcc0f6b55cc810bba6e45f29ed",
+    "release": {
+      "tag": "v3.0.05",
+      "assets": []
+    }
+  },
+  "jim-recycle": {
+    "repo": "jimathy/jim-recycle",
+    "branch": "main",
+    "commit": "118df45c2a8e58ba16913dd0b64fb9164c14faf4",
+    "release": {
+      "tag": "v3.1.0",
+      "assets": [
+        "jim-recycle-3.1.0.zip"
+      ],
+      "dirs": [
+        "jim-recycle"
+      ]
+    }
+  },
+  "jim_bridge": {
+    "repo": "jimathy/jim_bridge",
+    "branch": "main",
+    "commit": "40eed38dc231c93927ae6acfa09ef0113ae1d4d7",
+    "release": {
+      "tag": "v2.1.09",
+      "assets": [
+        "jim_bridge-2.1.09.zip"
+      ],
+      "dirs": [
+        "jim_bridge"
+      ]
+    }
+  },
+  "loadscreen": {
+    "repo": "D4isDAVID/loadscreen",
+    "branch": "main",
+    "commit": "6247c4d0c6b8c3b31639f7d9e0cb1d1fe3e24068",
+    "release": {
+      "tag": "v2.2.1",
+      "assets": [
+        "loadscreen.zip"
+      ],
+      "dirs": [
+        "loadscreen"
+      ]
+    }
+  },
+  "mana_audio": {
+    "repo": "Manason/mana_audio",
+    "branch": "main",
+    "commit": "afa2f48e66fc47eb879d116b1414cd0ddd77d314",
+    "release": {
+      "tag": "v1.1.1",
+      "assets": [
+        "mana_audio.zip"
+      ],
+      "dirs": [
+        "mana_audio"
+      ]
+    }
+  },
+  "mhacking": {
+    "repo": "qbox-project/mhacking",
+    "branch": "main",
+    "commit": "3b7013a1063a5acce7f3a19b66fcd8451d007223",
+    "release": {
+      "tag": "v0.2.1",
+      "assets": [
+        "mhacking.zip"
+      ],
+      "dirs": [
+        ""
+      ]
+    }
+  },
+  "mm_radio": {
+    "repo": "qbox-project/mm_radio",
+    "branch": "main",
+    "commit": "a78f350d8925a46eedd91550f8d42f96721067dc",
+    "release": {
+      "tag": "v0.2.1",
+      "assets": [
+        "mm_radio.zip"
+      ],
+      "dirs": [
+        "mm_radio"
+      ]
+    }
+  },
+  "ox_doorlock": {
+    "repo": "overextended/ox_doorlock",
+    "branch": "main",
+    "commit": "553e85d9dd2999b6e4ecebc96ce9d76acf0b12af",
+    "release": {
+      "tag": "v1.23.0",
+      "assets": [
+        "ox_doorlock.zip"
+      ],
+      "dirs": [
+        "ox_doorlock"
+      ]
+    }
+  },
+  "ox_fuel": {
+    "repo": "overextended/ox_fuel",
+    "branch": "main",
+    "commit": "84f93ba2a3e24a663514c65cb9b3965c703ffed1",
+    "release": {
+      "tag": "v1.5.4",
+      "assets": [
+        "ox_fuel.zip"
+      ],
+      "dirs": [
+        "ox_fuel"
+      ]
+    }
+  },
+  "ox_inventory": {
+    "repo": "overextended/ox_inventory",
+    "branch": "main",
+    "commit": "ca61e6d8c535f579cbb9a2bf567b4ea8697a7550",
+    "release": {
+      "tag": "v2.48.1",
+      "assets": [
+        "ox_inventory.zip"
+      ],
+      "dirs": [
+        "ox_inventory"
+      ]
+    }
+  },
+  "ox_lib": {
+    "repo": "overextended/ox_lib",
+    "branch": "main",
+    "commit": "4e4d1fd4a268ed0207a5726facb9d5525c1578a5",
+    "release": {
+      "tag": "v3.42.2",
+      "assets": [
+        "ox_lib.zip"
+      ],
+      "dirs": [
+        "cfxlua-require",
+        "ox_lib"
+      ]
+    }
+  },
+  "ox_target": {
+    "repo": "overextended/ox_target",
+    "branch": "main",
+    "commit": "bf03d52c09cb5f677ac063531740fddcb51ca7cf",
+    "release": {
+      "tag": "v1.18.1",
+      "assets": [
+        "ox_target.zip"
+      ],
+      "dirs": [
+        "ox_target"
+      ]
+    }
+  },
+  "oxmysql": {
+    "repo": "overextended/oxmysql",
+    "branch": "main",
+    "commit": "78f7df41d6563e43727c34a70f222862074784db",
+    "release": {
+      "tag": "v2.14.4",
+      "assets": [
+        "oxmysql.zip"
+      ],
+      "dirs": [
+        "oxmysql"
+      ]
+    }
+  },
+  "pillbox": {
+    "repo": "Lorenc95/pillbox",
+    "branch": "main",
+    "commit": "8b0f64cd64e86d1d0f4d48f96d74b8a74724a1fd",
+    "release": null
+  },
+  "pma-voice": {
+    "repo": "AvarianKnight/pma-voice",
+    "branch": "main",
+    "commit": "6c9d96ed7a02e30912f1a0ce92629bf9afbbca8c",
+    "release": {
+      "tag": "v6.6.2",
+      "assets": []
+    }
+  },
+  "ps-adminmenu": {
+    "repo": "Project-Sloth/ps-adminmenu",
+    "branch": "main",
+    "commit": "5157d513e2cd22e6d04305643aaa806106db6523",
+    "release": {
+      "tag": "1.2.1",
+      "assets": []
+    }
+  },
+  "ps-dispatch": {
+    "repo": "Project-Sloth/ps-dispatch",
+    "branch": "main",
+    "commit": "d488316ae7f579740c93f8bd873fc552a48a7038",
+    "release": {
+      "tag": "3.0.0",
+      "assets": []
+    }
+  },
+  "ps-mdt": {
+    "repo": "Project-Sloth/ps-mdt",
+    "branch": "main",
+    "commit": "0be47ae0b76c9af8e0bf5dc9c4dc369b1587e476",
+    "release": {
+      "tag": "3.1.4",
+      "assets": [
+        "ps-mdt-3.1.4.zip"
+      ],
+      "dirs": [
+        "ps-mdt"
+      ]
+    }
+  },
+  "ps_lib": {
+    "repo": "Project-Sloth/ps_lib",
+    "branch": "main",
+    "commit": "03ef1861d34a977b4374b4cf20bbaa806e154833",
+    "release": {
+      "tag": "1.0.0",
+      "assets": []
+    }
+  },
+  "qb-interior": {
+    "repo": "qbcore-framework/qb-interior",
+    "branch": "main",
+    "commit": "0af85e04673eeee832dd607b8972fe02e9795e72",
+    "release": null
+  },
+  "qbx_ambulancejob": {
+    "repo": "qbox-project/qbx_ambulancejob",
+    "branch": "main",
+    "commit": "0c2ca3c291300f2d171049742dcf515df6b01415",
+    "release": null
+  },
+  "qbx_bankrobbery": {
+    "repo": "qbox-project/qbx_bankrobbery",
+    "branch": "main",
+    "commit": "8335ddd216f0317f4bf759e2c6589a430a94e5d7",
+    "release": null
+  },
+  "qbx_binoculars": {
+    "repo": "Qbox-project/qbx_binoculars",
+    "branch": "main",
+    "commit": "8accc3d7daef67cb660d7c238fd46362bfd4351b",
+    "release": {
+      "tag": "v1.1.1",
+      "assets": [
+        "qbx_binoculars.zip"
+      ],
+      "dirs": [
+        "qbx_binoculars"
+      ]
+    }
+  },
+  "qbx_busjob": {
+    "repo": "qbox-project/qbx_busjob",
+    "branch": "main",
+    "commit": "816f1aecec950d74d9f9f7ca8748f0ee0bc65de2",
+    "release": null
+  },
+  "qbx_carwash": {
+    "repo": "Qbox-project/qbx_carwash",
+    "branch": "main",
+    "commit": "25193dbed70fddfbd1347f94cb7eb72c4f596892",
+    "release": null
+  },
+  "qbx_chat_theme": {
+    "repo": "Qbox-project/qbx_chat_theme",
+    "branch": "main",
+    "commit": "2be7c7a8e1449a82880ce37a3e84ac88149d232e",
+    "release": null
+  },
+  "qbx_cityhall": {
+    "repo": "qbox-project/qbx_cityhall",
+    "branch": "main",
+    "commit": "9c1cd7aefdc65c844b3b97199398f0e73bdbc644",
+    "release": null
+  },
+  "qbx_core": {
+    "repo": "qbox-project/qbx_core",
+    "branch": "main",
+    "commit": "5e43f63e9cf484549074ced8fee470520d4973d7",
+    "release": {
+      "tag": "v1.24.1",
+      "assets": [
+        "qbx_core.zip"
+      ],
+      "dirs": [
+        "qbx_core"
+      ]
+    }
+  },
+  "qbx_customs": {
+    "repo": "Qbox-project/qbx_customs",
+    "branch": "main",
+    "commit": "31d6c96e5a1ea5a885fbd110267f7d5e164fb32f",
+    "release": {
+      "tag": "v0.1.0",
+      "assets": [
+        "qbx_customs.zip"
+      ],
+      "dirs": [
+        "qbx_customs"
+      ]
+    }
+  },
+  "qbx_divegear": {
+    "repo": "qbox-project/qbx_divegear",
+    "branch": "main",
+    "commit": "f20a88cb2eb13589bf934eb2c2c256d546bca122",
+    "release": {
+      "tag": "v1.0.1",
+      "assets": [
+        "qbx_divegear.zip"
+      ],
+      "dirs": [
+        "qbx_divegear"
+      ]
+    }
+  },
+  "qbx_diving": {
+    "repo": "qbox-project/qbx_diving",
+    "branch": "main",
+    "commit": "287ea57cd2383f1a4083a1a5edb367d0fc03a401",
+    "release": {
+      "tag": "v1.1.1",
+      "assets": [
+        "qbx_diving.zip"
+      ],
+      "dirs": [
+        "qbx_diving"
+      ]
+    }
+  },
+  "qbx_drugs": {
+    "repo": "qbox-project/qbx_drugs",
+    "branch": "main",
+    "commit": "997e5aa208715910c24603f2bfdfc6bc46a72da2",
+    "release": null
+  },
+  "qbx_fireworks": {
+    "repo": "Qbox-project/qbx_fireworks",
+    "branch": "main",
+    "commit": "ab8de4bac4f30fe230de2c824d78f00babdbe557",
+    "release": {
+      "tag": "v1.3.0",
+      "assets": [
+        "qbx_fireworks.zip"
+      ],
+      "dirs": [
+        "qbx_fireworks"
+      ]
+    }
+  },
+  "qbx_garages": {
+    "repo": "qbox-project/qbx_garages",
+    "branch": "main",
+    "commit": "3dcd90313212d3867fd92b5b40447424dc42dc9e",
+    "release": {
+      "tag": "v1.1.4",
+      "assets": [
+        "qbx_garages.zip"
+      ],
+      "dirs": [
+        "qbx_garages"
+      ]
+    }
+  },
+  "qbx_garbagejob": {
+    "repo": "qbox-project/qbx_garbagejob",
+    "branch": "main",
+    "commit": "0702c5dc2f8676e0a141de5bf275279d6bedae80",
+    "release": null
+  },
+  "qbx_hud": {
+    "repo": "qbox-project/qbx_hud",
+    "branch": "main",
+    "commit": "bda039db32c56ee770e35dbded7ff86f2a12fe0a",
+    "release": {
+      "tag": "v0.1.0",
+      "assets": [
+        "qbx_hud.zip"
+      ],
+      "dirs": [
+        "qbx_hud"
+      ]
+    }
+  },
+  "qbx_invimages": {
+    "repo": "Qbox-project/qbx_invimages",
+    "branch": "main",
+    "commit": "817472083aca92bd21145eec4a78f6b5052f07a1",
+    "release": null
+  },
+  "qbx_jewelery": {
+    "repo": "qbox-project/qbx_jewelery",
+    "branch": "main",
+    "commit": "1cce647d377c06d038eba9d3cb72dc7abb4fde74",
+    "release": null
+  },
+  "qbx_lapraces": {
+    "repo": "qbox-project/qbx_lapraces",
+    "branch": "main",
+    "commit": "5b7d8339ffac2203877be2ffa6cbaa8ea7d6f20e",
+    "release": null
+  },
+  "qbx_management": {
+    "repo": "qbox-project/qbx_management",
+    "branch": "main",
+    "commit": "8e6913003d73a1e425bafae1295d8d3782636482",
+    "release": {
+      "tag": "v1.4.0",
+      "assets": [
+        "qbx_management.zip"
+      ],
+      "dirs": [
+        "qbx_management"
+      ]
+    }
+  },
+  "qbx_mechanicjob": {
+    "repo": "qbox-project/qbx_mechanicjob",
+    "branch": "main",
+    "commit": "df4f23fcd0716a4e5e35c7ee6b39f48e93f232f9",
+    "release": null
+  },
+  "qbx_medical": {
+    "repo": "qbox-project/qbx_medical",
+    "branch": "main",
+    "commit": "b5649d28c9faa162bb4c524134688052ea6d8c15",
+    "release": null
+  },
+  "qbx_newsjob": {
+    "repo": "qbox-project/qbx_newsjob",
+    "branch": "main",
+    "commit": "f44e101b031630998b4d6854659f6fff5a24eb2b",
+    "release": null
+  },
+  "qbx_pawnshop": {
+    "repo": "qbox-project/qbx_pawnshop",
+    "branch": "main",
+    "commit": "7ced9287b20fbb1e11c713884f5f2e811452a30e",
+    "release": null
+  },
+  "qbx_police": {
+    "repo": "qbox-project/qbx_police",
+    "branch": "main",
+    "commit": "7fa438fc175443692e87739a9140f0c6b770f98f",
+    "release": null
+  },
+  "qbx_properties": {
+    "repo": "qbox-project/qbx_properties",
+    "branch": "main",
+    "commit": "9bbdb43d1c2d89ab6f90b5d6ec7f13cb0226566b",
+    "release": null
+  },
+  "qbx_radialmenu": {
+    "repo": "qbox-project/qbx_radialmenu",
+    "branch": "main",
+    "commit": "f7ef3aa8c069e5f060299d5317637c34f63511cc",
+    "release": {
+      "tag": "v0.1.0",
+      "assets": [
+        "qbx_radialmenu.zip"
+      ],
+      "dirs": [
+        ""
+      ]
+    }
+  },
+  "qbx_scoreboard": {
+    "repo": "qbox-project/qbx_scoreboard",
+    "branch": "main",
+    "commit": "7fe041f64039ce5dd8baa3afea8d5424836ecc89",
+    "release": null
+  },
+  "qbx_scrapyard": {
+    "repo": "qbox-project/qbx_scrapyard",
+    "branch": "main",
+    "commit": "f175d09f2c2632404d47a116e17779d23fffd711",
+    "release": null
+  },
+  "qbx_seatbelt": {
+    "repo": "qbox-project/qbx_seatbelt",
+    "branch": "main",
+    "commit": "05d4d47a23c92f594efba0d43b2b87777fbf7d73",
+    "release": null
+  },
+  "qbx_smallresources": {
+    "repo": "qbox-project/qbx_smallresources",
+    "branch": "main",
+    "commit": "2d295d2155081680d67e94bd5cbc267cd42705d4",
+    "release": {
+      "tag": "v0.2.0",
+      "assets": [
+        "qbx_smallresources.zip"
+      ],
+      "dirs": [
+        "qbx_smallresources"
+      ]
+    }
+  },
+  "qbx_spawn": {
+    "repo": "qbox-project/qbx_spawn",
+    "branch": "main",
+    "commit": "41654937969da6ad7b9d35fafa9bd2ab8fba4d5c",
+    "release": {
+      "tag": "v0.1.1",
+      "assets": [
+        "qbx_spawn.zip"
+      ],
+      "dirs": [
+        "qbx_spawn"
+      ]
+    }
+  },
+  "qbx_storerobbery": {
+    "repo": "qbox-project/qbx_storerobbery",
+    "branch": "main",
+    "commit": "9ba1cc7f76644a98d0819a8c2bb22aa6f3310822",
+    "release": null
+  },
+  "qbx_streetraces": {
+    "repo": "qbox-project/qbx_streetraces",
+    "branch": "main",
+    "commit": "8495bcd1db572ea1656ae7eb761bbf3be7438e52",
+    "release": null
+  },
+  "qbx_taxijob": {
+    "repo": "qbox-project/qbx_taxijob",
+    "branch": "main",
+    "commit": "f386f56bd3e07e1dd0123dd2fd3e476726513919",
+    "release": null
+  },
+  "qbx_towjob": {
+    "repo": "qbox-project/qbx_towjob",
+    "branch": "main",
+    "commit": "b396db022984ab361de4e52f5a33fd99f7c3ea11",
+    "release": null
+  },
+  "qbx_truckrobbery": {
+    "repo": "qbox-project/qbx_truckrobbery",
+    "branch": "main",
+    "commit": "e1e91405c8161cd92f99fce052563aa84d387115",
+    "release": {
+      "tag": "v1.1.1",
+      "assets": [
+        "qbx_truckrobbery.zip"
+      ],
+      "dirs": [
+        "qbx_truckrobbery"
+      ]
+    }
+  },
+  "qbx_vehiclekeys": {
+    "repo": "qbox-project/qbx_vehiclekeys",
+    "branch": "main",
+    "commit": "898783c67611a1ae529a3e2f6c850361aef7e4cb",
+    "release": {
+      "tag": "v1.0.2",
+      "assets": [
+        "qbx_vehiclekeys.zip"
+      ],
+      "dirs": [
+        "qbx_vehiclekeys"
+      ]
+    }
+  },
+  "qbx_vehicles": {
+    "repo": "qbox-project/qbx_vehicles",
+    "branch": "main",
+    "commit": "571282900c229a5caf75b1aff679ba4ec0456eb0",
+    "release": {
+      "tag": "v1.4.2",
+      "assets": [
+        "qbx_vehicles.zip"
+      ],
+      "dirs": [
+        "qbx_vehicles"
+      ]
+    }
+  },
+  "qbx_vehiclesales": {
+    "repo": "qbox-project/qbx_vehiclesales",
+    "branch": "main",
+    "commit": "123ede54998453627277b66c610ac1e16a324594",
+    "release": null
+  },
+  "qbx_vehicleshop": {
+    "repo": "qbox-project/qbx_vehicleshop",
+    "branch": "main",
+    "commit": "9502c6494ccd5385d9043ff094973a3ccfeca96c",
+    "release": null
+  },
+  "qbx_vineyard": {
+    "repo": "qbox-project/qbx_vineyard",
+    "branch": "main",
+    "commit": "8a9214b2dfb2762b13da2e4b37519f5378df0fc2",
+    "release": null
+  },
+  "qbx_weed": {
+    "repo": "qbox-project/qbx_weed",
+    "branch": "main",
+    "commit": "04fe6bac0fdbfce9224f3f848ee30cde933f60ae",
+    "release": null
+  },
+  "randol_burgershot": {
+    "repo": "Randolio/randol_burgershot",
+    "branch": "main",
+    "commit": "7c85ab98a8de012f021c119e0069b0aabbf976ae",
+    "release": null
+  },
+  "randol_cargo": {
+    "repo": "Randolio/randol_cargo",
+    "branch": "main",
+    "commit": "666359c99203aae2b80b25b33b1866107138feed",
+    "release": null
+  },
+  "randol_carheist": {
+    "repo": "Randolio/randol_carheist",
+    "branch": "main",
+    "commit": "858842631a8057687dbe94742815f1ba9a4c1a18",
+    "release": null
+  },
+  "randol_carmeet": {
+    "repo": "Randolio/randol_carmeet",
+    "branch": "main",
+    "commit": "a4f88276e9176f53c8d46a4bb341d44b0e92c580",
+    "release": null
+  },
+  "randol_carry": {
+    "repo": "Randolio/randol_carry",
+    "branch": "main",
+    "commit": "56de25b0d1264f57e7bc9e808b06617e2dfc49a5",
+    "release": null
+  },
+  "randol_cityworker": {
+    "repo": "Randolio/randol_cityworker",
+    "branch": "main",
+    "commit": "63361ecc3c0b04ad4d31fac4df446b3298c61d2a",
+    "release": null
+  },
+  "randol_combatlog": {
+    "repo": "Randolio/randol_combatlog",
+    "branch": "main",
+    "commit": "3eeb160ce0c4ff63bbfbf50a5130be24cdb5ce4e",
+    "release": null
+  },
+  "randol_exporting": {
+    "repo": "Randolio/randol_exporting",
+    "branch": "main",
+    "commit": "a32300cd4a679a0c7f4e22ff808074b899c74a7f",
+    "release": null
+  },
+  "randol_fingerprint": {
+    "repo": "Randolio/randol_fingerprint",
+    "branch": "main",
+    "commit": "dd35936646f76f945266c173961e7b66bbf70238",
+    "release": null
+  },
+  "randol_ghosthunting": {
+    "repo": "Randolio/randol_ghosthunting",
+    "branch": "main",
+    "commit": "db5ff3551766993f8727e32be2b488bb9a4b655f",
+    "release": null
+  },
+  "randol_grandma": {
+    "repo": "Randolio/randol_grandma",
+    "branch": "main",
+    "commit": "7a0dd8d033c4d36fbe090f03671bbb3aec915a4d",
+    "release": null
+  },
+  "randol_gscache": {
+    "repo": "Randolio/randol_gscache",
+    "branch": "main",
+    "commit": "20c035586a0a176b25d52a66ca47439a0ba29bd4",
+    "release": null
+  },
+  "randol_knockout": {
+    "repo": "Randolio/randol_knockout",
+    "branch": "main",
+    "commit": "b6875dbdb27ca803957646ae4b0520f722a6b607",
+    "release": null
+  },
+  "randol_lanterns": {
+    "repo": "Randolio/randol_lanterns",
+    "branch": "main",
+    "commit": "b7025c1853268cb31833453a6ea537d0c6b822ec",
+    "release": null
+  },
+  "randol_meth": {
+    "repo": "Randolio/randol_meth",
+    "branch": "main",
+    "commit": "12c6387a674cd9e9e02f737b08437b4559d525d9",
+    "release": null
+  },
+  "randol_moneywash": {
+    "repo": "Randolio/randol_moneywash",
+    "branch": "main",
+    "commit": "2dc34d9045516d1e5d57fc3024d284b2265b4a2b",
+    "release": null
+  },
+  "randol_multijob": {
+    "repo": "Randolio/randol_multijob",
+    "branch": "qbox",
+    "commit": "4962ae105536bc47ae36dc4b12c33464fa426aa2",
+    "release": null
+  },
+  "randol_newspaper": {
+    "repo": "Randolio/randol_newspaper",
+    "branch": "main",
+    "commit": "b5eaef0fa55408bc7484ddecba01e6b0bb911e6a",
+    "release": null
+  },
+  "randol_notes": {
+    "repo": "Randolio/randol_notes",
+    "branch": "main",
+    "commit": "6a743b51171ee42fdf6bb6946eb25dcda836d637",
+    "release": null
+  },
+  "randol_pickpocket": {
+    "repo": "Randolio/randol_pickpocket",
+    "branch": "main",
+    "commit": "d4357ed025f60a04de411df63111fa82331e6494",
+    "release": null
+  },
+  "randol_pizzajob": {
+    "repo": "Randolio/randol_pizzajob",
+    "branch": "main",
+    "commit": "a1a7cc1ede8a0a2c9bdda0c72dd72a79067324cc",
+    "release": null
+  },
+  "randol_pulsecheck": {
+    "repo": "Randolio/randol_pulsecheck",
+    "branch": "main",
+    "commit": "d43edff8affc80c6df6c32c21caf37594e198fba",
+    "release": null
+  },
+  "randol_skydiving": {
+    "repo": "Randolio/randol_skydiving",
+    "branch": "main",
+    "commit": "859ed40257327f4d3d1ca5ed23c3b9c35055bb29",
+    "release": null
+  },
+  "randol_subheist": {
+    "repo": "Randolio/randol_subheist",
+    "branch": "main",
+    "commit": "b6e39695b28f23216f7cf6f460ab6c33cca5a24c",
+    "release": null
+  },
+  "randol_trucking": {
+    "repo": "Randolio/randol_trucking",
+    "branch": "main",
+    "commit": "09408992d9c640f97d3844a787ebb5017b668058",
+    "release": null
+  },
+  "randol_tutorial": {
+    "repo": "Randolio/randol_tutorial",
+    "branch": "main",
+    "commit": "707d19984d801498ad3dee8f5a6313d5603c02ff",
+    "release": null
+  },
+  "randol_vehhack": {
+    "repo": "Randolio/randol_vehhack",
+    "branch": "main",
+    "commit": "bcb1a3bb3d8ec7ec63a761ee4729aefd814627b6",
+    "release": null
+  },
+  "safecracker": {
+    "repo": "qbox-project/safecracker",
+    "branch": "main",
+    "commit": "9252ee803fbc7efd834e14d1b4334f6c3db084ee",
+    "release": null
+  },
+  "screencapture": {
+    "repo": "itschip/screencapture",
+    "branch": "main",
+    "commit": "b54b516822ae2c0f26b6bee6c953af9f151721d3",
+    "release": {
+      "tag": "v0.17.3",
+      "assets": [
+        "screencapture.zip"
+      ],
+      "dirs": [
+        "screencapture"
+      ]
+    }
+  },
+  "scully_emotemenu": {
+    "repo": "Scullyy/scully_emotemenu",
+    "branch": "main",
+    "commit": "494cd18b8a381ff12fc603a0aae8a3968667177a",
+    "release": null
+  },
+  "sd-3dme": {
+    "repo": "Samuels-Development/sd-3dme",
+    "branch": "main",
+    "commit": "11f6c2756e65c275bea54b6e6053cdc7dbd733e2",
+    "release": {
+      "tag": "1.0.1",
+      "assets": []
+    }
+  },
+  "sd-density": {
+    "repo": "Samuels-Development/sd-density",
+    "branch": "main",
+    "commit": "3e7a5a0c70f90da33cfb8c81e6b6005f03d8129e",
+    "release": {
+      "tag": "1.0.3",
+      "assets": []
+    }
+  },
+  "sd-gunracks": {
+    "repo": "Samuels-Development/sd-gunracks",
+    "branch": "main",
+    "commit": "e780851804b7ef060617849619ffe0a16bc40b1e",
+    "release": {
+      "tag": "v1.0.0",
+      "assets": [
+        "sd-gunracks.zip"
+      ],
+      "dirs": [
+        "sd-gunracks"
+      ]
+    }
+  },
+  "sd-interact": {
+    "repo": "Samuels-Development/sd-interact",
+    "branch": "main",
+    "commit": "4144cc51d49d5075888cd20457e370bf8a48361e",
+    "release": {
+      "tag": "v1.0.2",
+      "assets": [
+        "sd-interact.zip"
+      ],
+      "dirs": [
+        "sd-interact"
+      ]
+    }
+  },
+  "sd-itemspawner": {
+    "repo": "Samuels-Development/sd-itemspawner",
+    "branch": "main",
+    "commit": "27e7b22c7ab0842b08e2b4c50be07194b958e667",
+    "release": {
+      "tag": "v1.0.0",
+      "assets": [
+        "sd-itemspawner-v1.0.0.zip"
+      ],
+      "dirs": [
+        "sd-itemspawner"
+      ]
+    }
+  },
+  "sd-levels": {
+    "repo": "Samuels-Development/sd-levels",
+    "branch": "main",
+    "commit": "d822c0119fec7ad8a9b2bba00dd4b8f66c74c6a5",
+    "release": {
+      "tag": "2.0.1",
+      "assets": []
+    }
+  },
+  "sd-parceltheft": {
+    "repo": "Samuels-Development/sd-parceltheft",
+    "branch": "main",
+    "commit": "2240c033e0c0ecb3796e4e4a9d1e991ab9c0ae4f",
+    "release": {
+      "tag": "1.0.6",
+      "assets": []
+    }
+  },
+  "sd-phone": {
+    "repo": "Samuels-Development/sd-phone",
+    "branch": "main",
+    "commit": "0af299b527970e96ddc66bf2d941a2fae1c5e9e5",
+    "release": {
+      "tag": "v1.1.2",
+      "assets": [
+        "sd-phone.zip"
+      ],
+      "dirs": [
+        "sd-phone"
+      ]
+    }
+  },
+  "sd-phone-props": {
+    "repo": "Samuels-Development/sd-phone-props",
+    "branch": "main",
+    "commit": "7252bdefd3d147c9d1c928be6b81cfdb0357f287",
+    "release": null
+  },
+  "sd-policeradar": {
+    "repo": "Samuels-Development/sd-policeradar",
+    "branch": "main",
+    "commit": "0cbff7eb56846e6a8538288f488091d1459e971b",
+    "release": {
+      "tag": "v3.0.3",
+      "assets": [
+        "sd-policeradar-v3.0.3.zip"
+      ],
+      "dirs": [
+        "sd-policeradar"
+      ]
+    }
+  },
+  "sd-policetape": {
+    "repo": "Samuels-Development/sd-policetape",
+    "branch": "main",
+    "commit": "6c208dc8e3b216a59c0165b15bed9e8ac4386b76",
+    "release": {
+      "tag": "v1.0.2",
+      "assets": [
+        "sd-policetape.zip"
+      ],
+      "dirs": [
+        "sd-policetape"
+      ]
+    }
+  },
+  "sd-selfstorage": {
+    "repo": "Samuels-Development/sd-selfstorage",
+    "branch": "main",
+    "commit": "8d1d9d165de0821e952424aa94f2097a9ea77b29",
+    "release": {
+      "tag": "1.0.2",
+      "assets": []
+    }
+  },
+  "sd-signs": {
+    "repo": "Samuels-Development/sd-signs",
+    "branch": "main",
+    "commit": "7c40b891748d6702d20f96b1624aee68cff63172",
+    "release": {
+      "tag": "v1.1.0",
+      "assets": [
+        "sd-signs-v1.1.0.zip"
+      ],
+      "dirs": [
+        "sd-signs"
+      ]
+    }
+  },
+  "sd-tablet": {
+    "repo": "Samuels-Development/sd-tablet",
+    "branch": "main",
+    "commit": "e66ef394adf056a31c2b745a348b1155654ecb5c",
+    "release": {
+      "tag": "v1.0.8",
+      "assets": [
+        "sd-tablet.zip"
+      ],
+      "dirs": [
+        "sd-tablet"
+      ]
+    }
+  },
+  "sd-tablet-props": {
+    "repo": "Samuels-Development/sd-tablet-props",
+    "branch": "main",
+    "commit": "c45d4baf5888f09353c0cf0052aff240c9b5a544",
+    "release": null
+  },
+  "sd-trapphone": {
+    "repo": "Samuels-Development/sd-trapphone",
+    "branch": "main",
+    "commit": "af1d90fdf6f632018cc348e1ad545ccde3459f62",
+    "release": {
+      "tag": "v1.0.1",
+      "assets": [
+        "sd-trapphone.zip"
+      ],
+      "dirs": [
+        "sd-trapphone"
+      ]
+    }
+  },
+  "sd_lib": {
+    "repo": "Samuels-Development/sd_lib",
+    "branch": "main",
+    "commit": "a009ce95c1dfe21edd2005ea86a0640ec8544195",
+    "release": {
+      "tag": "1.2.0",
+      "assets": []
+    }
+  },
+  "snipe-boombox": {
+    "repo": "snipe-scripts/snipe-boombox",
+    "branch": "master",
+    "commit": "ab08fe6999b929e3746c44672a9a98e6de306c71",
+    "release": null
+  },
+  "snipe-carrental": {
+    "repo": "snipe-scripts/snipe-carrental",
+    "branch": "master",
+    "commit": "dc4dd55308d8ff90906dde3a57b7842a46bbf618",
+    "release": null
+  },
+  "snipe-sitting": {
+    "repo": "snipe-scripts/snipe-sitting",
+    "branch": "master",
+    "commit": "87c918054e024b7eff3307cd9e143404be5e33d7",
+    "release": null
+  },
+  "ultra-voltlab": {
+    "repo": "ultrahacx/ultra-voltlab",
+    "branch": "main",
+    "commit": "f673755f710f6b1d3ef392979b0c71b98825de76",
+    "release": {
+      "tag": "1.1.2",
+      "assets": []
+    }
+  },
+  "vehiclehandler": {
+    "repo": "QuantumMalice/vehiclehandler",
+    "branch": "main",
+    "commit": "3a85b8bf25a98e96bed011703a5497582ef55558",
+    "release": {
+      "tag": "v1.4.7",
+      "assets": [
+        "vehiclehandler.zip"
+      ],
+      "dirs": [
+        "vehiclehandler"
+      ]
+    }
+  },
+  "wasabi_fishing": {
+    "repo": "wasabirobby/wasabi_fishing",
+    "branch": "main",
+    "commit": "93081d6d2399a64bb97b767b40e3d553d18db342",
+    "release": {
+      "tag": "2.0.7",
+      "assets": []
+    }
+  },
+  "xt-prison": {
+    "repo": "xT-Development/xt-prison",
+    "branch": "main",
+    "commit": "85fd705e3c3c8b025d64b8d4c517371f962381a1",
+    "release": {
+      "tag": "v1.4.9",
+      "assets": [
+        "xt-prison.zip"
+      ],
+      "dirs": [
+        "xt-prison"
+      ]
+    }
+  }
+}
