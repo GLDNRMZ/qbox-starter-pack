@@ -7,6 +7,7 @@ creator's update that changes the file makes the build fail instead of silently 
 Usage: python tools/build_configs.py <pristine_server_dir>
 """
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -15,15 +16,31 @@ from build_items import lp  # noqa: E402
 from config_patches import PATCHES  # noqa: E402
 
 
+def expand(patches):
+    """A key may list several files: {'files': [...], 'why': ..., 'edits': [...]} under any label."""
+    for key, spec in patches.items():
+        for rel in spec.get('files', [key]):
+            yield rel, spec
+
+
 def main():
     server = sys.argv[1]
     failed = False
-    for rel, spec in PATCHES.items():
+    for rel, spec in expand(PATCHES):
         src = os.path.join(server, 'resources', rel)
         text = open(lp(src), encoding='utf8').read()
         # trailing whitespace is invisible in review and meaningless to Lua; drop it on both sides
         text = '\n'.join(line.rstrip() for line in text.splitlines()) + '\n'
-        for search, replace in spec['edits']:
+        for edit in spec['edits']:
+            if edit[0] == 're':
+                # ('re', pattern, replacement): regex edit that must match at least once in this file
+                _, pattern, replacement = edit
+                text, n = re.subn(pattern, replacement, text)
+                if n == 0:
+                    print(f'PATCH FAILED {rel}: regex matched nothing: {pattern!r}')
+                    failed = True
+                continue
+            search, replace = edit
             search = '\n'.join(line.rstrip() for line in search.splitlines())
             n = text.count(search)
             if n != 1:

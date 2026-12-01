@@ -1,10 +1,11 @@
--- Qbox Starter Pack: no bank cashier peds, because Renewed-Banking already puts peds in the banks. Receipts still cash in at bank windows.
+-- Qbox Starter Pack: Banking set to Renewed-Banking (the business-to-bank transfer reads Config.Banking, which the default config never sets), and no bank cashier peds, because Renewed-Banking already has them.
 -- Built by tools/build_configs.py from the creator's file plus the edits in tools/config_patches.py.
 -- If you need support I now have a discord available, it helps me keep track of issues and give better support.
 
 -- https://discord.gg/9pCDHmjYwd
 
 Config = {
+	Banking = "renewed", -- Qbox Starter Pack: read by server/atmserver.lua
 	Lan = "en",
 	System = {
 		Debug = false,

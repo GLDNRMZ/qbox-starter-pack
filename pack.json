@@ -1,10 +1,10 @@
 {
   "name": "Qbox Starter Pack",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": "GLDNRMZ",
   "description": "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version.",
   "packRepo": "GLDNRMZ/qbox-starter-pack",
-  "packTag": "0.1.2",
+  "packTag": "0.1.3",
   "base": {
     "repo": "Qbox-project/txAdminRecipe"
   },

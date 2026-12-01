@@ -21,9 +21,45 @@ PATCHES = {
     },
 
     '[libs]/ps_lib/Config.lua': {
-        'why': 'banking set to Renewed-Banking, which this pack uses (the default "qb" expects qb-banking).',
+        'why': 'banking set to Renewed-Banking and emotes to scully_emotemenu, which this pack uses (defaults: qb-banking, rpemotes).',
         'edits': [
             ('Config.Banking = "qb" -- qb, okok, Renewed, none', 'Config.Banking = "Renewed" -- qb, okok, Renewed, none'),
+            ('Config.EmoteMenu = "rpemotes"', 'Config.EmoteMenu = "scully"'),
+        ],
+    },
+
+    'bl_houserobbery requires': {
+        'why': ("its own modules are required by full name (`@bl_houserobbery/...`). ox_lib's require picks the resource "
+                "from the call stack, and inside an ox_lib callback that is ox_lib itself, so `require 'data.houses'` "
+                "failed with \"module 'data.houses' not found\". Every require is changed, so each module still loads once."),
+        'files': [
+            '[crime]/bl_houserobbery/client/init.lua',
+            '[crime]/bl_houserobbery/client/utils.lua',
+            '[crime]/bl_houserobbery/client/modules/camera.lua',
+            '[crime]/bl_houserobbery/client/modules/ghost.lua',
+            '[crime]/bl_houserobbery/client/modules/interior.lua',
+            '[crime]/bl_houserobbery/server/init.lua',
+            '[crime]/bl_houserobbery/server/modules/class.lua',
+        ],
+        'edits': [
+            ('re', r"""require\s*(\(?)\s*'((?:data|client|server)\.[\w.]+)'""", r"""require \1'@bl_houserobbery/\2'"""),
+        ],
+    },
+
+    '[activities]/snipe-boombox/client/cl_target.lua': {
+        'why': "uses ox_target's qtarget compatibility. It called qb-target, which this pack does not have (ox_target only answers qtarget calls).",
+        'edits': [
+            ('exports["qb-target"]:AddTargetModel(props, {', 'exports.qtarget:AddTargetModel(props, {'),
+        ],
+    },
+
+    '[qol]/jim-payments/config.lua': {
+        'why': ("Banking set to Renewed-Banking (the business-to-bank transfer reads Config.Banking, which the default config "
+                "never sets), and no bank cashier peds, because Renewed-Banking already has them."),
+        'edits': [
+            ('Config = {', 'Config = {\n\tBanking = "renewed", -- Qbox Starter Pack: read by server/atmserver.lua'),
+            ("		Peds = true, 			-- \"true\" to enable peds spawning in banks",
+             "		Peds = false, 			-- \"true\" to enable peds spawning in banks"),
         ],
     },
 
@@ -74,13 +110,6 @@ PATCHES = {
         ],
     },
 
-    '[qol]/jim-payments/config.lua': {
-        'why': "no bank cashier peds, because Renewed-Banking already puts peds in the banks. Receipts still cash in at bank windows.",
-        'edits': [
-            ("		Peds = true, 			-- \"true\" to enable peds spawning in banks",
-             "		Peds = false, 			-- \"true\" to enable peds spawning in banks"),
-        ],
-    },
 
     '[jobs]/gldnrmz-housekeeper/config.lua': {
         'why': 'loot uses items that exist in this pack.',

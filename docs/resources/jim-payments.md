@@ -18,6 +18,7 @@ Payment terminals for businesses and receipts that pay commission.
 
 - `terminal` and `payticket` items added.
 - Bank cashier peds off, because Renewed-Banking already has them. Receipts still cash in at banks.
+- `Banking = "renewed"` added to the config: business transfers read it, and the default config never set it.
 - Item images from `images/` are copied into `ox_inventory/web/images`.
 - Files replaced with the pack's version: `config.lua`.
 

@@ -20,7 +20,8 @@ A placeable boombox that plays YouTube links.
 
 ## Set up by this pack
 
-Installed as the creator released it. Nothing to configure to get started.
+- Its target option goes through ox_target's qtarget compatibility. It called qb-target, which this pack does not have.
+- Files replaced with the pack's version: `client/cl_target.lua`.
 
 ## Settings worth knowing
 

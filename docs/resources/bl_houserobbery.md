@@ -28,6 +28,8 @@ Default keys (players can rebind them in Settings > Key Bindings > FiveM):
 ## Set up by this pack
 
 - Loot items from the README plus the ones it does not list (written for the pack); they sell at the gldnrmz-buyers pawn shop.
+- Its `require` calls name the resource in full (`@bl_houserobbery/...`). With the current ox_lib, a `require` inside an ox_lib callback looked in ox_lib instead and failed (`module 'data.houses' not found`).
+- Files replaced with the pack's version: `client/init.lua`, `client/modules/camera.lua`, `client/modules/ghost.lua`, `client/modules/interior.lua`, `client/utils.lua`, `server/init.lua`, `server/modules/class.lua`.
 
 ## Settings worth knowing
 

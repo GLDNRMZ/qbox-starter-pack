@@ -22,10 +22,13 @@ Commands found in the code (some are admin-only or need a job): `/coordGrab`, `/
 
 ## Set up by this pack
 
+- Banking set to Renewed-Banking and emotes to scully_emotemenu (the defaults expect qb-banking and rpemotes).
 - Database tables imported during install: `modules/ORM/server/orm.sql`.
 - Files replaced with the pack's version: `Config.lua`.
 
 ## Settings worth knowing
+
+- On start it prints "Vehicle Keys Module Loaded: MrNewb Vehicle Keys". That is a wrong label in ps_lib: the module it loads uses qb-vehiclekeys events, which qbx_vehiclekeys answers.
 
 Config files: `Config.lua`
 
