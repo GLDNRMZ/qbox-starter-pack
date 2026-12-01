@@ -34,12 +34,6 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [bl_sprites](https://github.com/Byte-Labs-Studio/bl_sprites) | GPL-3.0 | commit `dabb5c8086` |
 | [bl_vehiclemenu](https://github.com/Byte-Labs-Studio/bl_vehiclemenu) | MIT | commit `f077e05f9c` |
 
-## [D4isDAVID](https://github.com/D4isDAVID)
-
-| Resource | License | Version |
-|---|---|---|
-| [loadscreen](https://github.com/D4isDAVID/loadscreen) | MIT | release `v2.2.1` |
-
 ## [GLDNRMZ](https://github.com/GLDNRMZ)
 
 | Resource | License | Version |
@@ -66,6 +60,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | Resource | License | Version |
 |---|---|---|
 | [screencapture](https://github.com/itschip/screencapture) | AGPL-3.0 | release `v0.17.3` |
+
+## [jellyton255](https://github.com/jellyton255)
+
+| Resource | License | Version |
+|---|---|---|
+| [ef_shops](https://github.com/jellyton255/ef_shops) | GPL-3.0 | release `v1.2.0` |
 
 ## [jimathy](https://github.com/jimathy)
 
@@ -103,7 +103,6 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [oxmysql](https://github.com/overextended/oxmysql) | LGPL-3.0 | release `v2.14.4` |
 | [ox_target](https://github.com/overextended/ox_target) | MIT | release `v1.18.1` |
 | [ox_doorlock](https://github.com/overextended/ox_doorlock) | GPL-3.0 | release `v1.23.0` |
-| [ox_inventory](https://github.com/overextended/ox_inventory) | GPL-3.0 | release `v2.48.1` |
 | [ox_fuel](https://github.com/overextended/ox_fuel) | GPL-3.0 | release `v1.5.4` |
 
 ## [Project-Sloth](https://github.com/Project-Sloth)
@@ -225,6 +224,7 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 
 | Resource | License | Version |
 |---|---|---|
+| [ox_inventory](https://github.com/Samuels-Development/ox_inventory) | GPL-3.0 | release `v2.45.0` |
 | [sd_lib](https://github.com/Samuels-Development/sd_lib) | LGPL-3.0 | commit `a009ce95c1` |
 | [sd-interact](https://github.com/Samuels-Development/sd-interact) | GPL-3.0 | release `v1.0.2` |
 | [sd-phone](https://github.com/Samuels-Development/sd-phone) | GPL-3.0 | release `v1.1.2` |
@@ -248,6 +248,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | Resource | License | Version |
 |---|---|---|
 | [scully_emotemenu](https://github.com/Scullyy/scully_emotemenu) | GPL-3.0 | commit `494cd18b8a` |
+
+## [Seekiii](https://github.com/Seekiii)
+
+| Resource | License | Version |
+|---|---|---|
+| [nv_loadingscreen](https://github.com/Seekiii/nv_loadingscreen) | Custom (Nevera Development): use on your server, download only from the original GitHub repository, no redistribution or resale, changed or not | commit `696e6c7632` on branch `v1.6` |
 
 ## [snipe-scripts](https://github.com/snipe-scripts)
 

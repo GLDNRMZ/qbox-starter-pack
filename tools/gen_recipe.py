@@ -12,6 +12,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import ROOT, load_pack, load_lock, source_for, repo_name  # noqa: E402
+from install_edits import INSTALL_EDITS  # noqa: E402
 
 OVERRIDES = os.path.join(ROOT, 'overrides')
 DOCS_RES = os.path.join(ROOT, 'docs', 'resources')
@@ -104,7 +105,12 @@ def main():
                 target = dest_folder
             else:
                 target = f'{dest_folder}/{rid}'
-            r.task('move_path', src=inner, dest=target, overwrite=True)
+            if res.get('merge'):
+                # copy INTO an existing folder (e.g. extra images into ox_inventory's own images) instead of
+                # replacing it, so files the target already ships are kept
+                r.task('copy_path', src=inner, dest=target, overwrite=True)
+            else:
+                r.task('move_path', src=inner, dest=target, overwrite=True)
         else:
             dirs = lock[rid]['release'].get('dirs') or [rid]
             for d in dirs:
@@ -124,6 +130,11 @@ def main():
             r.task('query_database', file=sql_file)
         for p in res.get('remove', []):
             r.task('remove_path', path=f'{dest_folder}/{rid}/{p}' if not res.get('flatten') else f'{dest_folder}/{p}')
+        if res.get('installEdits'):
+            # Edits made on the server owner's machine during install, for resources whose license does not
+            # allow the pack to host a modified copy of their files (see tools/install_edits.py).
+            for rel, search, replace in INSTALL_EDITS[res['installEdits']]:
+                r.task('replace_string', mode='literal', file=f'{dest_folder}/{rid}/{rel}', search=search, replace=replace)
 
     # ---- pack overlays: pre-tuned configs, items, jobs ----
     r.comment('Item images: each creator ships icons for their items; Qbox images are kept when names clash')
@@ -135,7 +146,6 @@ def main():
     r.comment('Pack configuration (pre-tuned config files, items, jobs, images)')
     r.task('copy_path', src='./tmp/pack/overrides/resources', dest='./resources', overwrite=True)
     r.task('move_path', src='./tmp/pack/pack-resources', dest='./resources/[pack]', overwrite=True)
-    r.task('copy_path', src='./tmp/qbox/myLogo.png', dest='./resources/[standalone]/loadscreen/html/assets/logo.png', overwrite=True)
     r.task('query_database', file='./tmp/pack/sql/pack.sql')
 
     # ---- docs ----

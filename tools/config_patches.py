@@ -4,6 +4,14 @@ Keys are paths relative to the server's resources folder. `why` goes in the file
 """
 
 PATCHES = {
+    '[ox]/ox_inventory/data/shops.lua': {
+        'why': ("General, Liquor, YouTool and Ammunation removed: ef_shops runs the convenience, liquor, hardware and "
+                "Ammu-Nation stores. Job, black-market and vending-machine shops stay here."),
+        'edits': [
+            ('re', r'(?s)\tGeneral = \{.*?\n(\tPoliceArmoury = \{)', r'\1'),
+        ],
+    },
+
     '[qbx]/qbx_core/config/server.lua': {
         'why': "npwd tables removed from the character-deletion list, because the pack uses sd-phone, not npwd (qbx_core warned about each missing table on start).",
         'edits': [

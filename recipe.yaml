@@ -2,7 +2,7 @@
 $engine: 3
 $onesync: on
 name: "Qbox Starter Pack"
-version: "0.1.3"
+version: "0.1.4"
 author: "GLDNRMZ"
 description: "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version."
 
@@ -18,15 +18,15 @@ tasks:
     src: "./tmp/x/qbox-base/txAdminRecipe-0a12aa7c3e023b9d22264db4fb200d5183321b56"
     dest: "./tmp/qbox"
 
-  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.3)
+  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.4)
   - action: download_file
-    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.3"
+    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.4"
     path: "./tmp/dl/pack.zip"
   - action: unzip
     src: "./tmp/dl/pack.zip"
     dest: "./tmp/x/pack"
   - action: move_path
-    src: "./tmp/x/pack/qbox-starter-pack-0.1.3"
+    src: "./tmp/x/pack/qbox-starter-pack-0.1.4"
     dest: "./tmp/pack"
   - action: move_path
     src: "./tmp/pack/server/server.cfg"
@@ -122,7 +122,7 @@ tasks:
     dest: "./resources/[ox]/ox_doorlock"
     overwrite: true
   - action: download_file
-    url: "https://github.com/overextended/ox_inventory/releases/download/v2.48.1/ox_inventory.zip"
+    url: "https://github.com/Samuels-Development/ox_inventory/releases/download/v2.45.0/ox_inventory.zip"
     path: "./tmp/dl/ox_inventory.zip"
   - action: unzip
     src: "./tmp/dl/ox_inventory.zip"
@@ -147,7 +147,7 @@ tasks:
   - action: unzip
     src: "./tmp/dl/qbx_invimages.zip"
     dest: "./tmp/x/qbx_invimages"
-  - action: move_path
+  - action: copy_path
     src: "./tmp/x/qbx_invimages/qbx_invimages-817472083aca92bd21145eec4a78f6b5052f07a1/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: true
@@ -738,14 +738,59 @@ tasks:
     dest: "./resources/[standalone]/vehiclehandler"
     overwrite: true
   - action: download_file
-    url: "https://github.com/D4isDAVID/loadscreen/releases/download/v2.2.1/loadscreen.zip"
-    path: "./tmp/dl/loadscreen.zip"
+    url: "https://codeload.github.com/Seekiii/nv_loadingscreen/zip/696e6c76326bb6f7771e0db082eb665d6a4b3ae9"
+    path: "./tmp/dl/nv_loadingscreen.zip"
   - action: unzip
-    src: "./tmp/dl/loadscreen.zip"
-    dest: "./tmp/x/loadscreen"
+    src: "./tmp/dl/nv_loadingscreen.zip"
+    dest: "./tmp/x/nv_loadingscreen"
   - action: move_path
-    src: "./tmp/x/loadscreen/loadscreen"
-    dest: "./resources/[standalone]/loadscreen"
+    src: "./tmp/x/nv_loadingscreen/nv_loadingscreen-696e6c76326bb6f7771e0db082eb665d6a4b3ae9"
+    dest: "./resources/[standalone]/nv_loadingscreen"
+    overwrite: true
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[standalone]/nv_loadingscreen/html/config.js"
+    search: "var staff_team = \\[[\\s\\S]*?\\n\\]"
+    replace: "var staff_team = []"
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[standalone]/nv_loadingscreen/html/config.js"
+    search: "const showStaffTeam = true"
+    replace: "const showStaffTeam = false"
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[standalone]/nv_loadingscreen/html/config.js"
+    search: "const tipsConfig = \\[[\\s\\S]*?\\n\\];"
+    replace: "const tipsConfig = [\n    {\n        title: \"Welcome to the city\",\n        text: \"New here? Type /tutorial once you have loaded in for a tour of the places worth knowing.\",\n        img: \"\",\n        timeout: 10\n    },\n    {\n        title: \"Your phone\",\n        text: \"Press F1 to open your phone. Messages, calls, banking, maps, garages and more are all in there.\",\n        img: \"\",\n        timeout: 10\n    },\n    {\n        title: \"Interacting\",\n        text: \"Hold Left Alt and look at people, vehicles and objects to see what you can do with them.\",\n        img: \"\",\n        timeout: 10\n    },\n    {\n        title: \"Getting a job\",\n        text: \"Visit City Hall for legal jobs, or look for job blips on the map. Press F10 to switch between your jobs.\",\n        img: \"\",\n        timeout: 10\n    },\n    {\n        title: \"Quick menus\",\n        text: \"Tab opens your inventory, Z opens the radial menu, and B buckles your seatbelt.\",\n        img: \"\",\n        timeout: 10\n    },\n];"
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[standalone]/nv_loadingscreen/html/config.js"
+    search: "const name = \"[^\"\\n]*\""
+    replace: "const name = \"<strong>YOUR</strong> SERVER\""
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[standalone]/nv_loadingscreen/html/config.js"
+    search: "const underName = \"[^\"\\n]*\""
+    replace: "const underName = \"ROLE<b>PLAY</b>\""
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[standalone]/nv_loadingscreen/html/config.js"
+    search: "const desc = \"[^\"\\n]*\""
+    replace: "const desc = \"Change this text in resources/[standalone]/nv_loadingscreen/html/config.js\""
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[standalone]/nv_loadingscreen/html/config.js"
+    search: "const discord = \"[^\"\\n]*\""
+    replace: "const discord = \"\""
+  - action: download_file
+    url: "https://github.com/jellyton255/ef_shops/releases/download/v1.2.0/ef_shops.zip"
+    path: "./tmp/dl/ef_shops.zip"
+  - action: unzip
+    src: "./tmp/dl/ef_shops.zip"
+    dest: "./tmp/x/ef_shops"
+  - action: move_path
+    src: "./tmp/x/ef_shops"
+    dest: "./resources/[standalone]/ef_shops"
     overwrite: true
   - action: download_file
     url: "https://github.com/Manason/mana_audio/releases/download/v1.1.1/mana_audio.zip"
@@ -1674,10 +1719,6 @@ tasks:
     src: "./tmp/pack/pack-resources"
     dest: "./resources/[pack]"
     overwrite: true
-  - action: copy_path
-    src: "./tmp/qbox/myLogo.png"
-    dest: "./resources/[standalone]/loadscreen/html/assets/logo.png"
-    overwrite: true
   - action: query_database
     file: "./tmp/pack/sql/pack.sql"
 
@@ -1931,8 +1972,12 @@ tasks:
     dest: "./resources/[standalone]/vehiclehandler/PACK_README.md"
     overwrite: true
   - action: copy_path
-    src: "./tmp/pack/docs/resources/loadscreen.md"
-    dest: "./resources/[standalone]/loadscreen/PACK_README.md"
+    src: "./tmp/pack/docs/resources/nv_loadingscreen.md"
+    dest: "./resources/[standalone]/nv_loadingscreen/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/ef_shops.md"
+    dest: "./resources/[standalone]/ef_shops/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/mana_audio.md"

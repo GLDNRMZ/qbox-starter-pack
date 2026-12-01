@@ -35,7 +35,15 @@ NC_NOTE = ('Non-commercial license: free to use on your server. If you sell anyt
            'priority queue), read the license or ask the creator first.')
 
 
+# Plain-language summaries for custom licenses (read from the resource's LICENSE file).
+LICENSE_SUMMARY = {
+    'nv_loadingscreen': 'Custom (Nevera Development): use on your server, download only from the original GitHub repository, no redistribution or resale, changed or not',
+}
+
+
 def license_text(rid, f):
+    if rid in LICENSE_SUMMARY:
+        return LICENSE_SUMMARY[rid]
     lic = f['license']
     if lic == 'None stated':
         lic = LICENSE_FALLBACK.get(rid, 'Not stated in the release files. Check the repository, and ask the creator before sharing it.')

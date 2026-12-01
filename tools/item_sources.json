@@ -1,4 +1,10 @@
 {
+  "ox_inventory": {
+    "credit": "Samuels-Development/ox_inventory (GPL-3.0): the bags and duty belts this fork ships. Their sizes are set in its modules/items/containers.lua.",
+    "only": ["backpack_fashion", "backpack_small", "backpack_urban", "backpack_gamer", "backpack_medium", "backpack_hiking",
+             "backpack_large", "duffel_bag_sport", "duffel_bag", "briefcase", "medic_bag", "police_duty_belt", "police_duty_belt_heavy"],
+    "files": ["[ox]/ox_inventory/data/items.lua"]
+  },
   "sd-phone": {
     "credit": "Samuels-Development/sd-phone (GPL-3.0). From https://docs.samueldev.shop/resources/phone/installation",
     "files": ["https://docs.samueldev.shop/configs/sd-phone-items-ox.lua"]

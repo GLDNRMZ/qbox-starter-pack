@@ -23,7 +23,7 @@ The full list, with what each one does and how to use it, is in [docs/resources/
 3. **Start txAdmin and paste this recipe URL** when it asks for a template:
 
    ```
-   https://raw.githubusercontent.com/GLDNRMZ/qbox-starter-pack/0.1.3/recipe.yaml
+   https://raw.githubusercontent.com/GLDNRMZ/qbox-starter-pack/0.1.4/recipe.yaml
    ```
 
    Step-by-step: [docs/03-install.md](docs/03-install.md).

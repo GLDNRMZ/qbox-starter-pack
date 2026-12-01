@@ -648,6 +648,162 @@ return {
         weight = 200,
     },
 
+    -- ===== ox_inventory =====
+    -- Samuels-Development/ox_inventory (GPL-3.0): the bags and duty belts this fork ships. Their sizes are set in its modules/items/containers.lua.
+    ['backpack_fashion'] = {
+        label = 'Mini Backpack',
+        rarity = 'common',
+        grid = { 2, 2 },
+        clothing = 'backpack',
+        weight = 600,
+        stack = false,
+        close = false,
+        consume = 0,
+        description = 'More of a statement than a bag. Holds a phone, a wallet, and very little else.',
+    },
+
+    ['backpack_small'] = {
+        label = 'Small Backpack',
+        rarity = 'common',
+        grid = { 2, 2 },
+        clothing = 'backpack',
+        weight = 800,
+        stack = false,
+        close = false,
+        consume = 0,
+        description = 'A compact daypack. Ten pockets and not much shoulder strain.',
+    },
+
+    ['backpack_urban'] = {
+        label = 'Street Backpack',
+        rarity = 'uncommon',
+        grid = { 2, 2 },
+        clothing = 'backpack',
+        weight = 1100,
+        stack = false,
+        close = false,
+        consume = 0,
+        description = 'Loud panels, cheap zips, surprising amount of room. Built for a commute, used for worse.',
+    },
+
+    ['backpack_gamer'] = {
+        label = 'Tech Backpack',
+        rarity = 'uncommon',
+        grid = { 2, 2 },
+        clothing = 'backpack',
+        weight = 1300,
+        stack = false,
+        close = false,
+        consume = 0,
+        description = 'Padded sleeves, cable ports, and a light strip nobody asked for. The padding does earn its keep.',
+    },
+
+    ['backpack_medium'] = {
+        label = 'Backpack',
+        rarity = 'uncommon',
+        grid = { 2, 2 },
+        clothing = 'backpack',
+        weight = 1400,
+        stack = false,
+        close = false,
+        consume = 0,
+        description = 'A standard hiking pack. Twice the room of a daypack and still easy to run in.',
+    },
+
+    ['backpack_hiking'] = {
+        label = 'Trail Backpack',
+        rarity = 'rare',
+        grid = { 2, 3 },
+        clothing = 'backpack',
+        weight = 2000,
+        stack = false,
+        close = false,
+        consume = 0,
+        description = 'Weatherproof shell, hip belt, and enough straps to lose a thumb in. Made for long days.',
+    },
+
+    ['backpack_large'] = {
+        label = 'Large Backpack',
+        rarity = 'rare',
+        grid = { 2, 3 },
+        clothing = 'backpack',
+        weight = 2200,
+        stack = false,
+        close = false,
+        consume = 0,
+        description = 'A heavy-duty hauler. Thirty pockets, and you will feel every one of them.',
+    },
+
+    ['duffel_bag_sport'] = {
+        label = 'Sports Duffel',
+        rarity = 'epic',
+        grid = { 3, 2 },
+        clothing = 'backpack',
+        weight = 2700,
+        stack = false,
+        close = false,
+        consume = 0,
+        description = 'Gym bag on paper. Nobody has ever checked what is actually inside one.',
+    },
+
+    ['duffel_bag'] = {
+        label = 'Duffel Bag',
+        rarity = 'epic',
+        grid = { 3, 2 },
+        clothing = 'backpack',
+        weight = 3000,
+        stack = false,
+        close = false,
+        consume = 0,
+        description = 'A holdall built for moving a lot at once. Heavy before you put anything in it.',
+    },
+
+    ['briefcase'] = {
+        label = 'Briefcase',
+        rarity = 'rare',
+        grid = { 2, 2 },
+        weight = 1500,
+        stack = false,
+        close = false,
+        consume = 0,
+        description = 'Brushed aluminium with a combination catch. Carried in hand, and it shows.',
+    },
+
+    ['medic_bag'] = {
+        label = 'Medical Bag',
+        rarity = 'rare',
+        grid = { 3, 2 },
+        weight = 2500,
+        stack = false,
+        close = false,
+        consume = 0,
+        description = 'Reflective trauma bag with a wide mouth. Everything inside is meant to be found fast.',
+    },
+
+    ['police_duty_belt'] = {
+        label = 'Duty Belt',
+        rarity = 'rare',
+        grid = { 2, 1 },
+        clothing = 'belt',
+        weight = 1200,
+        stack = false,
+        close = false,
+        consume = 0,
+        description = 'Moulded pouches on a rigid belt. Spreads the load across your hips — carry 8kg more while worn.',
+    },
+
+    ['police_duty_belt_heavy'] = {
+        label = 'Tactical Duty Belt',
+        rarity = 'epic',
+        grid = { 2, 1 },
+        clothing = 'belt',
+        weight = 1500,
+        stack = false,
+        close = false,
+        consume = 0,
+        description = 'The loaded-out version, with a drop leg strap taking the worst of it — carry 14kg more while worn.',
+    },
+
     -- ===== vehiclehandler =====
     -- QuantumMalice/vehiclehandler, README
     ["tirekit"] = {

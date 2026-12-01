@@ -151,6 +151,20 @@
       ]
     }
   },
+  "ef_shops": {
+    "repo": "jellyton255/ef_shops",
+    "branch": "master",
+    "commit": "10c4327b3c018cfb28b412a335aa484dc036be22",
+    "release": {
+      "tag": "v1.2.0",
+      "assets": [
+        "ef_shops.zip"
+      ],
+      "dirs": [
+        ""
+      ]
+    }
+  },
   "gldnrmz-aidoc": {
     "repo": "GLDNRMZ/gldnrmz-aidoc",
     "branch": "main",
@@ -285,20 +299,6 @@
       ]
     }
   },
-  "loadscreen": {
-    "repo": "D4isDAVID/loadscreen",
-    "branch": "main",
-    "commit": "6247c4d0c6b8c3b31639f7d9e0cb1d1fe3e24068",
-    "release": {
-      "tag": "v2.2.1",
-      "assets": [
-        "loadscreen.zip"
-      ],
-      "dirs": [
-        "loadscreen"
-      ]
-    }
-  },
   "mana_audio": {
     "repo": "Manason/mana_audio",
     "branch": "main",
@@ -341,6 +341,12 @@
       ]
     }
   },
+  "nv_loadingscreen": {
+    "repo": "Seekiii/nv_loadingscreen",
+    "branch": "v1.6",
+    "commit": "696e6c76326bb6f7771e0db082eb665d6a4b3ae9",
+    "release": null
+  },
   "ox_doorlock": {
     "repo": "overextended/ox_doorlock",
     "branch": "main",
@@ -370,11 +376,11 @@
     }
   },
   "ox_inventory": {
-    "repo": "overextended/ox_inventory",
+    "repo": "Samuels-Development/ox_inventory",
     "branch": "main",
-    "commit": "ca61e6d8c535f579cbb9a2bf567b4ea8697a7550",
+    "commit": "8f7d53ca4b077ac8d725e8e44dc33c8bf5ab1b43",
     "release": {
-      "tag": "v2.48.1",
+      "tag": "v2.45.0",
       "assets": [
         "ox_inventory.zip"
       ],

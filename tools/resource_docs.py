@@ -31,12 +31,34 @@ DOCS = {
         'pack': ['Mission Row PD doors are pre-installed for police (from ox_doorlock\'s own default set), alongside the heist doors Qbox adds.'],
     },
     'ox_inventory': {
-        'what': 'The inventory: slots, weight, item metadata, stashes, shops, drops and weapons.',
-        'play': ['**Tab** opens your inventory, **1-5** use the hotbar.'],
-        'pack': ['`data/items.lua` is the Qbox list plus every item the pack\'s resources need, using the definitions each creator publishes, grouped by resource with credit.',
+        'what': ('The inventory: slots, weight, item metadata, stashes, drops and weapons. This is Samuel\'s fork with a rebuilt '
+                 'interface: equipment slots (clothing you drag on actually goes on), backpacks that open as their own panel, '
+                 'item rarities, a choice of slot or grid layout, and a settings panel players can tune. Everything else works '
+                 'like standard ox_inventory, so every other resource uses it as normal.'),
+        'play': ['**Tab** opens your inventory, **1-5** use the fast slots.',
+                 'Drag a backpack into the backpack slot to carry more; it opens below your inventory.',
+                 'The settings button in the inventory changes size, colours and fonts for you only.'],
+        'pack': ['`data/items.lua` is the Qbox list plus every item the pack\'s resources need, using the definitions each creator publishes, grouped by resource with credit. It includes the fork\'s 11 bags and 2 police duty belts.',
                  '`data/weapons.lua` adds the newspaper throwable for randol_newspaper.',
-                 'Item images from each resource are copied into `web/images` during install (Qbox images win on name clashes).'],
-        'notes': ['Inventory size, weight and keys are in `ox.cfg`.', 'Add your own items at the bottom of `data/items.lua`.'],
+                 '`data/shops.lua`: the 24/7, liquor, hardware and Ammu-Nation shops are removed because ef_shops runs those stores. Police armoury, medicine, black market and vending machines stay.',
+                 'Item images from each resource are added to `web/images` during install, keeping the fork\'s own (Qbox images win on name clashes).'],
+        'notes': ['Layout (slots or grid), equipment slots, rarities and themes are in `data/ui.lua`. Switch to grid only on a fresh database: existing inventories are not rearranged.',
+                  'Inventory size, weight and keys are in `ox.cfg`.', 'Add your own items at the bottom of `data/items.lua`. New bags also need an entry in `modules/items/containers.lua`.'],
+    },
+    'ef_shops': {
+        'what': 'The stores: 24/7s, Rob\'s Liquor, hardware stores, Ammu-Nation and a Digital Den, with a shopping-cart interface, stock that refills on restart, price changes and job-locked shops.',
+        'play': ['Walk up to the shopkeeper and use **Left Alt** to open the store.', 'Firearms and ammo at Ammu-Nation need a weapon licence from City Hall.'],
+        'pack': ['`config/shop_items.lua` is rewritten to sell this pack\'s items: food and drink, cigarettes, tools, vehicle kits, fishing rods and bait (wasabi_fishing has no shop of its own), bags, weapons, phones and the racing USB.',
+                 'ox_inventory\'s own versions of these stores are switched off so there are no duplicates.'],
+        'notes': ['Shop locations, peds and blips are in `config/locations.lua`. Prices and stock are in `config/shop_items.lua`.'],
+    },
+    'nv_loadingscreen': {
+        'what': 'The loading screen: server name, description, social links, a rotating tips panel, a staff list, colour themes and optional music or video.',
+        'pack': ['During install, the recipe sets a neutral server name, turns off the example staff list, removes the creator\'s Discord link and puts in tips for this pack (F1 phone, Left Alt, /tutorial, City Hall, F10).',
+                 'Those edits are made on your machine during install, because its license does not allow the pack to host a changed copy.'],
+        'notes': ['**Change the name, text, theme and links** in `html/config.js`.',
+                  'Its license: use it on your server, download it only from the original GitHub repository, and do not redistribute or sell it, changed or not.',
+                  'qbx_core closes the loading screen when character selection opens.'],
     },
     'ox_fuel': {
         'what': 'Fuel for vehicles: vehicles use fuel as they drive and refuel at gas stations or with a jerry can.',

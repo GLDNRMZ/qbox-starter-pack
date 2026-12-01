@@ -138,9 +138,11 @@ def main():
     sections = []
     summary = {}
 
-    def add_section(title, credit, text):
+    def add_section(title, credit, text, only=None):
         added, skipped = [], []
         for name, body in entries(text):
+            if only is not None and name not in only:
+                continue
             if name in seen:
                 skipped.append(name)
                 continue
@@ -171,7 +173,7 @@ def main():
     for rid in order:
         if sources[rid].get('target') == 'weapons':
             continue
-        n, skipped = add_section(rid, sources[rid]['credit'], source_text(rid))
+        n, skipped = add_section(rid, sources[rid]['credit'], source_text(rid), sources[rid].get('only'))
         summary[rid] = (n, skipped)
 
     # weapons.lua: insert creator-published weapons at the top of the Weapons table of the pinned ox_inventory

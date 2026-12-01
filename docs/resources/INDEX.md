@@ -10,7 +10,7 @@ Every resource, grouped the same way as the folders in `resources/`. Click a nam
 | [oxmysql](oxmysql.md) | Connects the server to your MySQL/MariaDB database | [overextended](https://github.com/overextended/oxmysql) |
 | [ox_target](ox_target.md) | The "third eye" interaction system | [overextended](https://github.com/overextended/ox_target) |
 | [ox_doorlock](ox_doorlock.md) | Locks and unlocks doors, with access by job, item or player | [overextended](https://github.com/overextended/ox_doorlock) |
-| [ox_inventory](ox_inventory.md) | The inventory: slots, weight, item metadata, stashes, shops, drops and weapons | [overextended](https://github.com/overextended/ox_inventory) |
+| [ox_inventory](ox_inventory.md) | The inventory: slots, weight, item metadata, stashes, drops and weapons | [Samuels-Development](https://github.com/Samuels-Development/ox_inventory) |
 | [ox_fuel](ox_fuel.md) | Fuel for vehicles: vehicles use fuel as they drive and refuel at gas stations or with a jerry can | [overextended](https://github.com/overextended/ox_fuel) |
 
 ## Voice
@@ -83,7 +83,8 @@ Every resource, grouped the same way as the folders in `resources/`. Click a nam
 | [Renewed-Weathersync](Renewed-Weathersync.md) | Syncs weather and time for every player | [Renewed-Scripts](https://github.com/Renewed-Scripts/Renewed-Weathersync) |
 | [xt-prison](xt-prison.md) | Prison: jail sentences, prison jobs and prison breaks | [xT-Development](https://github.com/xT-Development/xt-prison) |
 | [vehiclehandler](vehiclehandler.md) | Vehicle damage handling and repair/cleaning kits | [QuantumMalice](https://github.com/QuantumMalice/vehiclehandler) |
-| [loadscreen](loadscreen.md) | The loading screen players see while joining | [D4isDAVID](https://github.com/D4isDAVID/loadscreen) |
+| [nv_loadingscreen](nv_loadingscreen.md) | The loading screen: server name, description, social links, a rotating tips panel, a staff list, colour themes and optional music or video | [Seekiii](https://github.com/Seekiii/nv_loadingscreen) |
+| [ef_shops](ef_shops.md) | The stores: 24/7s, Rob's Liquor, hardware stores, Ammu-Nation and a Digital Den, with a shopping-cart interface, stock that refills on restart, price changes and job-locked shops | [jellyton255](https://github.com/jellyton255/ef_shops) |
 | [mana_audio](mana_audio.md) | Plays native game sounds for other resources | [Manason](https://github.com/Manason/mana_audio) |
 
 ## Maps & assets

@@ -143,7 +143,10 @@ def main():
                 for fp in files:
                     p = safe(out, fp)
                     text = open(p, encoding='utf8', newline='').read()
-                    text = re.sub(t['search'], lambda _m: t['replace'], text)
+                    text, count = re.subn(t['search'], lambda _m: t['replace'], text)
+                    if count == 0:
+                        # txAdmin would silently do nothing; for the pack that means a creator changed the file
+                        raise ValueError(f"replace_string matched nothing in {fp}: {t['search']!r}")
                     open(p, 'w', encoding='utf8', newline='').write(text)
             elif act == 'connect_database':
                 pass

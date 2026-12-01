@@ -27,8 +27,9 @@ Also worth a look:
 | What | Where |
 |---|---|
 | Server name shown in game | `resources/[qbx]/qbx_core/config/shared.lua` (`serverName`) |
-| Loading screen logo | Replace `myLogo.png` in the server folder, and `resources/[standalone]/loadscreen/html/assets/logo.png` |
-| Loading screen colours | `server.cfg` (`loadscreen:primaryColor`) |
+| Loading screen name, text, colours, tips, socials | `resources/[standalone]/nv_loadingscreen/html/config.js` |
+| Shop prices and stock | `resources/[standalone]/ef_shops/config/shop_items.lua` |
+| Inventory layout (slots or grid), equipment slots, rarities | `resources/[ox]/ox_inventory/data/ui.lua` |
 | Starting items for new characters | `resources/[qbx]/qbx_core/config/shared.lua` (`starterItems`) |
 | Starting money, character slots | `resources/[qbx]/qbx_core/config/server.lua` |
 | Inventory size and keys | `ox.cfg` |
