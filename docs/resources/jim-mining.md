@@ -22,6 +22,7 @@ Mining, gold panning and stone washing, with smelting and jewellery crafting.
 
 - All mining items and images added (from Jimathy's install docs).
 - Jewellery sells at the gldnrmz-buyers pawn shop.
+- Files replaced with the pack's version: `config.lua`.
 
 ## Settings worth knowing
 

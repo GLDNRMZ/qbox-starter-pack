@@ -6,7 +6,7 @@
 |---|---|
 | Creator | [qbox-project](https://github.com/qbox-project) |
 | Source | [github.com/qbox-project/qbx_garages](https://github.com/qbox-project/qbx_garages) |
-| Version in this pack | release `v1.1.4` |
+| Version in this pack | commit `3dcd903132` |
 | License | GPL-3.0 |
 | Installed at | `resources/[qbx]/qbx_garages` |
 

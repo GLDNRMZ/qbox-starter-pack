@@ -4,6 +4,68 @@ Keys are paths relative to the server's resources folder. `why` goes in the file
 """
 
 PATCHES = {
+    '[qbx]/qbx_core/config/server.lua': {
+        'why': "npwd tables removed from the character-deletion list, because the pack uses sd-phone, not npwd (qbx_core warned about each missing table on start).",
+        'edits': [
+            ("""        {'npwd_calls', 'identifier'},
+        {'npwd_darkchat_channel_members', 'user_identifier'},
+        {'npwd_marketplace_listings', 'identifier'},
+        {'npwd_messages_participants', 'participant'},
+        {'npwd_notes', 'identifier'},
+        {'npwd_phone_contacts', 'identifier'},
+        {'npwd_phone_gallery', 'identifier'},
+        {'npwd_twitter_profiles', 'identifier'},
+        {'npwd_match_profiles', 'identifier'},
+""", ""),
+        ],
+    },
+
+    '[libs]/ps_lib/Config.lua': {
+        'why': 'banking set to Renewed-Banking, which this pack uses (the default "qb" expects qb-banking).',
+        'edits': [
+            ('Config.Banking = "qb" -- qb, okok, Renewed, none', 'Config.Banking = "Renewed" -- qb, okok, Renewed, none'),
+        ],
+    },
+
+    '[jobs]/jim-mining/config.lua': {
+        'why': "the mining store sells Qbox's `water` item (this pack has no `water_bottle`).",
+        'edits': [
+            ('{ name = "water_bottle", price = 2,', '{ name = "water", price = 2,'),
+        ],
+    },
+
+    '[qol]/gldnrmz-elevators/config.lua': {
+        'why': 'PaletoBayMedical removed: it was a copy of LosSantosMedical (same coordinates), so the two overlapped.',
+        'edits': [
+            ("""    PaletoBayMedical = {
+        {
+            coords = vector3(90.68, -399.31, 84.4),
+            heading = 160.0,
+            level = "Floor 7",
+            label = "Helipad",
+            prompt = "Use Elevator",
+            jobs = {
+                ["police"] = 0,
+                ["ambulance"] = 0,
+            },
+        },
+        {
+            coords = vector3(96.86, -419.29, 39.38),
+            heading = 340.0,
+            level = "Floor 0",
+            label = "Ground Floor",
+            prompt = "Use Elevator",
+            jobs = {
+                ["police"] = 0,
+                ["ambulance"] = 0,
+            },
+        },
+    },
+
+""", ""),
+        ],
+    },
+
     '[qol]/gldnrmz-smallresources/config.lua': {
         'why': 'noHelmet off, because qbx_smallresources already does it (as the original comment notes).',
         'edits': [

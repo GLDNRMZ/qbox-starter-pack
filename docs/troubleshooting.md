@@ -24,6 +24,9 @@ Read the **first** error, not the last. One missing resource causes a chain of e
 | `bl_bridge` errors about `ox_core` | `pack.cfg` isn't loaded. `server.cfg` needs the line `exec pack.cfg`. |
 | `oxmysql` connection errors | The `mysql_connection_string` in `server.cfg` is wrong. txAdmin wrote it during install; check the password. |
 | A version check warning ("a newer version is available") | Safe to ignore. The pack pins versions that were tested together. |
+| `No such export RegisterShop in resource ox_inventory` | ox_inventory was still starting when another resource called it. This can happen on a very slow first start. Restart the server; if it keeps happening, report it with your log. |
+| `Argument count mismatch` or `No such command ...` right at startup | A `.cfg` line is broken: usually a `set` with nothing in the quotes, or a semicolon somewhere in the line. |
+| Lots of `took 500ms to execute a query` lines on the first start | Normal: resources are creating their database tables. They stop after the first start. |
 
 ## In game
 

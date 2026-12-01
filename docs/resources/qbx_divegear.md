@@ -6,7 +6,7 @@
 |---|---|
 | Creator | [qbox-project](https://github.com/qbox-project) |
 | Source | [github.com/qbox-project/qbx_divegear](https://github.com/qbox-project/qbx_divegear) |
-| Version in this pack | release `v1.0.1` |
+| Version in this pack | commit `f20a88cb2e` |
 | License | GPL-3.0 |
 | Installed at | `resources/[qbx]/qbx_divegear` |
 

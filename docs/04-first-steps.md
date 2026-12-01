@@ -20,7 +20,7 @@ Open `pack.cfg` in your server folder (txAdmin: **CFG Editor** can open it, or u
 - `qbx:motd`: the welcome message players see in chat.
 - `sd_fivemanage_key`: lets the phone save photos, videos and voice memos. Free, see [optional keys](05-optional-keys.md).
 
-Restart the server after changing it.
+Restart the server after changing it. Two rules for `.cfg` files: a line that starts with `#` is switched off (remove the `#` to switch it on), and never type a semicolon (`;`), not even in a comment, because FiveM reads it as the start of a new command.
 
 Also worth a look:
 
@@ -75,5 +75,6 @@ Each resource's `PACK_README.md` lists its own commands and keys.
 - Look through the job list and pay in `jobs.lua`, and shop prices in each resource's config.
 - Make sure only your staff have admin. Check `permissions.cfg`.
 - Set up backups for your database (txAdmin can schedule restarts; your host may offer database backups).
+- Back up `resources/[phone]/sd-phone/.secret`. sd-phone creates it on first start to encrypt saved passwords; if it is lost, every phone account has to reset its password.
 
 Next: [5. Optional keys](05-optional-keys.md)

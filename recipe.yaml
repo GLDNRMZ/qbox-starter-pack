@@ -2,7 +2,7 @@
 $engine: 3
 $onesync: on
 name: "Qbox Starter Pack"
-version: "0.1.1"
+version: "0.1.2"
 author: "GLDNRMZ"
 description: "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version."
 
@@ -18,15 +18,15 @@ tasks:
     src: "./tmp/x/qbox-base/txAdminRecipe-0a12aa7c3e023b9d22264db4fb200d5183321b56"
     dest: "./tmp/qbox"
 
-  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.1)
+  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.2)
   - action: download_file
-    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.1"
+    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.2"
     path: "./tmp/dl/pack.zip"
   - action: unzip
     src: "./tmp/dl/pack.zip"
     dest: "./tmp/x/pack"
   - action: move_path
-    src: "./tmp/x/pack/qbox-starter-pack-0.1.1"
+    src: "./tmp/x/pack/qbox-starter-pack-0.1.2"
     dest: "./tmp/pack"
   - action: move_path
     src: "./tmp/pack/server/server.cfg"
@@ -176,25 +176,25 @@ tasks:
 
   # [qbx]
   - action: download_file
-    url: "https://github.com/qbox-project/qbx_core/releases/download/v1.24.1/qbx_core.zip"
+    url: "https://codeload.github.com/qbox-project/qbx_core/zip/5e43f63e9cf484549074ced8fee470520d4973d7"
     path: "./tmp/dl/qbx_core.zip"
   - action: unzip
     src: "./tmp/dl/qbx_core.zip"
     dest: "./tmp/x/qbx_core"
   - action: move_path
-    src: "./tmp/x/qbx_core/qbx_core"
+    src: "./tmp/x/qbx_core/qbx_core-5e43f63e9cf484549074ced8fee470520d4973d7"
     dest: "./resources/[qbx]/qbx_core"
     overwrite: true
   - action: query_database
     file: "./resources/[qbx]/qbx_core/qbx_core.sql"
   - action: download_file
-    url: "https://github.com/qbox-project/qbx_vehicles/releases/download/v1.4.2/qbx_vehicles.zip"
+    url: "https://codeload.github.com/qbox-project/qbx_vehicles/zip/571282900c229a5caf75b1aff679ba4ec0456eb0"
     path: "./tmp/dl/qbx_vehicles.zip"
   - action: unzip
     src: "./tmp/dl/qbx_vehicles.zip"
     dest: "./tmp/x/qbx_vehicles"
   - action: move_path
-    src: "./tmp/x/qbx_vehicles/qbx_vehicles"
+    src: "./tmp/x/qbx_vehicles/qbx_vehicles-571282900c229a5caf75b1aff679ba4ec0456eb0"
     dest: "./resources/[qbx]/qbx_vehicles"
     overwrite: true
   - action: query_database
@@ -234,13 +234,13 @@ tasks:
   - action: query_database
     file: "./resources/[qbx]/qbx_vehicleshop/vehshop.sql"
   - action: download_file
-    url: "https://github.com/qbox-project/qbx_hud/releases/download/v0.1.0/qbx_hud.zip"
+    url: "https://codeload.github.com/qbox-project/qbx_hud/zip/bda039db32c56ee770e35dbded7ff86f2a12fe0a"
     path: "./tmp/dl/qbx_hud.zip"
   - action: unzip
     src: "./tmp/dl/qbx_hud.zip"
     dest: "./tmp/x/qbx_hud"
   - action: move_path
-    src: "./tmp/x/qbx_hud/qbx_hud"
+    src: "./tmp/x/qbx_hud/qbx_hud-bda039db32c56ee770e35dbded7ff86f2a12fe0a"
     dest: "./resources/[qbx]/qbx_hud"
     overwrite: true
   - action: download_file
@@ -254,13 +254,13 @@ tasks:
     dest: "./resources/[qbx]/qbx_seatbelt"
     overwrite: true
   - action: download_file
-    url: "https://github.com/qbox-project/qbx_management/releases/download/v1.4.0/qbx_management.zip"
+    url: "https://codeload.github.com/qbox-project/qbx_management/zip/8e6913003d73a1e425bafae1295d8d3782636482"
     path: "./tmp/dl/qbx_management.zip"
   - action: unzip
     src: "./tmp/dl/qbx_management.zip"
     dest: "./tmp/x/qbx_management"
   - action: move_path
-    src: "./tmp/x/qbx_management/qbx_management"
+    src: "./tmp/x/qbx_management/qbx_management-8e6913003d73a1e425bafae1295d8d3782636482"
     dest: "./resources/[qbx]/qbx_management"
     overwrite: true
   - action: download_file
@@ -288,13 +288,13 @@ tasks:
   - action: query_database
     file: "./resources/[qbx]/qbx_lapraces/qbx_lapraces.sql"
   - action: download_file
-    url: "https://github.com/qbox-project/qbx_garages/releases/download/v1.1.4/qbx_garages.zip"
+    url: "https://codeload.github.com/qbox-project/qbx_garages/zip/3dcd90313212d3867fd92b5b40447424dc42dc9e"
     path: "./tmp/dl/qbx_garages.zip"
   - action: unzip
     src: "./tmp/dl/qbx_garages.zip"
     dest: "./tmp/x/qbx_garages"
   - action: move_path
-    src: "./tmp/x/qbx_garages/qbx_garages"
+    src: "./tmp/x/qbx_garages/qbx_garages-3dcd90313212d3867fd92b5b40447424dc42dc9e"
     dest: "./resources/[qbx]/qbx_garages"
     overwrite: true
   - action: download_file
@@ -318,13 +318,13 @@ tasks:
     dest: "./resources/[qbx]/qbx_medical"
     overwrite: true
   - action: download_file
-    url: "https://github.com/qbox-project/qbx_radialmenu/releases/download/v0.1.0/qbx_radialmenu.zip"
+    url: "https://codeload.github.com/qbox-project/qbx_radialmenu/zip/f7ef3aa8c069e5f060299d5317637c34f63511cc"
     path: "./tmp/dl/qbx_radialmenu.zip"
   - action: unzip
     src: "./tmp/dl/qbx_radialmenu.zip"
     dest: "./tmp/x/qbx_radialmenu"
   - action: move_path
-    src: "./tmp/x/qbx_radialmenu"
+    src: "./tmp/x/qbx_radialmenu/qbx_radialmenu-f7ef3aa8c069e5f060299d5317637c34f63511cc"
     dest: "./resources/[qbx]/qbx_radialmenu"
     overwrite: true
   - action: download_file
@@ -354,13 +354,13 @@ tasks:
   - action: query_database
     file: "./resources/[qbx]/qbx_properties/decorations.sql"
   - action: download_file
-    url: "https://github.com/qbox-project/qbx_vehiclekeys/releases/download/v1.0.2/qbx_vehiclekeys.zip"
+    url: "https://codeload.github.com/qbox-project/qbx_vehiclekeys/zip/898783c67611a1ae529a3e2f6c850361aef7e4cb"
     path: "./tmp/dl/qbx_vehiclekeys.zip"
   - action: unzip
     src: "./tmp/dl/qbx_vehiclekeys.zip"
     dest: "./tmp/x/qbx_vehiclekeys"
   - action: move_path
-    src: "./tmp/x/qbx_vehiclekeys/qbx_vehiclekeys"
+    src: "./tmp/x/qbx_vehiclekeys/qbx_vehiclekeys-898783c67611a1ae529a3e2f6c850361aef7e4cb"
     dest: "./resources/[qbx]/qbx_vehiclekeys"
     overwrite: true
   - action: download_file
@@ -424,43 +424,43 @@ tasks:
     dest: "./resources/[qbx]/qbx_storerobbery"
     overwrite: true
   - action: download_file
-    url: "https://github.com/qbox-project/qbx_spawn/releases/download/v0.1.1/qbx_spawn.zip"
+    url: "https://codeload.github.com/qbox-project/qbx_spawn/zip/41654937969da6ad7b9d35fafa9bd2ab8fba4d5c"
     path: "./tmp/dl/qbx_spawn.zip"
   - action: unzip
     src: "./tmp/dl/qbx_spawn.zip"
     dest: "./tmp/x/qbx_spawn"
   - action: move_path
-    src: "./tmp/x/qbx_spawn/qbx_spawn"
+    src: "./tmp/x/qbx_spawn/qbx_spawn-41654937969da6ad7b9d35fafa9bd2ab8fba4d5c"
     dest: "./resources/[qbx]/qbx_spawn"
     overwrite: true
   - action: download_file
-    url: "https://github.com/qbox-project/qbx_smallresources/releases/download/v0.2.0/qbx_smallresources.zip"
+    url: "https://codeload.github.com/qbox-project/qbx_smallresources/zip/2d295d2155081680d67e94bd5cbc267cd42705d4"
     path: "./tmp/dl/qbx_smallresources.zip"
   - action: unzip
     src: "./tmp/dl/qbx_smallresources.zip"
     dest: "./tmp/x/qbx_smallresources"
   - action: move_path
-    src: "./tmp/x/qbx_smallresources/qbx_smallresources"
+    src: "./tmp/x/qbx_smallresources/qbx_smallresources-2d295d2155081680d67e94bd5cbc267cd42705d4"
     dest: "./resources/[qbx]/qbx_smallresources"
     overwrite: true
   - action: download_file
-    url: "https://github.com/qbox-project/qbx_diving/releases/download/v1.1.1/qbx_diving.zip"
+    url: "https://codeload.github.com/qbox-project/qbx_diving/zip/287ea57cd2383f1a4083a1a5edb367d0fc03a401"
     path: "./tmp/dl/qbx_diving.zip"
   - action: unzip
     src: "./tmp/dl/qbx_diving.zip"
     dest: "./tmp/x/qbx_diving"
   - action: move_path
-    src: "./tmp/x/qbx_diving/qbx_diving"
+    src: "./tmp/x/qbx_diving/qbx_diving-287ea57cd2383f1a4083a1a5edb367d0fc03a401"
     dest: "./resources/[qbx]/qbx_diving"
     overwrite: true
   - action: download_file
-    url: "https://github.com/qbox-project/qbx_divegear/releases/download/v1.0.1/qbx_divegear.zip"
+    url: "https://codeload.github.com/qbox-project/qbx_divegear/zip/f20a88cb2eb13589bf934eb2c2c256d546bca122"
     path: "./tmp/dl/qbx_divegear.zip"
   - action: unzip
     src: "./tmp/dl/qbx_divegear.zip"
     dest: "./tmp/x/qbx_divegear"
   - action: move_path
-    src: "./tmp/x/qbx_divegear/qbx_divegear"
+    src: "./tmp/x/qbx_divegear/qbx_divegear-f20a88cb2eb13589bf934eb2c2c256d546bca122"
     dest: "./resources/[qbx]/qbx_divegear"
     overwrite: true
   - action: download_file
@@ -474,13 +474,13 @@ tasks:
     dest: "./resources/[qbx]/qbx_cityhall"
     overwrite: true
   - action: download_file
-    url: "https://github.com/qbox-project/qbx_truckrobbery/releases/download/v1.1.1/qbx_truckrobbery.zip"
+    url: "https://codeload.github.com/qbox-project/qbx_truckrobbery/zip/e1e91405c8161cd92f99fce052563aa84d387115"
     path: "./tmp/dl/qbx_truckrobbery.zip"
   - action: unzip
     src: "./tmp/dl/qbx_truckrobbery.zip"
     dest: "./tmp/x/qbx_truckrobbery"
   - action: move_path
-    src: "./tmp/x/qbx_truckrobbery/qbx_truckrobbery"
+    src: "./tmp/x/qbx_truckrobbery/qbx_truckrobbery-e1e91405c8161cd92f99fce052563aa84d387115"
     dest: "./resources/[qbx]/qbx_truckrobbery"
     overwrite: true
   - action: download_file
@@ -566,13 +566,13 @@ tasks:
   - action: query_database
     file: "./resources/[qbx]/qbx_drugs/qbx_drugs.sql"
   - action: download_file
-    url: "https://github.com/Qbox-project/qbx_binoculars/releases/download/v1.1.1/qbx_binoculars.zip"
+    url: "https://codeload.github.com/Qbox-project/qbx_binoculars/zip/8accc3d7daef67cb660d7c238fd46362bfd4351b"
     path: "./tmp/dl/qbx_binoculars.zip"
   - action: unzip
     src: "./tmp/dl/qbx_binoculars.zip"
     dest: "./tmp/x/qbx_binoculars"
   - action: move_path
-    src: "./tmp/x/qbx_binoculars/qbx_binoculars"
+    src: "./tmp/x/qbx_binoculars/qbx_binoculars-8accc3d7daef67cb660d7c238fd46362bfd4351b"
     dest: "./resources/[qbx]/qbx_binoculars"
     overwrite: true
   - action: download_file
@@ -586,23 +586,23 @@ tasks:
     dest: "./resources/[qbx]/qbx_carwash"
     overwrite: true
   - action: download_file
-    url: "https://github.com/Qbox-project/qbx_fireworks/releases/download/v1.3.0/qbx_fireworks.zip"
+    url: "https://codeload.github.com/Qbox-project/qbx_fireworks/zip/ab8de4bac4f30fe230de2c824d78f00babdbe557"
     path: "./tmp/dl/qbx_fireworks.zip"
   - action: unzip
     src: "./tmp/dl/qbx_fireworks.zip"
     dest: "./tmp/x/qbx_fireworks"
   - action: move_path
-    src: "./tmp/x/qbx_fireworks/qbx_fireworks"
+    src: "./tmp/x/qbx_fireworks/qbx_fireworks-ab8de4bac4f30fe230de2c824d78f00babdbe557"
     dest: "./resources/[qbx]/qbx_fireworks"
     overwrite: true
   - action: download_file
-    url: "https://github.com/Qbox-project/qbx_customs/releases/download/v0.1.0/qbx_customs.zip"
+    url: "https://codeload.github.com/Qbox-project/qbx_customs/zip/31d6c96e5a1ea5a885fbd110267f7d5e164fb32f"
     path: "./tmp/dl/qbx_customs.zip"
   - action: unzip
     src: "./tmp/dl/qbx_customs.zip"
     dest: "./tmp/x/qbx_customs"
   - action: move_path
-    src: "./tmp/x/qbx_customs/qbx_customs"
+    src: "./tmp/x/qbx_customs/qbx_customs-31d6c96e5a1ea5a885fbd110267f7d5e164fb32f"
     dest: "./resources/[qbx]/qbx_customs"
     overwrite: true
   - action: download_file

@@ -6,7 +6,7 @@
 |---|---|
 | Creator | [qbox-project](https://github.com/qbox-project) |
 | Source | [github.com/qbox-project/qbx_vehicles](https://github.com/qbox-project/qbx_vehicles) |
-| Version in this pack | release `v1.4.2` |
+| Version in this pack | commit `571282900c` |
 | License | GPL-3.0 |
 | Installed at | `resources/[qbx]/qbx_vehicles` |
 

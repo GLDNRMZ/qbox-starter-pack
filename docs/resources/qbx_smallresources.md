@@ -6,7 +6,7 @@
 |---|---|
 | Creator | [qbox-project](https://github.com/qbox-project) |
 | Source | [github.com/qbox-project/qbx_smallresources](https://github.com/qbox-project/qbx_smallresources) |
-| Version in this pack | release `v0.2.0` |
+| Version in this pack | commit `2d295d2155` |
 | License | GPL-3.0 |
 | Installed at | `resources/[qbx]/qbx_smallresources` |
 
@@ -16,13 +16,15 @@ Many small gameplay features: consumables, crouch (**K**), cruise control, AFK k
 
 ## Commands and keys
 
-Commands found in the code (some are admin-only or need a job): `/clip`, `/delclip`, `/editor`, `/record`, `/saveclip`
+Commands found in the code (some are admin-only or need a job): `/clip`, `/delclip`, `/editor`, `/record`, `/saveclip`, `/staticemitters`
 
 Default keys (players can rebind them in Settings > Key Bindings > FiveM):
 
+- **E** - Interact with an elevator
 - **E** - Tackle
-- **E** - entry through passage
+- **E** - first keybind to push vehicle
 - **K** - Crouch
+- **LSHIFT** - second keybind to push vehicle
 - **Y**
 
 ## Set up by this pack
@@ -33,7 +35,7 @@ Installed as the creator released it. Nothing to configure to get started.
 
 - Each feature has its own folder and config.
 
-Config files: `qbx_consumables/config.lua`, `qbx_disableservices/config.lua`, `qbx_entitiesblacklist/config.lua`, `qbx_hudcomponents/config.lua`, `qbx_ignore/config.lua`, `qbx_recoils/config.lua`
+Config files: `qbx_consumables/config.lua`, `qbx_disableservices/config.lua`, `qbx_entitiesblacklist/config.lua`, `qbx_hudcomponents/config.lua`, `qbx_ignore/config.lua`, `qbx_recoils/config.lua`, `qbx_staticemitters/config.lua`
 
 ## Needs these resources
 

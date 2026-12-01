@@ -6,7 +6,7 @@
 |---|---|
 | Creator | [qbox-project](https://github.com/qbox-project) |
 | Source | [github.com/qbox-project/qbx_radialmenu](https://github.com/qbox-project/qbx_radialmenu) |
-| Version in this pack | release `v0.1.0` |
+| Version in this pack | commit `f7ef3aa8c0` |
 | License | GPL-3.0 |
 | Installed at | `resources/[qbx]/qbx_radialmenu` |
 
@@ -28,7 +28,7 @@ Installed as the creator released it. Nothing to configure to get started.
 
 ## Settings worth knowing
 
-Config files: `config.lua`
+Config files: `config/client.lua`
 
 ## Getting help
 

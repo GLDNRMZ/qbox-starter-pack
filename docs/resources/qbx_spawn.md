@@ -6,7 +6,7 @@
 |---|---|
 | Creator | [qbox-project](https://github.com/qbox-project) |
 | Source | [github.com/qbox-project/qbx_spawn](https://github.com/qbox-project/qbx_spawn) |
-| Version in this pack | release `v0.1.1` |
+| Version in this pack | commit `4165493796` |
 | License | GPL-3.0 |
 | Installed at | `resources/[qbx]/qbx_spawn` |
 

@@ -6,7 +6,7 @@
 |---|---|
 | Creator | [qbox-project](https://github.com/qbox-project) |
 | Source | [github.com/qbox-project/qbx_core](https://github.com/qbox-project/qbx_core) |
-| Version in this pack | release `v1.24.1` |
+| Version in this pack | commit `5e43f63e9c` |
 | License | GPL-3.0 |
 | Installed at | `resources/[qbx]/qbx_core` |
 
@@ -24,7 +24,7 @@ Commands found in the code (some are admin-only or need a job): `/addjob`, `/add
 - `shared/jobs.lua`: Qbox's jobs plus a Burgershot job for randol_burgershot.
 - `server.cfg` allows 3 jobs per player for randol_multijob.
 - Database tables imported during install: `qbx_core.sql`.
-- Files replaced with the pack's version: `config/shared.lua`, `shared/jobs.lua`.
+- Files replaced with the pack's version: `config/server.lua`, `config/shared.lua`, `shared/jobs.lua`.
 
 ## Settings worth knowing
 

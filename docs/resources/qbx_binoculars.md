@@ -6,7 +6,7 @@
 |---|---|
 | Creator | [Qbox-project](https://github.com/Qbox-project) |
 | Source | [github.com/Qbox-project/qbx_binoculars](https://github.com/Qbox-project/qbx_binoculars) |
-| Version in this pack | release `v1.1.1` |
+| Version in this pack | commit `8accc3d7da` |
 | License | GPL-3.0 |
 | Installed at | `resources/[qbx]/qbx_binoculars` |
 

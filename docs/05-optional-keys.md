@@ -8,7 +8,10 @@ Without this key the phone works, but the Camera, Photos and Voice Memos apps ca
 
 1. Make a free account at <https://fivemanage.com>.
 2. Open the **Tokens** tab, click **Create Token** and choose the type **Media**.
-3. In `pack.cfg`: `set sd_fivemanage_key "your-token"`
+3. In `pack.cfg`, find the line `# set sd_fivemanage_key "your-token"`, remove the `#` at the start, and put your token between the quotes:
+   ```
+   set sd_fivemanage_key "paste-your-token-here"
+   ```
 
 sd-phone can also upload to the Qbox CDN or FiveMesh instead. See the phone's install docs: <https://docs.samueldev.shop/resources/phone/installation>.
 

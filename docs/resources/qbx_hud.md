@@ -6,7 +6,7 @@
 |---|---|
 | Creator | [qbox-project](https://github.com/qbox-project) |
 | Source | [github.com/qbox-project/qbx_hud](https://github.com/qbox-project/qbx_hud) |
-| Version in this pack | release `v0.1.0` |
+| Version in this pack | commit `bda039db32` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
 | Installed at | `resources/[qbx]/qbx_hud` |
 

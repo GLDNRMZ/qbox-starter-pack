@@ -6,7 +6,7 @@
 |---|---|
 | Creator | [Qbox-project](https://github.com/Qbox-project) |
 | Source | [github.com/Qbox-project/qbx_fireworks](https://github.com/Qbox-project/qbx_fireworks) |
-| Version in this pack | release `v1.3.0` |
+| Version in this pack | commit `ab8de4bac4` |
 | License | GPL-3.0 |
 | Installed at | `resources/[qbx]/qbx_fireworks` |
 

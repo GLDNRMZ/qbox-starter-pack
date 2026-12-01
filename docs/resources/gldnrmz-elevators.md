@@ -16,7 +16,7 @@ Multi-floor elevators that can be locked by job, grade, item or citizen ID.
 
 ## Set up by this pack
 
-Installed as the creator released it. Nothing to configure to get started.
+- Files replaced with the pack's version: `config.lua`.
 
 ## Settings worth knowing
 

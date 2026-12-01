@@ -6,7 +6,7 @@
 |---|---|
 | Creator | [qbox-project](https://github.com/qbox-project) |
 | Source | [github.com/qbox-project/qbx_management](https://github.com/qbox-project/qbx_management) |
-| Version in this pack | release `v1.4.0` |
+| Version in this pack | commit `8e6913003d` |
 | License | GPL-3.0 |
 | Installed at | `resources/[qbx]/qbx_management` |
 

@@ -6,7 +6,7 @@
 |---|---|
 | Creator | [qbox-project](https://github.com/qbox-project) |
 | Source | [github.com/qbox-project/qbx_diving](https://github.com/qbox-project/qbx_diving) |
-| Version in this pack | release `v1.1.1` |
+| Version in this pack | commit `287ea57cd2` |
 | License | GPL-3.0 |
 | Installed at | `resources/[qbx]/qbx_diving` |
 

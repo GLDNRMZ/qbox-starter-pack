@@ -6,7 +6,7 @@
 |---|---|
 | Creator | [Qbox-project](https://github.com/Qbox-project) |
 | Source | [github.com/Qbox-project/qbx_customs](https://github.com/Qbox-project/qbx_customs) |
-| Version in this pack | release `v0.1.0` |
+| Version in this pack | commit `31d6c96e5a` |
 | License | GPL-3.0 |
 | Installed at | `resources/[qbx]/qbx_customs` |
 

@@ -13,10 +13,11 @@ return {
     -- Weighted prize pool. `chance` is a weight, not a percent: a prize's odds are chance / sum of all chances.
     -- Use `item` for inventory items, or `account` to pay straight into a framework account.
     prizes = {
+        -- Cash weights are tuned so cash pays out about $4 per $10 play on average (the resource warns if
+        -- cash alone pays more than a play costs).
         { account = 'money',          chance = 75, amount = 10,   label = 'Cash' },
-        { account = 'money',          chance = 50, amount = 50,   label = 'Cash' },
-        { account = 'money',          chance = 25, amount = 100,  label = 'Cash' },
-        { account = 'money',          chance = 10, amount = 1000, label = 'Cash' },
+        { account = 'money',          chance = 30, amount = 50,   label = 'Cash' },
+        { account = 'money',          chance = 10, amount = 100,  label = 'Cash' },
         { item = 'sprunk',            chance = 50, amount = 1,    label = 'Sprunk' },
         { item = 'burger-fries',      chance = 40, amount = 1,    label = 'Fries' },
         { item = 'burger-softdrink',  chance = 40, amount = 1,    label = 'Soft Drink' },

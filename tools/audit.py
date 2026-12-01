@@ -112,6 +112,26 @@ def main():
                     continue
                 print(f'  {name:28} needs {d}')
 
+    print('\n== .cfg lines FiveM will misread (semicolons outside quotes, empty set values)')
+    for cfg in sorted(glob.glob(os.path.join(a.server, '*.cfg'))):
+        for n, line in enumerate(open(cfg, encoding='utf8', errors='ignore'), 1):
+            outside = re.sub(r'"[^"]*"', '""', line)
+            if ';' in outside:
+                print(f'  {os.path.basename(cfg)}:{n}: semicolon starts a new command: {line.strip()[:90]}')
+            if re.match(r'\s*set[rs]?\s+\S+\s+""\s*(#.*)?$', line):
+                print(f'  {os.path.basename(cfg)}:{n}: empty value ("Argument count mismatch"): {line.strip()[:90]}')
+
+    if 'deps' in sections:
+        print('\n== Files included from other resources (@resource/file) that do not exist')
+        for name, paths in sorted(resources.items()):
+            m = strip_lua_comments(manifest_text(paths[0]))
+            for inc in sorted(set(re.findall(r"""['"]@([\w\-]+)/([^'"]+)['"]""", m))):
+                res_name, rel = inc
+                if '*' in rel or res_name not in resources:
+                    continue
+                if not os.path.exists(lp(os.path.join(resources[res_name][0], rel))):
+                    print(f'  {name:28} includes @{res_name}/{rel} (missing)')
+
     if 'ui' in sections:
         print('\n== Missing ui_page / files (often an unbuilt web UI)')
         for name, paths in sorted(resources.items()):

@@ -6,7 +6,7 @@
 |---|---|
 | Creator | [qbox-project](https://github.com/qbox-project) |
 | Source | [github.com/qbox-project/qbx_vehiclekeys](https://github.com/qbox-project/qbx_vehiclekeys) |
-| Version in this pack | release `v1.0.2` |
+| Version in this pack | commit `898783c676` |
 | License | GPL-3.0 |
 | Installed at | `resources/[qbx]/qbx_vehiclekeys` |
 

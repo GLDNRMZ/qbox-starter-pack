@@ -23,6 +23,7 @@ Commands found in the code (some are admin-only or need a job): `/coordGrab`, `/
 ## Set up by this pack
 
 - Database tables imported during install: `modules/ORM/server/orm.sql`.
+- Files replaced with the pack's version: `Config.lua`.
 
 ## Settings worth knowing
 

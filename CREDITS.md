@@ -126,35 +126,35 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | Resource | License | Version |
 |---|---|---|
 | [mm_radio](https://github.com/qbox-project/mm_radio) | GPL-3.0 | release `v0.2.1` |
-| [qbx_core](https://github.com/qbox-project/qbx_core) | GPL-3.0 | release `v1.24.1` |
-| [qbx_vehicles](https://github.com/qbox-project/qbx_vehicles) | GPL-3.0 | release `v1.4.2` |
+| [qbx_core](https://github.com/qbox-project/qbx_core) | GPL-3.0 | commit `5e43f63e9c` |
+| [qbx_vehicles](https://github.com/qbox-project/qbx_vehicles) | GPL-3.0 | commit `571282900c` |
 | [qbx_scoreboard](https://github.com/qbox-project/qbx_scoreboard) | GPL-3.0 | commit `7fe041f640` |
 | [qbx_vehiclesales](https://github.com/qbox-project/qbx_vehiclesales) | GPL-3.0 | commit `123ede5499` |
 | [qbx_vehicleshop](https://github.com/qbox-project/qbx_vehicleshop) | GPL-3.0 | commit `9502c6494c` |
-| [qbx_hud](https://github.com/qbox-project/qbx_hud) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | release `v0.1.0` |
+| [qbx_hud](https://github.com/qbox-project/qbx_hud) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `bda039db32` |
 | [qbx_seatbelt](https://github.com/qbox-project/qbx_seatbelt) | GPL-3.0 | commit `05d4d47a23` |
-| [qbx_management](https://github.com/qbox-project/qbx_management) | GPL-3.0 | release `v1.4.0` |
+| [qbx_management](https://github.com/qbox-project/qbx_management) | GPL-3.0 | commit `8e6913003d` |
 | [qbx_weed](https://github.com/qbox-project/qbx_weed) | GPL-3.0 | commit `04fe6bac0f` |
 | [qbx_lapraces](https://github.com/qbox-project/qbx_lapraces) | GPL-3.0 | commit `5b7d8339ff` |
-| [qbx_garages](https://github.com/qbox-project/qbx_garages) | GPL-3.0 | release `v1.1.4` |
+| [qbx_garages](https://github.com/qbox-project/qbx_garages) | GPL-3.0 | commit `3dcd903132` |
 | [qbx_ambulancejob](https://github.com/qbox-project/qbx_ambulancejob) | GPL-3.0 | commit `0c2ca3c291` |
 | [qbx_medical](https://github.com/qbox-project/qbx_medical) | GPL-3.0 | commit `b5649d28c9` |
-| [qbx_radialmenu](https://github.com/qbox-project/qbx_radialmenu) | GPL-3.0 | release `v0.1.0` |
+| [qbx_radialmenu](https://github.com/qbox-project/qbx_radialmenu) | GPL-3.0 | commit `f7ef3aa8c0` |
 | [qbx_police](https://github.com/qbox-project/qbx_police) | GPL-3.0 | commit `7fa438fc17` |
 | [qbx_properties](https://github.com/qbox-project/qbx_properties) | GPL-3.0 | commit `9bbdb43d1c` |
-| [qbx_vehiclekeys](https://github.com/qbox-project/qbx_vehiclekeys) | GPL-3.0 | release `v1.0.2` |
+| [qbx_vehiclekeys](https://github.com/qbox-project/qbx_vehiclekeys) | GPL-3.0 | commit `898783c676` |
 | [qbx_mechanicjob](https://github.com/qbox-project/qbx_mechanicjob) | GPL-3.0 | commit `df4f23fcd0` |
 | [qbx_vineyard](https://github.com/qbox-project/qbx_vineyard) | GPL-3.0 | commit `8a9214b2df` |
 | [qbx_scrapyard](https://github.com/qbox-project/qbx_scrapyard) | GPL-3.0 | commit `f175d09f2c` |
 | [qbx_towjob](https://github.com/qbox-project/qbx_towjob) | GPL-3.0 | commit `b396db0229` |
 | [qbx_streetraces](https://github.com/qbox-project/qbx_streetraces) | GPL-3.0 | commit `8495bcd1db` |
 | [qbx_storerobbery](https://github.com/qbox-project/qbx_storerobbery) | GPL-3.0 | commit `9ba1cc7f76` |
-| [qbx_spawn](https://github.com/qbox-project/qbx_spawn) | GPL-3.0 | release `v0.1.1` |
-| [qbx_smallresources](https://github.com/qbox-project/qbx_smallresources) | GPL-3.0 | release `v0.2.0` |
-| [qbx_diving](https://github.com/qbox-project/qbx_diving) | GPL-3.0 | release `v1.1.1` |
-| [qbx_divegear](https://github.com/qbox-project/qbx_divegear) | GPL-3.0 | release `v1.0.1` |
+| [qbx_spawn](https://github.com/qbox-project/qbx_spawn) | GPL-3.0 | commit `4165493796` |
+| [qbx_smallresources](https://github.com/qbox-project/qbx_smallresources) | GPL-3.0 | commit `2d295d2155` |
+| [qbx_diving](https://github.com/qbox-project/qbx_diving) | GPL-3.0 | commit `287ea57cd2` |
+| [qbx_divegear](https://github.com/qbox-project/qbx_divegear) | GPL-3.0 | commit `f20a88cb2e` |
 | [qbx_cityhall](https://github.com/qbox-project/qbx_cityhall) | GPL-3.0 | commit `9c1cd7aefd` |
-| [qbx_truckrobbery](https://github.com/qbox-project/qbx_truckrobbery) | GPL-3.0 | release `v1.1.1` |
+| [qbx_truckrobbery](https://github.com/qbox-project/qbx_truckrobbery) | GPL-3.0 | commit `e1e91405c8` |
 | [qbx_pawnshop](https://github.com/qbox-project/qbx_pawnshop) | GPL-3.0 | commit `7ced9287b2` |
 | [qbx_taxijob](https://github.com/qbox-project/qbx_taxijob) | GPL-3.0 | commit `f386f56bd3` |
 | [qbx_busjob](https://github.com/qbox-project/qbx_busjob) | GPL-3.0 | commit `816f1aecec` |
@@ -170,10 +170,10 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 
 | Resource | License | Version |
 |---|---|---|
-| [qbx_binoculars](https://github.com/Qbox-project/qbx_binoculars) | GPL-3.0 | release `v1.1.1` |
+| [qbx_binoculars](https://github.com/Qbox-project/qbx_binoculars) | GPL-3.0 | commit `8accc3d7da` |
 | [qbx_carwash](https://github.com/Qbox-project/qbx_carwash) | GPL-3.0 | commit `25193dbed7` |
-| [qbx_fireworks](https://github.com/Qbox-project/qbx_fireworks) | GPL-3.0 | release `v1.3.0` |
-| [qbx_customs](https://github.com/Qbox-project/qbx_customs) | GPL-3.0 | release `v0.1.0` |
+| [qbx_fireworks](https://github.com/Qbox-project/qbx_fireworks) | GPL-3.0 | commit `ab8de4bac4` |
+| [qbx_customs](https://github.com/Qbox-project/qbx_customs) | GPL-3.0 | commit `31d6c96e5a` |
 | [qbx_chat_theme](https://github.com/Qbox-project/qbx_chat_theme) | GPL-3.0 | commit `2be7c7a8e1` |
 
 ## [QuantumMalice](https://github.com/QuantumMalice)

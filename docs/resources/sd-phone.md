@@ -32,6 +32,7 @@ Commands found in the code (some are admin-only or need a job): `/answerPhoneCal
 ## Settings worth knowing
 
 - **Camera, Photos and Voice Memos need a free Fivemanage Media token**: set `sd_fivemanage_key` in `pack.cfg` (see docs/05-optional-keys.md).
+- **Back up the `.secret` file** in this folder. sd-phone creates it on first start to encrypt saved passwords; losing it forces every phone account through a password reset.
 - Video calls between players on different networks need a TURN server (optional, Cloudflare's is free).
 - Also answers to the lb-phone, qb-phone and other phone export names, so scripts written for those phones work.
 
