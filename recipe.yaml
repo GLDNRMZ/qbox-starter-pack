@@ -2,7 +2,7 @@
 $engine: 3
 $onesync: on
 name: "Qbox Starter Pack"
-version: "0.1.9"
+version: "0.1.10"
 author: "GLDNRMZ"
 description: "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version."
 
@@ -18,15 +18,15 @@ tasks:
     src: "./tmp/x/qbox-base/txAdminRecipe-0a12aa7c3e023b9d22264db4fb200d5183321b56"
     dest: "./tmp/qbox"
 
-  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.9)
+  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.10)
   - action: download_file
-    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.9"
+    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.10"
     path: "./tmp/dl/pack.zip"
   - action: unzip
     src: "./tmp/dl/pack.zip"
     dest: "./tmp/x/pack"
   - action: move_path
-    src: "./tmp/x/pack/qbox-starter-pack-0.1.9"
+    src: "./tmp/x/pack/qbox-starter-pack-0.1.10"
     dest: "./tmp/pack"
   - action: move_path
     src: "./tmp/pack/server/server.cfg"
@@ -775,6 +775,70 @@ tasks:
   - action: query_database
     file: "./resources/[other]/lwk_bank/sql/install.sql"
   - action: download_file
+    url: "https://codeload.github.com/xrb-script/xrb-hunting/zip/4459517bd2ba963c329c819501ebecf277df76e2"
+    path: "./tmp/dl/xrb-hunting.zip"
+  - action: unzip
+    src: "./tmp/dl/xrb-hunting.zip"
+    dest: "./tmp/x/xrb-hunting"
+  - action: move_path
+    src: "./tmp/x/xrb-hunting/xrb-hunting-4459517bd2ba963c329c819501ebecf277df76e2"
+    dest: "./resources/[other]/xrb-hunting"
+    overwrite: true
+  - action: download_file
+    url: "https://codeload.github.com/trclassic92/tr-lumberjack/zip/e23d1e73f955b128f1bb65e9e1bd74b474b2d42b"
+    path: "./tmp/dl/tr-lumberjack.zip"
+  - action: unzip
+    src: "./tmp/dl/tr-lumberjack.zip"
+    dest: "./tmp/x/tr-lumberjack"
+  - action: move_path
+    src: "./tmp/x/tr-lumberjack/tr-lumberjack-e23d1e73f955b128f1bb65e9e1bd74b474b2d42b"
+    dest: "./resources/[other]/tr-lumberjack"
+    overwrite: true
+  - action: download_file
+    url: "https://codeload.github.com/BVVS77/0g_parceldelivery/zip/6f30ab793f2ad43c990f0d6cd4b4d26ea113cd10"
+    path: "./tmp/dl/0g_parceldelivery.zip"
+  - action: unzip
+    src: "./tmp/dl/0g_parceldelivery.zip"
+    dest: "./tmp/x/0g_parceldelivery"
+  - action: move_path
+    src: "./tmp/x/0g_parceldelivery/0g_parceldelivery-6f30ab793f2ad43c990f0d6cd4b4d26ea113cd10"
+    dest: "./resources/[other]/0g_parceldelivery"
+    overwrite: true
+
+  # [anox]
+  - action: download_file
+    url: "https://codeload.github.com/ANoXShadow/anox-itservice/zip/ddb155d3f67bf5da7ecd9daeab8a9acab42560f7"
+    path: "./tmp/dl/anox-itservice.zip"
+  - action: unzip
+    src: "./tmp/dl/anox-itservice.zip"
+    dest: "./tmp/x/anox-itservice"
+  - action: move_path
+    src: "./tmp/x/anox-itservice/anox-itservice-ddb155d3f67bf5da7ecd9daeab8a9acab42560f7"
+    dest: "./resources/[anox]/anox-itservice"
+    overwrite: true
+  - action: download_file
+    url: "https://codeload.github.com/ANoXShadow/anox-fooddelivery/zip/d283d0e2c11a03457169ff5f543f6a27a20f25ff"
+    path: "./tmp/dl/anox-fooddelivery.zip"
+  - action: unzip
+    src: "./tmp/dl/anox-fooddelivery.zip"
+    dest: "./tmp/x/anox-fooddelivery"
+  - action: move_path
+    src: "./tmp/x/anox-fooddelivery/anox-fooddelivery-d283d0e2c11a03457169ff5f543f6a27a20f25ff"
+    dest: "./resources/[anox]/anox-fooddelivery"
+    overwrite: true
+  - action: download_file
+    url: "https://codeload.github.com/ANoXShadow/anox-cardelivery/zip/b8645253ccd38350b6db8d5c6c043c1915ca050d"
+    path: "./tmp/dl/anox-cardelivery.zip"
+  - action: unzip
+    src: "./tmp/dl/anox-cardelivery.zip"
+    dest: "./tmp/x/anox-cardelivery"
+  - action: move_path
+    src: "./tmp/x/anox-cardelivery/anox-cardelivery-b8645253ccd38350b6db8d5c6c043c1915ca050d"
+    dest: "./resources/[anox]/anox-cardelivery"
+    overwrite: true
+
+  # [other]
+  - action: download_file
     url: "https://codeload.github.com/jgscripts/jg-stress-addon/zip/7599c7bb9cfbee8dadaf2c01aebf644516095482"
     path: "./tmp/dl/jg-stress-addon.zip"
   - action: unzip
@@ -868,6 +932,26 @@ tasks:
     overwrite: true
   - action: query_database
     file: "./resources/[libs]/ps_lib/modules/ORM/server/orm.sql"
+  - action: download_file
+    url: "https://codeload.github.com/xrb-script/xrb-lib/zip/95139576a7d4c3ebff6dd48bb18a5aef6c563bec"
+    path: "./tmp/dl/xrb-lib.zip"
+  - action: unzip
+    src: "./tmp/dl/xrb-lib.zip"
+    dest: "./tmp/x/xrb-lib"
+  - action: move_path
+    src: "./tmp/x/xrb-lib/xrb-lib-95139576a7d4c3ebff6dd48bb18a5aef6c563bec"
+    dest: "./resources/[libs]/xrb-lib"
+    overwrite: true
+  - action: download_file
+    url: "https://codeload.github.com/MT-Scripts/mt_lib/zip/8978039de7b24dc5470db6a0d7c1db08bcf1bc41"
+    path: "./tmp/dl/mt_lib.zip"
+  - action: unzip
+    src: "./tmp/dl/mt_lib.zip"
+    dest: "./tmp/x/mt_lib"
+  - action: move_path
+    src: "./tmp/x/mt_lib/mt_lib-8978039de7b24dc5470db6a0d7c1db08bcf1bc41"
+    dest: "./resources/[libs]/mt_lib"
+    overwrite: true
   - action: download_file
     url: "https://github.com/mkafrin/PolyZone/releases/download/v2.6.2/PolyZone.zip"
     path: "./tmp/dl/PolyZone.zip"
@@ -1748,6 +1832,14 @@ tasks:
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
+    src: "./resources/[other]/xrb-hunting/images"
+    dest: "./resources/[ox]/ox_inventory/web/images"
+    overwrite: false
+  - action: copy_path
+    src: "./resources/[other]/tr-lumberjack/images"
+    dest: "./resources/[ox]/ox_inventory/web/images"
+    overwrite: false
+  - action: copy_path
     src: "./resources/[samuel]/sd-phone/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
@@ -2304,6 +2396,30 @@ tasks:
     dest: "./resources/[other]/lwk_bank/PACK_README.md"
     overwrite: true
   - action: copy_path
+    src: "./tmp/pack/docs/resources/xrb-hunting.md"
+    dest: "./resources/[other]/xrb-hunting/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/tr-lumberjack.md"
+    dest: "./resources/[other]/tr-lumberjack/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/0g_parceldelivery.md"
+    dest: "./resources/[other]/0g_parceldelivery/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/anox-itservice.md"
+    dest: "./resources/[anox]/anox-itservice/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/anox-fooddelivery.md"
+    dest: "./resources/[anox]/anox-fooddelivery/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/anox-cardelivery.md"
+    dest: "./resources/[anox]/anox-cardelivery/PACK_README.md"
+    overwrite: true
+  - action: copy_path
     src: "./tmp/pack/docs/resources/jg-stress-addon.md"
     dest: "./resources/[other]/jg-stress-addon/PACK_README.md"
     overwrite: true
@@ -2338,6 +2454,14 @@ tasks:
   - action: copy_path
     src: "./tmp/pack/docs/resources/ps_lib.md"
     dest: "./resources/[libs]/ps_lib/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/xrb-lib.md"
+    dest: "./resources/[libs]/xrb-lib/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/mt_lib.md"
+    dest: "./resources/[libs]/mt_lib/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/PolyZone.md"

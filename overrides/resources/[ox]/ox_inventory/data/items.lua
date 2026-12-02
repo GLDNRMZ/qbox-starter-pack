@@ -833,6 +833,201 @@ return {
         client = { image = 'nui://lwk_bank/images/bank_receipt.png', export = 'lwk_bank.useReceipt' },
     },
 
+    -- ===== xrb-hunting =====
+    -- xrb-script/xrb-hunting (Apache-2.0), items.txt
+    ['skining_knife'] = {
+        label = 'Skining Knife',
+        weight = 200,
+        stack = true,
+    },
+
+    ['boar_meat'] = {
+        label = 'Boar Meat',
+        weight = 500,
+        stack = true,
+    },
+
+    ['boar_skin'] = {
+        label = 'Boar Skin',
+        weight = 700,
+        stack = true,
+    },
+
+    ['deer_meat'] = {
+        label = 'Deer Meat',
+        weight = 600,
+        stack = true,
+    },
+
+    ['deer_skin'] = {
+        label = 'Deer Skin',
+        weight = 800,
+        stack = true,
+    },
+
+    ['coyote_meat'] = {
+        label = 'Coyote Meat',
+        weight = 400,
+        stack = true,
+    },
+
+    ['coyote_skin'] = {
+        label = 'Coyote Skin',
+        weight = 600,
+        stack = true,
+    },
+
+    ['rabbit_meat'] = {
+        label = 'Rabbit Meat',
+        weight = 300,
+        stack = true,
+    },
+
+    ['rabbit_skin'] = {
+        label = 'Rabbit Skin',
+        weight = 400,
+        stack = true,
+    },
+
+    ['cow_meat'] = {
+        label = 'Cow Meat',
+        weight = 1000,
+        stack = true,
+    },
+
+    ['cow_skin'] = {
+        label = 'Cow Skin',
+        weight = 1200,
+        stack = true,
+    },
+
+    ['chicken_meat'] = {
+        label = 'Chicken Meat',
+        weight = 1000,
+        stack = true,
+    },
+
+    ['chicken_skin'] = {
+    label = 'Chicken Skin',
+    weight = 100,
+    stack = true,
+    },
+
+    ['pig_meat'] = {
+        label = 'Pig Meat',
+        weight = 500,
+        stack = true,
+    },
+
+    ['pig_skin'] = {
+        label = 'Pig Skin',
+        weight = 300,
+        stack = true,
+    },
+
+    ['hunting_talent_reset'] = {
+        label = 'Hunting Talent Reset',
+        weight = 50,
+        stack = true,
+        close = true,
+        consume = 0,
+        client = {
+            image = 'hunting_talent_reset.png',
+            event = 'xrb-hunting-talentreset:client:useItem'
+        }
+    },
+
+    ['hunting_xpboost'] = {
+        label = 'Hunting XP Boost',
+        weight = 100,
+        stack = true,
+        close = true,
+        consume = 0,
+        client = {
+            image = 'hunting_xpboost.png',
+            event = 'xrb-hunting-xpboost:client:useItem'
+        }
+    },
+
+    -- ===== tr-lumberjack =====
+    -- trclassic92/tr-lumberjack (CC-BY-NC-SA-4.0). From https://trclassic.gitbook.io/trclassic/tr-lumberjack-v2/items
+    ["tr_log"] = {
+    	label = "Log",
+    	weight = 25000,
+    	stack = false,
+    	close = true,
+    	description = "Lumbermill Log",
+    	client = {
+    		image = "tr_log.png",
+    	}
+    },
+
+    ["tr_deliverypaper"] = {
+    	label = "Log Shipping Paper",
+    	weight = 1,
+    	stack = true,
+    	close = true,
+    	description = "Shipping Papers for logs on the trailer",
+    	client = {
+    		image = "tr_deliverypaper.png",
+    	}
+    },
+
+    ["tr_choppedlog"] = {
+    	label = "Chopped Log",
+    	weight = 1000,
+    	stack = true,
+    	close = true,
+    	description = "Chopped Tree Log",
+    	client = {
+    		image = "tr_choppedlog.png",
+    	}
+    },
+
+    ["tr_woodplank"] = {
+    	label = "Wooden Plank",
+    	weight = 250,
+    	stack = true,
+    	close = true,
+    	description = "Wooden Planks",
+    	client = {
+    		image = "tr_woodplank.png",
+    	}
+    },
+
+    ["tr_woodhandles"] = {
+    	label = "Wooden Handle",
+    	weight = 100,
+    	stack = true,
+    	close = true,
+    	description = "Wooden Handle",
+    	client = {
+    		image = "tr_woodhandle.png",
+    	}
+    },
+
+    ["tr_firewood"] = {
+    	label = "Firewood Bundle",
+    	weight = 250,
+    	stack = true,
+    	close = true,
+    	description = "Firewood Bundle",
+    	client = {
+    		image = "tr_firewood.png",
+    	}
+    },
+
+    ["tr_toyset"] = {
+    	label = "Wooden Toy",
+    	weight = 100,
+    	stack = true,
+    	close = true,
+    	description = "Wooden Toy",
+    	client = {
+    		image = "tr_woodentoy.png",
+    	}
+    },
+
     -- ===== sd-phone =====
     -- Samuels-Development/sd-phone (GPL-3.0). From https://docs.samueldev.shop/resources/phone/installation
     ['phone_black'] = {
@@ -3760,4 +3955,16 @@ return {
     ['lawnmower'] = { label = 'Push Lawnmower', weight = 15000, stack = false, close = true, description = 'Keeps the lawn tidy.' },
 
     ['police_access_tool'] = { label = 'Police Access Tool', weight = 3000, stack = false, close = true, description = 'Opens locked property storage during a raid.' },
+
+    ['graphics_card'] = { label = 'Graphics Card', weight = 1000, stack = true, close = true, description = 'A replacement GPU for a repair job.' },
+
+    ['ram_stick'] = { label = 'RAM Stick', weight = 100, stack = true, close = true, description = 'A replacement memory module.' },
+
+    ['processor'] = { label = 'Processor', weight = 200, stack = true, close = true, description = 'A replacement CPU.' },
+
+    ['power_supply'] = { label = 'Power Supply', weight = 1500, stack = true, close = true, description = 'A replacement PSU.' },
+
+    ['motherboard'] = { label = 'Motherboard', weight = 800, stack = true, close = true, description = 'A replacement motherboard.' },
+
+    ['thermal_paste'] = { label = 'Thermal Paste', weight = 50, stack = true, close = true, description = 'For CPU cooling repairs.' },
 }

@@ -4,6 +4,14 @@ The Qbox Starter Pack is a recipe: it downloads every resource below from its cr
 
 Licenses are as found in each release. Where a creator's README sets its own terms (for example "use on your server, do not redistribute"), those terms apply. Resources marked non-commercial (CC-BY-NC) are free to use; if you sell anything on your server, read their license or ask the creator first.
 
+## [ANoXShadow](https://github.com/ANoXShadow)
+
+| Resource | License | Version |
+|---|---|---|
+| [anox-itservice](https://github.com/ANoXShadow/anox-itservice) | GPL-3.0 | commit `ddb155d3f6` |
+| [anox-fooddelivery](https://github.com/ANoXShadow/anox-fooddelivery) | GPL-3.0 | commit `d283d0e2c1` |
+| [anox-cardelivery](https://github.com/ANoXShadow/anox-cardelivery) | GPL-3.0 | commit `b8645253cc` |
+
 ## [AvarianKnight](https://github.com/AvarianKnight)
 
 | Resource | License | Version |
@@ -21,6 +29,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | Resource | License | Version |
 |---|---|---|
 | [bob74_ipl](https://github.com/Bob74/bob74_ipl) | MIT | commit `037dd6c71f` |
+
+## [BVVS77](https://github.com/BVVS77)
+
+| Resource | License | Version |
+|---|---|---|
+| [0g_parceldelivery](https://github.com/BVVS77/0g_parceldelivery) | MIT | commit `6f30ab793f` |
 
 ## [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio)
 
@@ -127,6 +141,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | Resource | License | Version |
 |---|---|---|
 | [PolyZone](https://github.com/mkafrin/PolyZone) | MIT | release `v2.6.2` |
+
+## [MT-Scripts](https://github.com/MT-Scripts)
+
+| Resource | License | Version |
+|---|---|---|
+| [mt_lib](https://github.com/MT-Scripts/mt_lib) | GPL-3.0 | commit `8978039de7` |
 
 ## [overextended](https://github.com/overextended)
 
@@ -310,6 +330,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 |---|---|---|
 | [community_bridge](https://github.com/TheOrderFivem/community_bridge) | GPL-3.0 | release `0.13.6` |
 
+## [trclassic92](https://github.com/trclassic92)
+
+| Resource | License | Version |
+|---|---|---|
+| [tr-lumberjack](https://github.com/trclassic92/tr-lumberjack) | CC-BY-NC-SA-4.0 | commit `e23d1e73f9` |
+
 ## [ultrahacx](https://github.com/ultrahacx)
 
 | Resource | License | Version |
@@ -321,6 +347,13 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | Resource | License | Version |
 |---|---|---|
 | [wasabi_fishing](https://github.com/wasabirobby/wasabi_fishing) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `93081d6d23` |
+
+## [xrb-script](https://github.com/xrb-script)
+
+| Resource | License | Version |
+|---|---|---|
+| [xrb-hunting](https://github.com/xrb-script/xrb-hunting) | Apache-2.0 | commit `4459517bd2` |
+| [xrb-lib](https://github.com/xrb-script/xrb-lib) | MIT | commit `95139576a7` |
 
 ## [xT-Development](https://github.com/xT-Development)
 

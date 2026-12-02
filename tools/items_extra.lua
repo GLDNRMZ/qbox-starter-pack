@@ -55,4 +55,12 @@ return {
 ['blank_house_key'] = { label = 'Blank Key', weight = 10, stack = true, close = true, description = 'A locksmith can cut this into a house key.' },
 ['lawnmower'] = { label = 'Push Lawnmower', weight = 15000, stack = false, close = true, description = 'Keeps the lawn tidy.' },
 ['police_access_tool'] = { label = 'Police Access Tool', weight = 3000, stack = false, close = true, description = 'Opens locked property storage during a raid.' },
+
+-- anox-itservice: computer parts bought at its Digital Den counters and fitted on repair jobs (shared/config.lua)
+['graphics_card'] = { label = 'Graphics Card', weight = 1000, stack = true, close = true, description = 'A replacement GPU for a repair job.' },
+['ram_stick'] = { label = 'RAM Stick', weight = 100, stack = true, close = true, description = 'A replacement memory module.' },
+['processor'] = { label = 'Processor', weight = 200, stack = true, close = true, description = 'A replacement CPU.' },
+['power_supply'] = { label = 'Power Supply', weight = 1500, stack = true, close = true, description = 'A replacement PSU.' },
+['motherboard'] = { label = 'Motherboard', weight = 800, stack = true, close = true, description = 'A replacement motherboard.' },
+['thermal_paste'] = { label = 'Thermal Paste', weight = 50, stack = true, close = true, description = 'For CPU cooling repairs.' },
 }

@@ -10,7 +10,7 @@ You bring a computer to run it on and a free Cfx.re license key. The pack does t
 - **Housing and banking**: starter apartments for every player, houses sold and rented through a real estate job, furniture, power, lawns and police raids (LNS_Housing), and a full bank with cards, ATMs, savings, loans and business accounts (lwk_bank).
 - **A full phone and tablet** (sd-phone): calls, messages, photos, banking, maps, garages, social apps, racing and more.
 - **Police and EMS tools**: dispatch (ps-dispatch), MDT (ps-mdt), radar, police tape, fingerprint scanner, pulse checks, an AI paramedic and Grandma's backwoods revives.
-- **Legal jobs**: pizza and newspaper delivery, Burgershot, city worker, trucking, cargo, mining and jewellery crafting, recycling, fishing, house cleaning, greenskeeper, plus Qbox's own.
+- **Legal jobs**: pizza, newspaper, food, parcel and car delivery, Burgershot, city worker, trucking, cargo, mining and jewellery crafting, recycling, fishing, hunting, lumberjack, IT repair, house cleaning, greenskeeper, plus Qbox's own.
 - **Crime**: car, submarine and house heists, parcel theft, pickpocketing, meth cooking, money washing, vehicle hacking, exporting, a trap phone business, hostages, dumpster diving, graffiti (peak-sprays) and a fence to sell it all to.
 - **Things to do**: skydiving, the LS Car Meet, ghost hunting, collectibles, claw machines, boomboxes and car rentals.
 - **Running the server**: an admin menu, a `/report` system so players can reach staff (sws-report), and automatic daily database backups.
@@ -25,7 +25,7 @@ The full list, with what each one does and how to use it, is in [docs/resources/
 3. **Start txAdmin and paste this recipe URL** when it asks for a template:
 
    ```
-   https://raw.githubusercontent.com/GLDNRMZ/qbox-starter-pack/0.1.9/recipe.yaml
+   https://raw.githubusercontent.com/GLDNRMZ/qbox-starter-pack/0.1.10/recipe.yaml
    ```
 
    Step-by-step: [docs/03-install.md](docs/03-install.md).
@@ -43,7 +43,7 @@ Resources are sorted into one folder per creator (`[qbx]`, `[ox]`, `[randolio]`,
 
 Everything here exists because of the creators listed in [CREDITS.md](CREDITS.md): Qbox, Overextended, Samuels-Development, Randolio, Jimathy, Byte Labs, Project Sloth, Snipe, Wasabi, GLDNRMZ, The Order (community_bridge) and others. Please star their repositories and support them.
 
-Each resource keeps its creator's license. A few (for example ps-mdt and ps-adminmenu) are **non-commercial**: free to use, but if you sell anything on your server, read their licenses first.
+Each resource keeps its creator's license. A few (for example ps-mdt, ps-adminmenu and tr-lumberjack) are **non-commercial**: free to use, but if you sell anything on your server, read their licenses first.
 
 The pack's own files (tools, settings, guides and the small `qbx_idcard` compatibility resource) are MIT licensed, see [LICENSE](LICENSE).
 

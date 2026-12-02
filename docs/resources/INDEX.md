@@ -100,6 +100,8 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [sd_lib](sd_lib.md) | Samuel's library, required by sd-parceltheft and some other sd- resources | [Samuels-Development](https://github.com/Samuels-Development/sd_lib) | `[libs]` |
 | [bl_bridge](bl_bridge.md) | Byte Labs' bridge, required by bl_idcard and bl_houserobbery | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_bridge) | `[libs]` |
 | [ps_lib](ps_lib.md) | Project Sloth's library, required by ps-mdt | [Project-Sloth](https://github.com/Project-Sloth/ps_lib) | `[libs]` |
+| [xrb-lib](xrb-lib.md) | Shared helper library for xrb-hunting | [xrb-script](https://github.com/xrb-script/xrb-lib) | `[libs]` |
+| [mt_lib](mt_lib.md) | UI library (NPC dialogue windows and more) used by tr-lumberjack | [MT-Scripts](https://github.com/MT-Scripts/mt_lib) | `[libs]` |
 | [PolyZone](PolyZone.md) | Zone library still used by ps-dispatch | [mkafrin](https://github.com/mkafrin/PolyZone) | `[libs]` |
 | [qb-interior](qb-interior.md) | Interior shells used by gldnrmz-housekeeper's cleaning jobs | [qbcore-framework](https://github.com/qbcore-framework/qb-interior) | `[libs]` |
 | [bl_ui](bl_ui.md) | Byte Labs minigames and UI pieces used by other resources (e.g | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_ui) | `[libs]` |
@@ -146,6 +148,12 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 
 | Resource | What it does | Creator | Folder |
 |---|---|---|---|
+| [xrb-hunting](xrb-hunting.md) | Hunting: hunt deer, boar, coyotes, rabbits and farm animals in three hunting zones, skin them for meat and pelts, and sell to the butcher | [xrb-script](https://github.com/xrb-script/xrb-hunting) | `[other]` |
+| [tr-lumberjack](tr-lumberjack.md) | Lumberjack: chop trees, haul logs, craft planks, handles, firewood and wooden toys, and sell them | [trclassic92](https://github.com/trclassic92/tr-lumberjack) | `[other]` |
+| [0g_parceldelivery](0g_parceldelivery.md) | Courier work: pick up parcels and deliver them around Los Santos | [BVVS77](https://github.com/BVVS77/0g_parceldelivery) | `[other]` |
+| [anox-itservice](anox-itservice.md) | IT repair: take computer repair jobs, diagnose problems with skill checks, fix software or swap hardware, and watch out for prank calls and scam set-ups | [ANoXShadow](https://github.com/ANoXShadow/anox-itservice) | `[anox]` |
+| [anox-fooddelivery](anox-fooddelivery.md) | Food delivery: accept orders, collect food from restaurants and deliver it in your own vehicle | [ANoXShadow](https://github.com/ANoXShadow/anox-fooddelivery) | `[anox]` |
+| [anox-cardelivery](anox-cardelivery.md) | Car delivery: collect a car from a pick-up point and drive it to the drop-off without damaging it | [ANoXShadow](https://github.com/ANoXShadow/anox-cardelivery) | `[anox]` |
 | [randol_pizzajob](randol_pizzajob.md) | Pizza delivery: pick up pizzas and deliver them around the city for tips | [Randolio](https://github.com/Randolio/randol_pizzajob) | `[randolio]` |
 | [randol_burgershot](randol_burgershot.md) | Work at Burgershot: cook burgers, fries and drinks and serve customers | [Randolio](https://github.com/Randolio/randol_burgershot) | `[randolio]` |
 | [randol_cityworker](randol_cityworker.md) | City worker job: drive to assigned locations and fix things with your target eye | [Randolio](https://github.com/Randolio/randol_cityworker) | `[randolio]` |

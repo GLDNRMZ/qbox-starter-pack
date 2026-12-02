@@ -51,6 +51,7 @@ local ITEMS = {
 		{ name = 'boombox', price = 300, defaultStock = 10, category = 'General' },
 		{ name = 'spraypaint', price = 60, defaultStock = 50, category = 'Paint' },
 		{ name = 'spraycloth', price = 15, defaultStock = 50, category = 'Paint' },
+		{ name = 'skining_knife', price = 150, defaultStock = 25, category = 'Hunting' },
 		{ name = 'fishingrod', price = 100, defaultStock = 25, category = 'Fishing' },
 		{ name = 'fishbait', price = 3, defaultStock = 500, category = 'Fishing' },
 		{ name = 'backpack_small', price = 250, defaultStock = 20, category = 'Bags' },
@@ -70,6 +71,8 @@ local ITEMS = {
 		{ name = 'WEAPON_SNSPISTOL',  price = 1850, defaultStock = 5,    license = "weapon", category = 'Firearms' },
 		{ name = 'ammo-9',            price = 4,    defaultStock = 9500, license = "weapon", category = 'Ammunition' },
 		{ name = 'ammo-45',           price = 7,    defaultStock = 5500, license = "weapon", category = 'Ammunition' },
+		{ name = 'WEAPON_MUSKET',     price = 1650, defaultStock = 10,   license = "weapon", category = 'Hunting' },
+		{ name = 'ammo-musket',       price = 10,   defaultStock = 2500, license = "weapon", category = 'Hunting' },
 		{ name = 'armour',            price = 800,  defaultStock = 25,   category = 'Protection' },
 	},
 	-- Digital Den (sd-phone's own phone stores sell every colour; these are the basics)

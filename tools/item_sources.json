@@ -172,5 +172,17 @@
     "files": [
       "pack:tools/weapons_extra.lua"
     ]
+  },
+  "xrb-hunting": {
+    "credit": "xrb-script/xrb-hunting (Apache-2.0), items.txt",
+    "files": [
+      "[other]/xrb-hunting/items.txt"
+    ]
+  },
+  "tr-lumberjack": {
+    "credit": "trclassic92/tr-lumberjack (CC-BY-NC-SA-4.0). From https://trclassic.gitbook.io/trclassic/tr-lumberjack-v2/items",
+    "files": [
+      "https://trclassic.gitbook.io/trclassic/tr-lumberjack-v2/items.md"
+    ]
   }
 }

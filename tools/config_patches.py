@@ -4,6 +4,72 @@ Keys are paths relative to the server's resources folder. `why` goes in the file
 """
 
 PATCHES = {
+    '[other]/xrb-hunting/server.lua': {
+        'why': "selling pays into Qbox's cash item (`money`). The original added an item named `cash`, which does not exist in Qbox, so sellers lost their goods and got nothing.",
+        'edits': [
+            ("local moneyAdded = ox_inventory:AddItem(src, 'cash', total)", "local moneyAdded = ox_inventory:AddItem(src, 'money', total)"),
+        ],
+    },
+
+    '[other]/xrb-hunting/client.lua': {
+        'why': ("the \"not in a hunting zone\" warning only shows to players carrying a skinning knife. Without this, anyone holding a rifle or "
+                "shotgun outside a hunting zone (police included) got the warning every 7 seconds."),
+        'edits': [
+            ("if now - lastAlert >= 7000 and not getPlayerZone() then",
+             "if now - lastAlert >= 7000 and not getPlayerZone() and (ox_inventory:Search('count', 'skining_knife') or 0) > 0 then"),
+        ],
+    },
+
+    '[other]/tr-lumberjack/shared/config.lua': {
+        'why': "notifications, progress bars and menus use ox_lib like the rest of the pack, and fuel uses ox_fuel (defaults: qbcore UI, cdn-fuel).",
+        'edits': [
+            ('Config.notification = "qbcore"', 'Config.notification = "ox"'),
+            ('Config.progress = "qbcore"', 'Config.progress = "ox"'),
+            ('Config.menu = "qbcore"', 'Config.menu = "ox"'),
+            ('Config.fuel = "cdn-fuel"', 'Config.fuel = "ox"'),
+        ],
+    },
+
+    '[other]/tr-lumberjack/server/sv.lua': {
+        'why': "money is paid and taken as Qbox's cash item (`money`). The original used an item named `cash`, which does not exist in Qbox (van rental, deposits and sales all failed).",
+        'edits': [
+            ('re', r"'cash'", "'money'"),
+        ],
+    },
+
+    '[anox]/anox-cardelivery/shared/config.lua': {
+        'why': "job vehicles get keys through qbx_vehiclekeys (its qb key event), and debug logging is off (the release shipped with it on).",
+        'edits': [
+            ("Config.Debug = true", "Config.Debug = false"),
+            ("Config.Keys = 'none'", "Config.Keys = 'qb'"),
+        ],
+    },
+
+    '[other]/0g_parceldelivery/config.lua': {
+        'why': ("set up for Qbox: QBCore mode through Qbox's bridge, open to everyone (the default needed a `courier` job, which does not "
+                "exist), and pick-ups and drop-offs use ox_target."),
+        'edits': [
+            ("Config.Framework = 'esx'", "Config.Framework = 'qb'"),
+            ("Config.RequireJob  = true", "Config.RequireJob  = false"),
+            ("Config.Interact        = 'press'", "Config.Interact        = 'ox_target'"),
+        ],
+    },
+
+    '[other]/0g_parceldelivery/server.lua': {
+        'why': "loads the QBCore object. The original never did, so every reward and job check errored.",
+        'edits': [
+            ("local playerReputation = {} -- [src] = rep",
+             "local QBCore = Config.Framework == 'qb' and exports['qb-core']:GetCoreObject() or nil\nlocal playerReputation = {} -- [src] = rep"),
+        ],
+    },
+
+    '[other]/0g_parceldelivery/fxmanifest.lua': {
+        'why': "loads ox_lib, which the client uses for notifications, progress bars and targets but the original manifest never loaded.",
+        'edits': [
+            ("shared_script 'config.lua'", "shared_scripts {\n    '@ox_lib/init.lua',\n    'config.lua',\n}"),
+        ],
+    },
+
     '[other]/sws-report/config/main.lua': {
         'why': ("staff groups switched on and mapped to the pack's ACE groups in permissions.cfg (mods handle reports, "
                 "admins also get kick, freeze and inventory tools); screenshots use the pack's screencapture resource; "
