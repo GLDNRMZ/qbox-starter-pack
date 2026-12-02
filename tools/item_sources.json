@@ -91,6 +91,10 @@
     "credit": "Byte-Labs-Studio/bl_idcard (GPL-3.0), readme",
     "files": ["[qol]/bl_idcard/readme.md"]
   },
+  "peak-sprays": {
+    "credit": "Peak-Studios/peak-sprays (MIT), install/ox-inventory/install.txt",
+    "files": ["[crime]/peak-sprays/install/ox-inventory/install.txt"]
+  },
   "vehiclehandler": {
     "credit": "QuantumMalice/vehiclehandler, README",
     "files": ["[standalone]/vehiclehandler/README.md"]

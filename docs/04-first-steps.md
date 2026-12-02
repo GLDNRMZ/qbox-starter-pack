@@ -67,6 +67,7 @@ A quick tour so you know everything works:
 | `/me`, `/do` | Roleplay actions in 3D text |
 | `/911`, `/311` | Call police / non-emergency |
 | `/help` | When downed with no EMS around: call the AI ambulance |
+| `/report` | Contact staff (staff see the report queue here too) |
 
 Each resource's `PACK_README.md` lists its own commands and keys.
 
@@ -75,7 +76,8 @@ Each resource's `PACK_README.md` lists its own commands and keys.
 - Set up your server listing on the Cfx.re portal.
 - Look through the job list and pay in `jobs.lua`, and shop prices in each resource's config.
 - Make sure only your staff have admin. Check `permissions.cfg`.
-- Set up backups for your database (txAdmin can schedule restarts; your host may offer database backups).
+- Database backups are made automatically every day at 06:00 (server time) into `resources/[admin]/mps-cfx-db-backuper/backups/`. Copy them off the server now and then. Type `backup_database` in the Live Console for one right now.
+- Give your staff `group.mod` or `group.admin` in `permissions.cfg` so they can answer `/report`s.
 - Back up `resources/[phone]/sd-phone/.secret`. sd-phone creates it on first start to encrypt saved passwords; if it is lost, every phone account has to reset its password.
 
 Next: [5. Optional keys](05-optional-keys.md)

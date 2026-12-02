@@ -49,6 +49,8 @@ local ITEMS = {
 		{ name = 'jerry_can', price = 60, defaultStock = 25, category = 'Vehicle' },
 		{ name = 'binoculars', price = 80, defaultStock = 10, category = 'General' },
 		{ name = 'boombox', price = 300, defaultStock = 10, category = 'General' },
+		{ name = 'spraypaint', price = 60, defaultStock = 50, category = 'Paint' },
+		{ name = 'spraycloth', price = 15, defaultStock = 50, category = 'Paint' },
 		{ name = 'fishingrod', price = 100, defaultStock = 25, category = 'Fishing' },
 		{ name = 'fishbait', price = 3, defaultStock = 500, category = 'Fishing' },
 		{ name = 'backpack_small', price = 250, defaultStock = 20, category = 'Bags' },

@@ -4,6 +4,28 @@ Keys are paths relative to the server's resources folder. `why` goes in the file
 """
 
 PATCHES = {
+    '[admin]/sws-report/config/main.lua': {
+        'why': ("staff groups switched on and mapped to the pack's ACE groups in permissions.cfg (mods handle reports, "
+                "admins also get kick, freeze and inventory tools); screenshots use the pack's screencapture resource; "
+                "messages use ox_lib notifications."),
+        'edits': [
+            ('--[[\nConfig.Permissions = {', 'Config.Permissions = {'),
+            ('        -- ["license:xxx"] = "admin",\n    }\n}\n]]\n', '        -- ["license:xxx"] = "admin",\n    }\n}\n'),
+            ('Config.CustomNotify = nil\n', ("Config.CustomNotify = function(source, message, type)\n"
+                                             "    TriggerClientEvent('ox_lib:notify', source, { title = 'Reports', description = message, type = type })\n"
+                                             "end\n")),
+            ('provider = "screenshot-basic",  -- "screenshot-basic" or "screencapture"',
+             'provider = "screencapture",  -- "screenshot-basic" or "screencapture"'),
+        ],
+    },
+
+    '[admin]/mps-cfx-db-backuper/config.lua': {
+        'why': "automatic daily backup switched on (06:00 server time). Backups older than 7 days are deleted, keeping at least 3.",
+        'edits': [
+            ('\t\tEnabled = false,\n', '\t\tEnabled = true,\n'),
+        ],
+    },
+
     '[ox]/ox_inventory/data/shops.lua': {
         'why': ("General, Liquor, YouTool and Ammunation removed: ef_shops runs the convenience, liquor, hardware and "
                 "Ammu-Nation stores. Job, black-market and vending-machine shops stay here."),

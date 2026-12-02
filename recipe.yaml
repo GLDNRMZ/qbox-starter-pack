@@ -2,7 +2,7 @@
 $engine: 3
 $onesync: on
 name: "Qbox Starter Pack"
-version: "0.1.4"
+version: "0.1.5"
 author: "GLDNRMZ"
 description: "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version."
 
@@ -18,15 +18,15 @@ tasks:
     src: "./tmp/x/qbox-base/txAdminRecipe-0a12aa7c3e023b9d22264db4fb200d5183321b56"
     dest: "./tmp/qbox"
 
-  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.4)
+  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.5)
   - action: download_file
-    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.4"
+    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.5"
     path: "./tmp/dl/pack.zip"
   - action: unzip
     src: "./tmp/dl/pack.zip"
     dest: "./tmp/x/pack"
   - action: move_path
-    src: "./tmp/x/pack/qbox-starter-pack-0.1.4"
+    src: "./tmp/x/pack/qbox-starter-pack-0.1.5"
     dest: "./tmp/pack"
   - action: move_path
     src: "./tmp/pack/server/server.cfg"
@@ -151,6 +151,12 @@ tasks:
     src: "./tmp/x/qbx_invimages/qbx_invimages-817472083aca92bd21145eec4a78f6b5052f07a1/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: true
+  - action: download_file
+    url: "https://codeload.github.com/SwisserDev/fivem-inventory-icons/zip/75caed25196a5b966777e383500c887f07c4a19b"
+    path: "./tmp/dl/fivem-inventory-icons.zip"
+  - action: unzip
+    src: "./tmp/dl/fivem-inventory-icons.zip"
+    dest: "./tmp/x/fivem-inventory-icons"
 
   # [voice]
   - action: download_file
@@ -982,6 +988,28 @@ tasks:
     src: "./tmp/x/sd-itemspawner/sd-itemspawner"
     dest: "./resources/[admin]/sd-itemspawner"
     overwrite: true
+  - action: download_file
+    url: "https://github.com/SwisserDev/sws-report/releases/download/v2.0.0/sws-report-v2.0.0.zip"
+    path: "./tmp/dl/sws-report.zip"
+  - action: unzip
+    src: "./tmp/dl/sws-report.zip"
+    dest: "./tmp/x/sws-report"
+  - action: move_path
+    src: "./tmp/x/sws-report"
+    dest: "./resources/[admin]/sws-report"
+    overwrite: true
+  - action: query_database
+    file: "./resources/[admin]/sws-report/sql/install.sql"
+  - action: download_file
+    url: "https://github.com/Maximus7474/mps-cfx-db-backuper/releases/download/v1.0.0/mps-cfx-db-backuper.zip"
+    path: "./tmp/dl/mps-cfx-db-backuper.zip"
+  - action: unzip
+    src: "./tmp/dl/mps-cfx-db-backuper.zip"
+    dest: "./tmp/x/mps-cfx-db-backuper"
+  - action: move_path
+    src: "./tmp/x/mps-cfx-db-backuper"
+    dest: "./resources/[admin]/mps-cfx-db-backuper"
+    overwrite: true
 
   # [police]
   - action: download_file
@@ -1307,6 +1335,18 @@ tasks:
     src: "./tmp/x/bl_houserobbery/bl_houserobbery-9ddd86c39b610d5addcf9877f4078eaab74b7920"
     dest: "./resources/[crime]/bl_houserobbery"
     overwrite: true
+  - action: download_file
+    url: "https://codeload.github.com/Peak-Studios/peak-sprays/zip/d4668f076f3be26d96d10a21288fca1e158d4c0f"
+    path: "./tmp/dl/peak-sprays.zip"
+  - action: unzip
+    src: "./tmp/dl/peak-sprays.zip"
+    dest: "./tmp/x/peak-sprays"
+  - action: move_path
+    src: "./tmp/x/peak-sprays/peak-sprays-d4668f076f3be26d96d10a21288fca1e158d4c0f"
+    dest: "./resources/[crime]/peak-sprays"
+    overwrite: true
+  - action: query_database
+    file: "./resources/[crime]/peak-sprays/install/install.sql"
   - action: download_file
     url: "https://codeload.github.com/GLDNRMZ/gldnrmz-hostage/zip/34c09faf9fcbc08818cb922c2d0a2bd1cdbb26ad"
     path: "./tmp/dl/gldnrmz-hostage.zip"
@@ -1678,6 +1718,10 @@ tasks:
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
+    src: "./resources/[crime]/peak-sprays/install/inventory_images"
+    dest: "./resources/[ox]/ox_inventory/web/images"
+    overwrite: false
+  - action: copy_path
     src: "./resources/[crime]/gldnrmz-dumpsters/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
@@ -1708,6 +1752,216 @@ tasks:
   - action: copy_path
     src: "./resources/[qol]/bl_idcard/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
+    overwrite: false
+
+  # Icons from SwisserDev/fivem-inventory-icons for items that have none
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256"
+    dest: "./resources/[ox]/ox_inventory/web/images"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/empty_weed_bag.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/baggies.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/burger.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/burger-bleeder.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/burger.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/burger-heartstopper.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/burger.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/burger-meatfree.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/burger.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/burger-moneyshot.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/milkshake.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/burger-mshake.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/soda_bottle.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/burger-softdrink.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/tomato.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/burger-tomato.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/burger.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/burger-torpedo.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/cigarette_pack.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/cardiaquecigs.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/hacking_device.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/carhackdevice.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/coke_small_brick.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/coke_1oz.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/cokebaggy.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/coke_7g.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/gaming_console.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/console.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/diving_gear.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/diving_fill.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/duct_tape.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/ducttape.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/golden_watch.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/gold_watch.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/candy.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/gum.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/empty_weed_bag.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/large_baggies.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/meth.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/meth_1oz.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/meth_bag.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/meth_7g.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/meth.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/meth_brick.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/pistol_ammo.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/pistolammobox.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/usb_drive.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/racing_usb.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/cigarette_pack.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/redwoodcigs.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/rifle_ammo.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/rifleammobox.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/joint.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/roach.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/stickynote.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/scene_paper.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/wood_plank.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/scrapwood.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/shotgun_ammo.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/shotgunammobox.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/toolbox.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/sign_kit.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/smg_ammo.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/smgammobox.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/laptop.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/stolen_laptop_01a.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/burger.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/testburger.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_brick.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weed_1oz.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_bud.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weed_7g.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_bud.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weed_ak47.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_seed.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weed_ak47_seed.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_bud.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weed_amnesia.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_seed.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weed_amnesia_seed.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_bud.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weed_og-kush.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_seed.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weed_og-kush_seed.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_bud.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weed_purple-haze.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_seed.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weed_purple-haze_seed.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_bud.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weed_skunk.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_seed.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weed_skunk_seed.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_bud.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weed_white-widow.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_seed.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weed_white-widow_seed.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/empty_weed_bag.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/weedbaggy.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/copper_wire.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/wires.png"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/cigarette_pack.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/yukoncigs.png"
     overwrite: false
 
   # Pack configuration (pre-tuned config files, items, jobs, images)
@@ -2052,6 +2306,14 @@ tasks:
     dest: "./resources/[admin]/sd-itemspawner/PACK_README.md"
     overwrite: true
   - action: copy_path
+    src: "./tmp/pack/docs/resources/sws-report.md"
+    dest: "./resources/[admin]/sws-report/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/mps-cfx-db-backuper.md"
+    dest: "./resources/[admin]/mps-cfx-db-backuper/PACK_README.md"
+    overwrite: true
+  - action: copy_path
     src: "./tmp/pack/docs/resources/ps-dispatch.md"
     dest: "./resources/[police]/ps-dispatch/PACK_README.md"
     overwrite: true
@@ -2170,6 +2432,10 @@ tasks:
   - action: copy_path
     src: "./tmp/pack/docs/resources/bl_houserobbery.md"
     dest: "./resources/[crime]/bl_houserobbery/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/peak-sprays.md"
+    dest: "./resources/[crime]/peak-sprays/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/gldnrmz-hostage.md"

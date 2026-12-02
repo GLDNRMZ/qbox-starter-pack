@@ -95,6 +95,9 @@ def main():
         r.task('download_file', url=src['url'], path=dl)
         r.task('unzip', src=dl, dest=x)
         dest_folder = f'./resources/{folder}'
+        if res.get('iconPack'):
+            # Not a resource: an image set. It stays in ./tmp and only fills gaps (see below).
+            continue
         if src['kind'] == 'commit':
             inner = f"{x}/{src['top']}"
             if res.get('subpath'):
@@ -142,6 +145,19 @@ def main():
         if res.get('images'):
             r.task('copy_path', src=f"./resources/{res['folder']}/{res['id']}/{res['images']}",
                    dest='./resources/[ox]/ox_inventory/web/images', overwrite=False)
+
+    # Icon packs only fill items that still have no picture: existing images are never replaced, so
+    # Qbox's and each creator's own icons win. `aliases` gives an item without a same-named icon a close match.
+    for res in pack['resources']:
+        if not res.get('iconPack'):
+            continue
+        src = source_for(res, lock[res['id']])
+        icon_dir = f"./tmp/x/{res['id']}/{src['top']}/{res['subpath']}"
+        r.comment(f"Icons from {res['repo']} for items that have none")
+        r.task('copy_path', src=icon_dir, dest='./resources/[ox]/ox_inventory/web/images', overwrite=False)
+        for item, icon in res.get('aliases', {}).items():
+            r.task('copy_path', src=f'{icon_dir}/{icon}.png',
+                   dest=f'./resources/[ox]/ox_inventory/web/images/{item}.png', overwrite=False)
 
     r.comment('Pack configuration (pre-tuned config files, items, jobs, images)')
     r.task('copy_path', src='./tmp/pack/overrides/resources', dest='./resources', overwrite=True)

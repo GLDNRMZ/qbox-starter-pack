@@ -2870,6 +2870,40 @@ return {
     	weight = 5000,
     },
 
+    -- ===== peak-sprays =====
+    -- Peak-Studios/peak-sprays (MIT), install/ox-inventory/install.txt
+    ['spraycloth'] = {
+        label = 'Spray Cloth',
+        weight = 200,
+        stack = true,
+        close = true,
+        description = 'A cloth used to wipe or clean spray paint.'
+    },
+
+    ['spraypaint'] = {
+        label = 'Spray Paint',
+        weight = 500,
+        stack = true,
+        close = true,
+        description = 'A spray paint can used to paint surfaces.'
+    },
+
+    ['scene_paper'] = {
+        label = 'Scene Paper',
+        weight = 100,
+        stack = true,
+        close = true,
+        description = 'Used to place a text scene.'
+    },
+
+    ['sign_kit'] = {
+        label = 'Sign Kit',
+        weight = 250,
+        stack = true,
+        close = true,
+        description = 'Used to place a text sign.'
+    },
+
     -- ===== gldnrmz-dumpsters =====
     -- GLDNRMZ/gldnrmz-dumpsters, README (qb-core format, converted to ox_inventory by the build)
     ['cd'] = { label = "Compact Disk", weight = 50, stack = true, close = true, description = "Relic of the 90s", client = { image = "cd.png" } },

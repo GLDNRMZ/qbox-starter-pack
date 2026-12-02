@@ -165,6 +165,31 @@
       ]
     }
   },
+  "fivem-inventory-icons": {
+    "repo": "SwisserDev/fivem-inventory-icons",
+    "branch": "main",
+    "commit": "75caed25196a5b966777e383500c887f07c4a19b",
+    "release": {
+      "tag": "v1.0",
+      "assets": [
+        "swisserai-fivem-icons-ammo-v1.0.zip",
+        "swisserai-fivem-icons-documents-v1.0.zip",
+        "swisserai-fivem-icons-drink-v1.0.zip",
+        "swisserai-fivem-icons-drugs-v1.0.zip",
+        "swisserai-fivem-icons-food-v1.0.zip",
+        "swisserai-fivem-icons-materials-v1.0.zip",
+        "swisserai-fivem-icons-medical-v1.0.zip",
+        "swisserai-fivem-icons-misc-v1.0.zip",
+        "swisserai-fivem-icons-police-v1.0.zip",
+        "swisserai-fivem-icons-tech-v1.0.zip",
+        "swisserai-fivem-icons-tools-v1.0.zip",
+        "swisserai-fivem-icons-valuables-v1.0.zip",
+        "swisserai-fivem-icons-vehicle-v1.0.zip",
+        "swisserai-fivem-icons-weapon-parts-v1.0.zip",
+        "swisserai-fivem-inventory-icons-v1.0.zip"
+      ]
+    }
+  },
   "gldnrmz-aidoc": {
     "repo": "GLDNRMZ/gldnrmz-aidoc",
     "branch": "main",
@@ -341,6 +366,20 @@
       ]
     }
   },
+  "mps-cfx-db-backuper": {
+    "repo": "Maximus7474/mps-cfx-db-backuper",
+    "branch": "main",
+    "commit": "c9188ebd38c3aae461a9834d15b8f3508865bfef",
+    "release": {
+      "tag": "v1.0.0",
+      "assets": [
+        "mps-cfx-db-backuper.zip"
+      ],
+      "dirs": [
+        ""
+      ]
+    }
+  },
   "nv_loadingscreen": {
     "repo": "Seekiii/nv_loadingscreen",
     "branch": "v1.6",
@@ -430,6 +469,15 @@
       "dirs": [
         "oxmysql"
       ]
+    }
+  },
+  "peak-sprays": {
+    "repo": "Peak-Studios/peak-sprays",
+    "branch": "main",
+    "commit": "d4668f076f3be26d96d10a21288fca1e158d4c0f",
+    "release": {
+      "tag": "v0.3.0",
+      "assets": []
     }
   },
   "pillbox": {
@@ -1269,6 +1317,20 @@
     "branch": "master",
     "commit": "87c918054e024b7eff3307cd9e143404be5e33d7",
     "release": null
+  },
+  "sws-report": {
+    "repo": "SwisserDev/sws-report",
+    "branch": "main",
+    "commit": "11ccad6c9c9b20c3d9b7e16acfd6db6f87eacc5c",
+    "release": {
+      "tag": "v2.0.0",
+      "assets": [
+        "sws-report-v2.0.0.zip"
+      ],
+      "dirs": [
+        ""
+      ]
+    }
   },
   "ultra-voltlab": {
     "repo": "ultrahacx/ultra-voltlab",

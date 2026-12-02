@@ -123,6 +123,8 @@ Every resource, grouped the same way as the folders in `resources/`. Click a nam
 |---|---|---|
 | [ps-adminmenu](ps-adminmenu.md) | An admin menu: players, vehicles, teleports, items, money, server tools | [Project-Sloth](https://github.com/Project-Sloth/ps-adminmenu) |
 | [sd-itemspawner](sd-itemspawner.md) | An admin item spawner for ox_inventory: browse every item with its picture, edit metadata, save loadouts | [Samuels-Development](https://github.com/Samuels-Development/sd-itemspawner) |
+| [sws-report](sws-report.md) | Player reports and staff support: players open a report, staff pick it up from a queue and chat with the player, then teleport, heal, revive, spectate, freeze or kick them from the same window | [SwisserDev](https://github.com/SwisserDev/sws-report) |
+| [mps-cfx-db-backuper](mps-cfx-db-backuper.md) | Database backups made by the server itself: a full copy of your database saved as an `.sql` file, automatically every day | [Maximus7474](https://github.com/Maximus7474/mps-cfx-db-backuper) |
 
 ## Police
 
@@ -173,6 +175,7 @@ Every resource, grouped the same way as the folders in `resources/`. Click a nam
 | [sd-trapphone](sd-trapphone.md) | A burner trap phone that runs a street business: corner sales, drop-offs, plugs and turf | [Samuels-Development](https://github.com/Samuels-Development/sd-trapphone) |
 | [sd-parceltheft](sd-parceltheft.md) | Steal parcels from porches around the city and open them for loot | [Samuels-Development](https://github.com/Samuels-Development/sd-parceltheft) |
 | [bl_houserobbery](bl_houserobbery.md) | House robbery: break into houses, avoid waking the owners, and carry out furniture | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_houserobbery) |
+| [peak-sprays](peak-sprays.md) | Spray paint and graffiti: players paint freehand on walls with a full painting studio (layers, stencils, saved designs), and the art stays in the world for everyone | [Peak-Studios](https://github.com/Peak-Studios/peak-sprays) |
 | [gldnrmz-hostage](gldnrmz-hostage.md) | Take players or NPCs hostage at gunpoint, with police alerts | [GLDNRMZ](https://github.com/GLDNRMZ/gldnrmz-hostage) |
 | [gldnrmz-dumpsters](gldnrmz-dumpsters.md) | Search dumpsters and bins for tiered loot, sell trash to homeless peds, and use bins as stashes | [GLDNRMZ](https://github.com/GLDNRMZ/gldnrmz-dumpsters) |
 | [gldnrmz-buyers](gldnrmz-buyers.md) | NPC buyers with server-side prices: a roaming drug dealer and a pawn shop | [GLDNRMZ](https://github.com/GLDNRMZ/gldnrmz-buyers) |

@@ -176,7 +176,10 @@ def main():
     cr += ['## Item definitions', '',
            'The pack\'s `ox_inventory/data/items.lua` starts from Qbox\'s recipe list and adds the item definitions each creator publishes '
            '(README, item files, or their install docs), credited per section. A few items no creator publishes were written for the pack.',
-           '']
+           '',
+           '## Item images', '',
+           'Items with no picture of their own get one from [SwisserDev/fivem-inventory-icons](https://github.com/SwisserDev/fivem-inventory-icons) '
+           "(CC0). It only fills gaps: Qbox's and each creator's own images are never replaced.", '']
     open(os.path.join(ROOT, 'CREDITS.md'), 'w', encoding='utf8', newline='\n').write('\n'.join(cr))
     print(f'{sum(len(v) for v in rows.values())} resource docs, INDEX.md, CREDITS.md written')
     if missing:

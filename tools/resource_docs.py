@@ -270,4 +270,33 @@ DOCS = {
                   'pack': ['Replaces qbx_idcard. A small pack resource named `qbx_idcard` forwards Qbox\'s calls (City Hall) to bl_idcard.', 'Items and images added; its database tables are imported.']},
     'bl_sprites': {'what': 'Smooth on-screen indicators for interaction points.'},
     'bl_vehiclemenu': {'what': 'A vehicle menu for doors, windows, seats and engine.', 'play': ['**End** or `/vehiclemenu` in a vehicle.']},
+
+    # ------------------------------------------------------------------ added in 0.1.5
+    'peak-sprays': {
+        'what': 'Spray paint and graffiti: players paint freehand on walls with a full painting studio (layers, stencils, saved designs), and the art stays in the world for everyone. Also places text scenes and signs.',
+        'play': ['Buy **spray paint** and a **spray cloth** at a hardware store.',
+                 'Use the spray paint item (or `/spraypaint`) facing a wall to start painting. Use the cloth to wipe paint off.',
+                 '`/scene` places floating text for roleplay, `/sign` places a sign.'],
+        'pack': ['Its items (spray paint, cloth, scene paper, sign kit) are added to ox_inventory, with its images.',
+                 'Spray paint and cloth are sold at the hardware stores (ef_shops).'],
+        'notes': ['Basic settings (items, commands) are in `shared/config.lua`. Everything else, such as how long sprays last, gang ownership and admin groups, is in `shared/internal_config.lua`.',
+                  'Admins can manage or remove sprays with `/sprayadmin`.'],
+    },
+    'sws-report': {
+        'what': 'Player reports and staff support: players open a report, staff pick it up from a queue and chat with the player, then teleport, heal, revive, spectate, freeze or kick them from the same window.',
+        'play': ['Players type **`/report`**, pick a category and describe the problem. Replies show up in the same window.',
+                 'Staff type `/report` too and get the **Admin Panel** tab with the queue.'],
+        'pack': ['Staff groups are switched on. In `permissions.cfg`, `group.mod` gets moderator access (reports, chat, teleport, heal, spectate) and `group.admin` also gets delete, freeze, kick, inventory editing and statistics.',
+                 'Screenshots use the pack\'s `screencapture` resource. Notifications use ox_lib.'],
+        'notes': ['**Make someone staff:** `add_principal identifier.fivem:THEIR_ID group.mod` (or `group.admin`) in `permissions.cfg`, then restart.',
+                  'Discord logging, screenshots and voice messages to Discord need a webhook: set `Config.Discord.enabled = true` and `webhook` in `config/main.lua`.'],
+    },
+    'mps-cfx-db-backuper': {
+        'what': 'Database backups made by the server itself: a full copy of your database saved as an `.sql` file, automatically every day.',
+        'pack': ['Automatic backups are switched on: every day at **06:00 server time**. Backups older than 7 days are deleted, but the newest 3 are always kept.'],
+        'notes': ['Backups are saved in this resource\'s `backups/` folder. **Copy them somewhere off the server now and then**: a backup on the same machine does not help if that machine fails.',
+                  'Make one by hand any time from the txAdmin **Live Console**: `backup_database` (or `backup_database before_update` to name it).',
+                  'To restore, import the `.sql` file into an empty database with HeidiSQL or your host\'s phpMyAdmin.',
+                  'Change the time in `config.lua` (`Cron.Interval` is the hour, 0-23).'],
+    },
 }

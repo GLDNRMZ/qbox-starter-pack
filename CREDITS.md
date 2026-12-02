@@ -89,6 +89,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 |---|---|---|
 | [mana_audio](https://github.com/Manason/mana_audio) | GPL-3.0 | release `v1.1.1` |
 
+## [Maximus7474](https://github.com/Maximus7474)
+
+| Resource | License | Version |
+|---|---|---|
+| [mps-cfx-db-backuper](https://github.com/Maximus7474/mps-cfx-db-backuper) | MIT | release `v1.0.0` |
+
 ## [mkafrin](https://github.com/mkafrin)
 
 | Resource | License | Version |
@@ -104,6 +110,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [ox_target](https://github.com/overextended/ox_target) | MIT | release `v1.18.1` |
 | [ox_doorlock](https://github.com/overextended/ox_doorlock) | GPL-3.0 | release `v1.23.0` |
 | [ox_fuel](https://github.com/overextended/ox_fuel) | GPL-3.0 | release `v1.5.4` |
+
+## [Peak-Studios](https://github.com/Peak-Studios)
+
+| Resource | License | Version |
+|---|---|---|
+| [peak-sprays](https://github.com/Peak-Studios/peak-sprays) | MIT | commit `d4668f076f` |
 
 ## [Project-Sloth](https://github.com/Project-Sloth)
 
@@ -263,6 +275,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [snipe-carrental](https://github.com/snipe-scripts/snipe-carrental) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `dc4dd55308` |
 | [snipe-sitting](https://github.com/snipe-scripts/snipe-sitting) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `87c918054e` |
 
+## [SwisserDev](https://github.com/SwisserDev)
+
+| Resource | License | Version |
+|---|---|---|
+| [sws-report](https://github.com/SwisserDev/sws-report) | MIT | release `v2.0.0` |
+
 ## [TheOrderFivem](https://github.com/TheOrderFivem)
 
 | Resource | License | Version |
@@ -290,3 +308,7 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 ## Item definitions
 
 The pack's `ox_inventory/data/items.lua` starts from Qbox's recipe list and adds the item definitions each creator publishes (README, item files, or their install docs), credited per section. A few items no creator publishes were written for the pack.
+
+## Item images
+
+Items with no picture of their own get one from [SwisserDev/fivem-inventory-icons](https://github.com/SwisserDev/fivem-inventory-icons) (CC0). It only fills gaps: Qbox's and each creator's own images are never replaced.
