@@ -1,10 +1,10 @@
 {
   "name": "Qbox Starter Pack",
-  "version": "0.1.18",
+  "version": "0.1.19",
   "author": "GLDNRMZ",
   "description": "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version.",
   "packRepo": "GLDNRMZ/qbox-starter-pack",
-  "packTag": "0.1.18",
+  "packTag": "0.1.19",
   "base": {"repo": "Qbox-project/txAdminRecipe"},
   "resources": [
     {"id": "cfx-server-data", "repo": "citizenfx/cfx-server-data", "folder": "[cfx-default]", "subpath": "resources", "flatten": true, "docs": false, "remove": ["[gameplay]/chat"]},
@@ -83,7 +83,7 @@
     {"id": "xt-anchors", "repo": "xT-Development/xt-anchors", "folder": "[xt]", "category": "[qol]", "source": "commit"},
     {"id": "lc_fuel", "repo": "LeonardoSoares98/lc_fuel", "folder": "[other]", "category": "[ox]", "source": "commit", "replaces": "ox_fuel"},
     {"id": "lation_247robbery", "repo": "iamlation/lation_247robbery", "folder": "[other]", "category": "[crime]", "source": "commit", "replaces": "qbx_storerobbery"},
-    {"id": "VehicleDeformation", "repo": "Kiminaze/VehicleDeformation", "folder": "[other]", "category": "[qol]", "source": "release"},
+    {"id": "VehicleDeformation", "repo": "Kiminaze/VehicleDeformation", "folder": "[other]", "category": "[qol]", "source": "release", "installEdits": "VehicleDeformation"},
     {"id": "anox-itservice", "repo": "ANoXShadow/anox-itservice", "folder": "[anox]", "category": "[jobs]", "source": "commit"},
     {"id": "anox-fooddelivery", "repo": "ANoXShadow/anox-fooddelivery", "folder": "[anox]", "category": "[jobs]", "source": "commit"},
     {"id": "anox-cardelivery", "repo": "ANoXShadow/anox-cardelivery", "folder": "[anox]", "category": "[jobs]", "source": "commit"},
