@@ -25,11 +25,10 @@ Run through this on a fresh install before each release. Note anything that fail
 - [ ] Businesses (md-jobs): `setjob <id> vu 3`, then at the Vanilla Unicorn buy ingredients, make a cocktail, use the till, open the boss menu from the till and hire a second player. Catering spawns the van. Same at Tequi-la-la (pour beer, till, boss menu).
 - [ ] Civilian jobs: hunting (buy knife + musket, skin, sell for cash), lumberjack (rent van, chop, sell), IT repair (part from Digital Den), food delivery, car delivery (keys work), parcel delivery (ox_target pick-up pays).
 - [ ] Eating a sandwich while sitting keeps you seated (jim-consumables). Mechanic job vehicles at Benny's (jim-jobgarage).
-- [ ] Item images show for items from every category (phone, mining, Burgershot, chairs, fishing, trash).
+- [ ] Item images show for items from every category (phone, mining, bar drinks, chairs, fishing, trash).
 
 ## Jobs
 - [ ] Pizza, newspaper (newspaper throwable works), city worker, trucking, cargo.
-- [ ] Burgershot: `/setjob <id> burgershot 0` as admin; cook and serve.
 - [ ] Mining: buy pickaxe, mine, smelt; sell jewellery at the gldnrmz-buyers pawn shop.
 - [ ] Recycling, fishing (and the Del Perro fish buyer), housekeeper, greenskeeper.
 - [ ] Hold two jobs and switch with **F10**.

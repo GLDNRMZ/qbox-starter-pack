@@ -213,8 +213,8 @@ Config.ItemsSteal = { -- Items that they can steal
     ['cokebaggy'] = true,
     ['joint'] = true,
     ['sandwich'] = true,
-    ['burger-fries'] = true,
-    ['burger-softdrink'] = true,
+    ['ecola'] = true,
+    ['sprunk'] = true,
 }
 
 ------------

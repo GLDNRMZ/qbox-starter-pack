@@ -14,8 +14,8 @@ PATCHES = {
 
     '[other]/md-jobs/fxmanifest.lua': {
         'why': ("loads Qbox's player data (needed in qbx mode), and runs only the two businesses set in GTA's own interiors, "
-                "Vanilla Unicorn and Tequi-la-la. The other locations need custom interiors (MLOs), and its default Burger Shot "
-                "would clash with randol_burgershot."),
+                "Vanilla Unicorn and Tequi-la-la. The other locations need custom interiors (MLOs), and its Burger Shot "
+                "needs a custom interior too."),
         'edits': [
             ("    -- '@qbx_core/modules/playerdata.lua', -- uncomment out if you're using qbx",
              "    '@qbx_core/modules/playerdata.lua',"),
@@ -388,8 +388,8 @@ PATCHES = {
     ['cokebaggy'] = true,
     ['joint'] = true,
     ['sandwich'] = true,
-    ['burger-fries'] = true,
-    ['burger-softdrink'] = true,"""),
+    ['ecola'] = true,
+    ['sprunk'] = true,"""),
         ],
     },
 }

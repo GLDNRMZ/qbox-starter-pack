@@ -12,6 +12,8 @@ from build_items import lp, entries  # noqa: E402
 
 OUT = os.path.join(ROOT, 'overrides', 'resources', '[qbx]', 'qbx_core', 'shared', 'jobs.lua')
 EXTRA = os.path.join(ROOT, 'tools', 'jobs_extra.lua')
+# Qbox jobs the pack removes because nothing in the pack gives them gameplay
+REMOVE = {'hotdog': 'no hot dog script in the pack'}
 
 
 def main():
@@ -23,6 +25,11 @@ def main():
     m = re.search(r'return\s*\{\n(.*)\n\}\s*$', extra, re.S)
     assert m, 'jobs_extra.lua must be `return { ... }`'
     extra = m.group(1).rstrip()
+    for name in REMOVE:
+        pattern = r"\n    \['" + re.escape(name) + r"'\] = \{.*?\n    \},\n"
+        base, n = re.subn(pattern, "\n", base, count=1, flags=re.S)
+        if n != 1:
+            raise SystemExit(f'job {name} to remove was not found in qbx_core jobs.lua')
     existing = set(re.findall(r"^    \['([\w\-]+)'\]\s*=\s*\{", base, re.M))
     for name in re.findall(r"^    \['([\w\-]+)'\]\s*=\s*\{", extra, re.M):
         if name in existing:

@@ -82,7 +82,7 @@ DOCS = {
     'qbx_core': {
         'what': 'The Qbox framework core: characters, jobs, gangs, money, permissions and the qb-core compatibility bridge many pack resources rely on.',
         'pack': ['`config/shared.lua`: new characters start with a black sd-phone, a blank ID card and driver\'s licence (bl_idcard fills them in the first time they are used), plus water and sandwiches.',
-                 '`shared/jobs.lua`: Qbox\'s jobs plus a Burgershot job for randol_burgershot.',
+                 '`shared/jobs.lua`: Qbox\'s jobs plus the Vanilla Unicorn and Tequi-la-la jobs (md-jobs). Qbox\'s hot dog job is removed, since no script in the pack runs it.',
                  '`server.cfg` allows 3 jobs per player for randol_multijob.'],
         'notes': ['Starting money, character slots and spawn are in `config/server.lua` and `config/shared.lua`.',
                   'Give yourself admin with txAdmin, or `/addpermission <id> admin`.'],
@@ -196,8 +196,6 @@ DOCS = {
 
     # ------------------------------------------------------------------ jobs
     'randol_pizzajob': {'what': 'Pizza delivery: pick up pizzas and deliver them around the city for tips.', 'play': ['Go to the pizza place blip and talk to the manager to start.']},
-    'randol_burgershot': {'what': 'Work at Burgershot: cook burgers, fries and drinks and serve customers.', 'play': ['Requires the `burgershot` job (hired by the boss or set by an admin).'],
-                          'pack': ['`burgershot` job added to qbx_core (Trainee to Owner).', 'All 15 Burgershot food and ingredient items and their images added.']},
     'randol_cityworker': {'what': 'City worker job: drive to assigned locations and fix things with your target eye.'},
     'randol_newspaper': {'what': 'Newspaper delivery inspired by GTA Online\'s acid packages: throw papers at houses from a bike.', 'pack': ['The `WEAPON_ACIDPACKAGE` newspaper is added to ox_inventory\'s weapons.lua, as the README requires.']},
     'randol_cargo': {'what': 'GTA Online style cargo deliveries.'},
@@ -442,7 +440,7 @@ DOCS = {
                  '**Catering:** from the till, take a big NPC order, collect the catering van, deliver it and earn a commission.',
                  '**Customers:** when nobody is working, an NPC by the door runs the after-hours shop.',
                  '**Managers:** hire, fire, promote and manage the business account from the boss menu at the till.'],
-        'pack': ["Runs the two businesses that are set in GTA's own interiors. md-jobs' other locations need custom interiors (MLOs), and its default Burger Shot would clash with randol_burgershot, so they are off.",
+        'pack': ["Runs the two businesses that are set in GTA's own interiors. md-jobs' other locations, Burger Shot included, need custom interiors (MLOs), so they are off. md-jobs is the pack's one system for restaurants and bars.",
                  'Jobs `vu` and `tequilala` added to `jobs.lua` (4 ranks each; the top rank is the boss).',
                  'Its drink and ingredient items and images are added to ox_inventory.',
                  'Fixed in its location files: both catering vans were filed under the wrong key, so catering could not spawn a van, and Tequi-la-la\'s tills used the wrong key, so it had no till or boss menu.',

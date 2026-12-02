@@ -62,12 +62,6 @@
       "[other]/wasabi_fishing/Inventory_Items/QBCore/ox_inventory.txt"
     ]
   },
-  "randol_burgershot": {
-    "credit": "Randolio/randol_burgershot, README",
-    "files": [
-      "[randolio]/randol_burgershot/README.md"
-    ]
-  },
   "randol_newspaper": {
     "credit": "Randolio/randol_newspaper, README (goes in weapons.lua, not items.lua)",
     "target": "weapons",

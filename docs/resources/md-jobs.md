@@ -23,7 +23,7 @@ Player-run businesses: hireable jobs at the **Vanilla Unicorn** (cocktail bar) a
 
 ## Set up by this pack
 
-- Runs the two businesses that are set in GTA's own interiors. md-jobs' other locations need custom interiors (MLOs), and its default Burger Shot would clash with randol_burgershot, so they are off.
+- Runs the two businesses that are set in GTA's own interiors. md-jobs' other locations, Burger Shot included, need custom interiors (MLOs), so they are off. md-jobs is the pack's one system for restaurants and bars.
 - Jobs `vu` and `tequilala` added to `jobs.lua` (4 ranks each; the top rank is the boss).
 - Its drink and ingredient items and images are added to ox_inventory.
 - Fixed in its location files: both catering vans were filed under the wrong key, so catering could not spawn a van, and Tequi-la-la's tills used the wrong key, so it had no till or boss menu.

@@ -250,7 +250,6 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [randol_pulsecheck](https://github.com/Randolio/randol_pulsecheck) | Custom (use on your server; no redistribution - see README) | commit `d43edff8af` |
 | [randol_grandma](https://github.com/Randolio/randol_grandma) | Custom (use on your server; no redistribution - see README) | commit `7a0dd8d033` |
 | [randol_pizzajob](https://github.com/Randolio/randol_pizzajob) | Custom (use on your server; no redistribution - see README) | commit `a1a7cc1ede` |
-| [randol_burgershot](https://github.com/Randolio/randol_burgershot) | Custom (use on your server; no redistribution - see README) | commit `7c85ab98a8` |
 | [randol_cityworker](https://github.com/Randolio/randol_cityworker) | Custom (use on your server; no redistribution - see README) | commit `63361ecc3c` |
 | [randol_newspaper](https://github.com/Randolio/randol_newspaper) | Custom (use on your server; no redistribution - see README) | commit `b5eaef0fa5` |
 | [randol_cargo](https://github.com/Randolio/randol_cargo) | Custom (use on your server; no redistribution - see README) | commit `666359c992` |

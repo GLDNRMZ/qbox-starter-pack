@@ -21,7 +21,7 @@ Commands found in the code (some are admin-only or need a job): `/addjob`, `/add
 ## Set up by this pack
 
 - `config/shared.lua`: new characters start with a black sd-phone, a blank ID card and driver's licence (bl_idcard fills them in the first time they are used), plus water and sandwiches.
-- `shared/jobs.lua`: Qbox's jobs plus a Burgershot job for randol_burgershot.
+- `shared/jobs.lua`: Qbox's jobs plus the Vanilla Unicorn and Tequi-la-la jobs (md-jobs). Qbox's hot dog job is removed, since no script in the pack runs it.
 - `server.cfg` allows 3 jobs per player for randol_multijob.
 - Database tables imported during install: `qbx_core.sql`.
 - Files replaced with the pack's version: `config/client.lua`, `config/server.lua`, `config/shared.lua`, `shared/jobs.lua`.

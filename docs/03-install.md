@@ -14,7 +14,7 @@ txAdmin is the web panel that comes with FXServer. It installs the pack for you.
 2. Paste the recipe URL:
 
    ```
-   https://raw.githubusercontent.com/GLDNRMZ/qbox-starter-pack/0.1.11/recipe.yaml
+   https://raw.githubusercontent.com/GLDNRMZ/qbox-starter-pack/0.1.12/recipe.yaml
    ```
 
 3. Choose where to put the server files (the default is fine) and continue.

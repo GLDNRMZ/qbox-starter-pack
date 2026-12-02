@@ -2,7 +2,7 @@
 $engine: 3
 $onesync: on
 name: "Qbox Starter Pack"
-version: "0.1.11"
+version: "0.1.12"
 author: "GLDNRMZ"
 description: "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version."
 
@@ -18,15 +18,15 @@ tasks:
     src: "./tmp/x/qbox-base/txAdminRecipe-0a12aa7c3e023b9d22264db4fb200d5183321b56"
     dest: "./tmp/qbox"
 
-  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.11)
+  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.12)
   - action: download_file
-    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.11"
+    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.12"
     path: "./tmp/dl/pack.zip"
   - action: unzip
     src: "./tmp/dl/pack.zip"
     dest: "./tmp/x/pack"
   - action: move_path
-    src: "./tmp/x/pack/qbox-starter-pack-0.1.11"
+    src: "./tmp/x/pack/qbox-starter-pack-0.1.12"
     dest: "./tmp/pack"
   - action: move_path
     src: "./tmp/pack/server/server.cfg"
@@ -1220,16 +1220,6 @@ tasks:
     dest: "./resources/[randolio]/randol_pizzajob"
     overwrite: true
   - action: download_file
-    url: "https://codeload.github.com/Randolio/randol_burgershot/zip/7c85ab98a8de012f021c119e0069b0aabbf976ae"
-    path: "./tmp/dl/randol_burgershot.zip"
-  - action: unzip
-    src: "./tmp/dl/randol_burgershot.zip"
-    dest: "./tmp/x/randol_burgershot"
-  - action: move_path
-    src: "./tmp/x/randol_burgershot/randol_burgershot-7c85ab98a8de012f021c119e0069b0aabbf976ae"
-    dest: "./resources/[randolio]/randol_burgershot"
-    overwrite: true
-  - action: download_file
     url: "https://codeload.github.com/Randolio/randol_cityworker/zip/63361ecc3c0b04ad4d31fac4df446b3298c61d2a"
     path: "./tmp/dl/randol_cityworker.zip"
   - action: unzip
@@ -1886,10 +1876,6 @@ tasks:
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[randolio]/randol_burgershot/images"
-    dest: "./resources/[ox]/ox_inventory/web/images"
-    overwrite: false
-  - action: copy_path
     src: "./resources/[randolio]/randol_newspaper/image"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
@@ -1970,38 +1956,6 @@ tasks:
   - action: copy_path
     src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/empty_weed_bag.png"
     dest: "./resources/[ox]/ox_inventory/web/images/baggies.png"
-    overwrite: false
-  - action: copy_path
-    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/burger.png"
-    dest: "./resources/[ox]/ox_inventory/web/images/burger-bleeder.png"
-    overwrite: false
-  - action: copy_path
-    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/burger.png"
-    dest: "./resources/[ox]/ox_inventory/web/images/burger-heartstopper.png"
-    overwrite: false
-  - action: copy_path
-    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/burger.png"
-    dest: "./resources/[ox]/ox_inventory/web/images/burger-meatfree.png"
-    overwrite: false
-  - action: copy_path
-    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/burger.png"
-    dest: "./resources/[ox]/ox_inventory/web/images/burger-moneyshot.png"
-    overwrite: false
-  - action: copy_path
-    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/milkshake.png"
-    dest: "./resources/[ox]/ox_inventory/web/images/burger-mshake.png"
-    overwrite: false
-  - action: copy_path
-    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/soda_bottle.png"
-    dest: "./resources/[ox]/ox_inventory/web/images/burger-softdrink.png"
-    overwrite: false
-  - action: copy_path
-    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/tomato.png"
-    dest: "./resources/[ox]/ox_inventory/web/images/burger-tomato.png"
-    overwrite: false
-  - action: copy_path
-    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/burger.png"
-    dest: "./resources/[ox]/ox_inventory/web/images/burger-torpedo.png"
     overwrite: false
   - action: copy_path
     src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/cigarette_pack.png"
@@ -2098,10 +2052,6 @@ tasks:
   - action: copy_path
     src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/laptop.png"
     dest: "./resources/[ox]/ox_inventory/web/images/stolen_laptop_01a.png"
-    overwrite: false
-  - action: copy_path
-    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/burger.png"
-    dest: "./resources/[ox]/ox_inventory/web/images/testburger.png"
     overwrite: false
   - action: copy_path
     src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/weed_brick.png"
@@ -2588,10 +2538,6 @@ tasks:
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_pizzajob.md"
     dest: "./resources/[randolio]/randol_pizzajob/PACK_README.md"
-    overwrite: true
-  - action: copy_path
-    src: "./tmp/pack/docs/resources/randol_burgershot.md"
-    dest: "./resources/[randolio]/randol_burgershot/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_cityworker.md"

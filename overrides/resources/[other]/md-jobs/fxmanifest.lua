@@ -1,4 +1,4 @@
--- Qbox Starter Pack: loads Qbox's player data (needed in qbx mode), and runs only the two businesses set in GTA's own interiors, Vanilla Unicorn and Tequi-la-la. The other locations need custom interiors (MLOs), and its default Burger Shot would clash with randol_burgershot.
+-- Qbox Starter Pack: loads Qbox's player data (needed in qbx mode), and runs only the two businesses set in GTA's own interiors, Vanilla Unicorn and Tequi-la-la. The other locations need custom interiors (MLOs), and its Burger Shot needs a custom interior too.
 -- Built by tools/build_configs.py from the creator's file plus the edits in tools/config_patches.py.
 fx_version 'cerulean'
 game 'gta5'

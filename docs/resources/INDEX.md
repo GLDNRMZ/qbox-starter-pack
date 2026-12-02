@@ -156,7 +156,6 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [anox-fooddelivery](anox-fooddelivery.md) | Food delivery: accept orders, collect food from restaurants and deliver it in your own vehicle | [ANoXShadow](https://github.com/ANoXShadow/anox-fooddelivery) | `[anox]` |
 | [anox-cardelivery](anox-cardelivery.md) | Car delivery: collect a car from a pick-up point and drive it to the drop-off without damaging it | [ANoXShadow](https://github.com/ANoXShadow/anox-cardelivery) | `[anox]` |
 | [randol_pizzajob](randol_pizzajob.md) | Pizza delivery: pick up pizzas and deliver them around the city for tips | [Randolio](https://github.com/Randolio/randol_pizzajob) | `[randolio]` |
-| [randol_burgershot](randol_burgershot.md) | Work at Burgershot: cook burgers, fries and drinks and serve customers | [Randolio](https://github.com/Randolio/randol_burgershot) | `[randolio]` |
 | [randol_cityworker](randol_cityworker.md) | City worker job: drive to assigned locations and fix things with your target eye | [Randolio](https://github.com/Randolio/randol_cityworker) | `[randolio]` |
 | [randol_newspaper](randol_newspaper.md) | Newspaper delivery inspired by GTA Online's acid packages: throw papers at houses from a bike | [Randolio](https://github.com/Randolio/randol_newspaper) | `[randolio]` |
 | [randol_cargo](randol_cargo.md) | GTA Online style cargo deliveries | [Randolio](https://github.com/Randolio/randol_cargo) | `[randolio]` |
