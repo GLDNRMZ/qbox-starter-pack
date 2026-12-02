@@ -28,6 +28,8 @@ Read the **first** error, not the last. One missing resource causes a chain of e
 | `Argument count mismatch` or `No such command ...` right at startup | A `.cfg` line is broken: usually a `set` with nothing in the quotes, or a semicolon somewhere in the line. |
 | Lots of `took 500ms to execute a query` lines on the first start | Normal: resources are creating their database tables. They stop after the first start. |
 | `Could not find gameName value in vehicles.meta for vehicle model ...` (F8) | The server enforces an older game build than some cars in Qbox's vehicle list need. The pack enforces build 3570 (Money Fronts), which covers every car Qbox lists; if you lowered `sv_enforceGameBuild` in `server.cfg`, the newer cars are just unavailable. |
+| `Server list query returned an error: Cfx failed to reach the server at <ip>:30120` | The internet cannot reach your server, so other players cannot join (you still can from the same PC). Forward port 30120, TCP **and** UDP, on your router to this PC, and allow FXServer through Windows Firewall. See [hosting](01-hosting.md). Some home internet (CGNAT) cannot be forwarded at all; ask your provider for a public IP or use a hosting company. |
+| `/car` fails with `vehicle plate never set` | The car model does not exist in the game build the server enforces, or the name is misspelled. Check the spawn name, and keep `sv_enforceGameBuild` at 3570 or higher for the newest cars. |
 | `Invalid I/O parameter pairing: <PAD_DIGITALBUTTON, ...>` (F8) | Harmless. A resource registered a controller key FiveM doesn't recognise. |
 
 ## In game
