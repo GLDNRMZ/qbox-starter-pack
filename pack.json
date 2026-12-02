@@ -1,10 +1,10 @@
 {
   "name": "Qbox Starter Pack",
-  "version": "0.1.16",
+  "version": "0.1.17",
   "author": "GLDNRMZ",
   "description": "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version.",
   "packRepo": "GLDNRMZ/qbox-starter-pack",
-  "packTag": "0.1.16",
+  "packTag": "0.1.17",
   "base": {"repo": "Qbox-project/txAdminRecipe"},
   "resources": [
     {"id": "cfx-server-data", "repo": "citizenfx/cfx-server-data", "folder": "[cfx-default]", "subpath": "resources", "flatten": true, "docs": false, "remove": ["[gameplay]/chat"]},
@@ -70,7 +70,7 @@
     {"id": "xrb-hunting", "repo": "xrb-script/xrb-hunting", "folder": "[other]", "category": "[jobs]", "source": "commit", "images": "images"},
     {"id": "tr-lumberjack", "repo": "trclassic92/tr-lumberjack", "folder": "[other]", "category": "[jobs]", "source": "commit", "images": "images"},
     {"id": "0g_parceldelivery", "repo": "BVVS77/0g_parceldelivery", "folder": "[other]", "category": "[jobs]", "source": "commit"},
-    {"id": "md-jobs", "repo": "Mustachedom/md-jobs", "folder": "[mustache]", "category": "[jobs]", "source": "commit", "images": ["items/Morpheous Pub/img", "items/Limeys/img", "items/Bean Machine/img", "items/Burger Shot/img", "items/Hookies/img"]},
+    {"id": "md-jobs", "repo": "Mustachedom/md-jobs", "folder": "[mustache]", "category": "[jobs]", "source": "commit", "sql": ["mdjobs.sql"], "sqlFix": [["-{20,}", "-- "]], "images": ["items/Morpheous Pub/img", "items/Limeys/img", "items/Bean Machine/img", "items/Burger Shot/img", "items/Hookies/img"]},
     {"id": "md-drugs", "repo": "Mustachedom/md-drugs", "folder": "[mustache]", "category": "[crime]", "source": "commit", "sql": ["mddrugs.sql"], "sqlFix": [["DROP TABLE IF EXISTS `dealers`;", ""], ["CREATE TABLE `dealers`", "CREATE TABLE IF NOT EXISTS `dealers`"]], "images": "items_install/images/ALL", "remove": ["ate_balloon"], "replaces": "qbx_drugs, qbx_weed and randol_meth"},
     {"id": "ate_balloon", "repo": "Mustachedom/md-drugs", "folder": "[mustache]", "source": "commit", "subpath": "ate_balloon", "docs": false},
     {"id": "md-metaldetecting", "repo": "Mustachedom/md-metaldetecting", "folder": "[mustache]", "category": "[activities]", "source": "commit", "sql": ["SQL.sql"], "images": "items/images", "remove": ["bostra_metaldetector"]},

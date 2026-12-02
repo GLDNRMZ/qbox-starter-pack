@@ -28,6 +28,7 @@ Player-run businesses: hireable jobs at the **Vanilla Unicorn** (cocktail bar) a
 - Its drink and ingredient items and images are added to ox_inventory.
 - Fixed in its location files: both catering vans were filed under the wrong key, so catering could not spawn a van, and Tequi-la-la's tills used the wrong key, so it had no till or boss menu.
 - Set to Qbox mode; business money goes through the bank (lwk_bank). Cocktails use scully_emotemenu's Bartender emote.
+- Database tables imported during install: `mdjobs.sql`.
 - Files replaced with the pack's version: `fxmanifest.lua`, `server/unusedLocations.lua/tequilala_base.lua`, `server/unusedLocations.lua/vu_base.lua`, `shared/config.lua`.
 
 ## Settings worth knowing

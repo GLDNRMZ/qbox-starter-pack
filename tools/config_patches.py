@@ -24,7 +24,7 @@ PATCHES = {
         ],
     },
 
-    '[renewed]/Renewed-Sirensync/config.lua': {
+    '[renewed]/Renewed-Sirensync/Config.lua': {
         'why': "the siren toggle is on G. Its default, Left Alt, is the pack's interact key (ox_target).",
         'edits': [("sirenToggle  = 'LMENU',", "sirenToggle  = 'G',")],
     },
@@ -289,8 +289,9 @@ PATCHES = {
     },
 
     '[qbx]/qbx_core/config/server.lua': {
-        'why': "npwd tables removed from the character-deletion list, because the pack uses sd-phone, not npwd (qbx_core warned about each missing table on start).",
+        'why': "npwd tables and qbx_properties' `properties` table removed from the character-deletion list: the pack uses sd-phone and LNS_Housing instead, and qbx_core warned about each missing table on start.",
         'edits': [
+            ("        {'properties', 'owner'},\n", ""),
             ("""        {'npwd_calls', 'identifier'},
         {'npwd_darkchat_channel_members', 'user_identifier'},
         {'npwd_marketplace_listings', 'identifier'},

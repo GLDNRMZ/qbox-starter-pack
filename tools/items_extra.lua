@@ -63,4 +63,11 @@ return {
 
 -- md-jobs: Vanilla Unicorn's cocktail mixer (no md-jobs item file defines it)
 ['soda_water'] = { label = 'Soda Water', weight = 300, stack = true, close = true, description = 'Fizzy water for mixed drinks.' },
+
+-- jim-consumables: snacks and drinks it makes usable that Qbox does not define (shared/consumables.lua). Images come from the pack's icon set.
+['tosti'] = { label = 'Grilled Cheese Sandwich', weight = 200, stack = true, close = true, description = 'Toasted, cheesy, still warm.' },
+['twerks_candy'] = { label = 'Twerks', weight = 100, stack = true, close = true, description = 'A chocolate bar.' },
+['snikkel_candy'] = { label = 'Snikkel', weight = 100, stack = true, close = true, description = 'A chocolate bar with peanuts.' },
+['water_bottle'] = { label = 'Bottle of Water', weight = 500, stack = true, close = true, description = 'Still water.' },
+['kurkakola'] = { label = 'Kurkakola', weight = 500, stack = true, close = true, description = 'A cold can of cola.' },
 }

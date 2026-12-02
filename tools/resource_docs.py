@@ -357,7 +357,8 @@ DOCS = {
     'jim-consumables': {
         'what': 'Eating and drinking animations that do not cancel your other animations, so you can eat while sitting (with jim-chairs and snipe-sitting) without standing up.',
         'play': ['Use a sandwich, tosti, candy bar, coffee, kurkakola, beer, whiskey or vodka from your inventory.'],
-        'pack': ['It handles those 10 items. Qbox\'s own consumables (in qbx_smallresources) still handle every other food and drink, plus drugs, armour and smoking; the pack removes the 10 items from Qbox\'s list so the two do not both register them.'],
+        'pack': ['It handles those 10 items. Qbox\'s own consumables (in qbx_smallresources) still handle every other food and drink, plus drugs, armour and smoking; the pack removes the 10 items from Qbox\'s list so the two do not both register them.',
+                 'Five of its snacks and drinks (tosti, Twerks, Snikkel, bottled water, Kurkakola) do not exist in Qbox, so the pack adds them to ox_inventory and sells them in 24/7 stores.'],
         'notes': ['Add more items in `shared/consumables.lua` (emote, time, hunger/thirst, stress). If you add one Qbox also handles, remove it from `qbx_smallresources/qbx_consumables/server.lua`\'s pack list or Qbox\'s config.'],
     },
     'jim-jobgarage': {

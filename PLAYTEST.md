@@ -46,6 +46,8 @@ Run through this on a fresh install before each release. Note anything that fail
 - [ ] Drugs (md-drugs): meth lab (biker interior via bob74_ipl), coke, weed harvest and blunts, corner selling to NPCs, a delivery. Dispatch alerts reach police.
 - [ ] Police: taser runs out and reloads with cartridges from the armoury; lights (Q), siren (G) and horn (E) in a police car; night vision (F5) with goggles on.
 - [ ] Trains run (jim-trains): buy a metro ticket at a station, ride, press G to get off.
+- [ ] Emergency vehicle lights and sirens work (Renewed-Sirensync: Q lights, G siren, E horn). Before 0.1.17 its config did not load.
+- [ ] Buy a Kurkakola or Twerks at a 24/7 and use it (jim-consumables).
 - [ ] Weapons show on your back; carrying a stolen TV plays the carry animation. Metal detecting at Vespucci Beach. Anchor a boat (J).
 - [ ] Dumpster diving gives loot with images; sell trash to a homeless ped.
 - [ ] Drug dealer (night) buys drugs; pawn shop buys robbery loot.

@@ -118,6 +118,8 @@ def main():
             outside = re.sub(r'"[^"]*"', '""', line)
             if ';' in outside:
                 print(f'  {os.path.basename(cfg)}:{n}: semicolon starts a new command: {line.strip()[:90]}')
+            if '\t' in line.split('#')[0]:
+                print(f'  {os.path.basename(cfg)}:{n}: tab character (FiveM does not split on tabs: "Argument count mismatch"): {line.strip()[:90]}')
             if re.match(r'\s*set[rs]?\s+\S+\s+""\s*(#.*)?$', line):
                 print(f'  {os.path.basename(cfg)}:{n}: empty value ("Argument count mismatch"): {line.strip()[:90]}')
 
@@ -212,6 +214,11 @@ def main():
             if missing:
                 print(f'  {name:28} {", ".join(missing)}')
 
+    if dups:
+        print('\nFAILED: duplicate resource names (a stale overrides/ folder from a moved resource?)')
+        return 1
+    return 0
+
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

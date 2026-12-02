@@ -1,4 +1,4 @@
--- Qbox Starter Pack: npwd tables removed from the character-deletion list, because the pack uses sd-phone, not npwd (qbx_core warned about each missing table on start).
+-- Qbox Starter Pack: npwd tables and qbx_properties' `properties` table removed from the character-deletion list: the pack uses sd-phone and LNS_Housing instead, and qbx_core warned about each missing table on start.
 -- Built by tools/build_configs.py from the creator's file plus the edits in tools/config_patches.py.
 return {
     updateInterval = 5, -- how often to update player data in minutes
@@ -62,7 +62,7 @@ return {
     ---@alias ColumnName string
     ---@type [TableName, ColumnName][]
     characterDataTables = {
-        {'properties', 'owner'},
+
         {'bank_accounts_new', 'id'},
         {'playerskins', 'citizenid'},
         {'player_mails', 'citizenid'},

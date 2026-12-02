@@ -21,7 +21,7 @@ Emergency vehicle lights and sirens, synced for everyone: lights, siren tones an
 ## Set up by this pack
 
 - Siren toggle moved from Left Alt (the pack's interact key) to **G**.
-- Files replaced with the pack's version: `config.lua`.
+- Files replaced with the pack's version: `Config.lua`.
 
 ## Settings worth knowing
 

@@ -21,6 +21,7 @@ Eating and drinking animations that do not cancel your other animations, so you 
 ## Set up by this pack
 
 - It handles those 10 items. Qbox's own consumables (in qbx_smallresources) still handle every other food and drink, plus drugs, armour and smoking; the pack removes the 10 items from Qbox's list so the two do not both register them.
+- Five of its snacks and drinks (tosti, Twerks, Snikkel, bottled water, Kurkakola) do not exist in Qbox, so the pack adds them to ox_inventory and sells them in 24/7 stores.
 
 ## Settings worth knowing
 
