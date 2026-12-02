@@ -67,6 +67,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 |---|---|---|
 | [ef_shops](https://github.com/jellyton255/ef_shops) | GPL-3.0 | release `v1.2.0` |
 
+## [jgscripts](https://github.com/jgscripts)
+
+| Resource | License | Version |
+|---|---|---|
+| [jg-stress-addon](https://github.com/jgscripts/jg-stress-addon) | None stated. The code is Qbox's qbx_hud stress system (qbx_hud has no license file either), packaged by JG Scripts, who ask that the Qbox project is credited | commit `7599c7bb9c` |
+
 ## [jimathy](https://github.com/jimathy)
 
 | Resource | License | Version |
@@ -76,6 +82,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [jim-recycle](https://github.com/jimathy/jim-recycle) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | release `v3.1.0` |
 | [jim-payments](https://github.com/jimathy/jim-payments) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `d05d8626c4` |
 | [jim-chairs](https://github.com/jimathy/jim-chairs) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `62dd66491d` |
+
+## [JustCxsper](https://github.com/JustCxsper)
+
+| Resource | License | Version |
+|---|---|---|
+| [cx-hud](https://github.com/JustCxsper/cx-hud) | GPL-3.0 | commit `f397af6d76` |
 
 ## [Lorenc95](https://github.com/Lorenc95)
 
@@ -142,7 +154,6 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [qbx_scoreboard](https://github.com/qbox-project/qbx_scoreboard) | GPL-3.0 | commit `7fe041f640` |
 | [qbx_vehiclesales](https://github.com/qbox-project/qbx_vehiclesales) | GPL-3.0 | commit `123ede5499` |
 | [qbx_vehicleshop](https://github.com/qbox-project/qbx_vehicleshop) | GPL-3.0 | commit `9502c6494c` |
-| [qbx_hud](https://github.com/qbox-project/qbx_hud) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `bda039db32` |
 | [qbx_seatbelt](https://github.com/qbox-project/qbx_seatbelt) | GPL-3.0 | commit `05d4d47a23` |
 | [qbx_management](https://github.com/qbox-project/qbx_management) | GPL-3.0 | commit `8e6913003d` |
 | [qbx_weed](https://github.com/qbox-project/qbx_weed) | GPL-3.0 | commit `04fe6bac0f` |

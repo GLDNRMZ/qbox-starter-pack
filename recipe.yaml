@@ -2,7 +2,7 @@
 $engine: 3
 $onesync: on
 name: "Qbox Starter Pack"
-version: "0.1.5"
+version: "0.1.6"
 author: "GLDNRMZ"
 description: "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version."
 
@@ -18,15 +18,15 @@ tasks:
     src: "./tmp/x/qbox-base/txAdminRecipe-0a12aa7c3e023b9d22264db4fb200d5183321b56"
     dest: "./tmp/qbox"
 
-  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.5)
+  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.6)
   - action: download_file
-    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.5"
+    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.6"
     path: "./tmp/dl/pack.zip"
   - action: unzip
     src: "./tmp/dl/pack.zip"
     dest: "./tmp/x/pack"
   - action: move_path
-    src: "./tmp/x/pack/qbox-starter-pack-0.1.5"
+    src: "./tmp/x/pack/qbox-starter-pack-0.1.6"
     dest: "./tmp/pack"
   - action: move_path
     src: "./tmp/pack/server/server.cfg"
@@ -239,16 +239,6 @@ tasks:
     overwrite: true
   - action: query_database
     file: "./resources/[qbx]/qbx_vehicleshop/vehshop.sql"
-  - action: download_file
-    url: "https://codeload.github.com/qbox-project/qbx_hud/zip/bda039db32c56ee770e35dbded7ff86f2a12fe0a"
-    path: "./tmp/dl/qbx_hud.zip"
-  - action: unzip
-    src: "./tmp/dl/qbx_hud.zip"
-    dest: "./tmp/x/qbx_hud"
-  - action: move_path
-    src: "./tmp/x/qbx_hud/qbx_hud-bda039db32c56ee770e35dbded7ff86f2a12fe0a"
-    dest: "./resources/[qbx]/qbx_hud"
-    overwrite: true
   - action: download_file
     url: "https://codeload.github.com/qbox-project/qbx_seatbelt/zip/05d4d47a23c92f594efba0d43b2b87777fbf7d73"
     path: "./tmp/dl/qbx_seatbelt.zip"
@@ -797,6 +787,26 @@ tasks:
   - action: move_path
     src: "./tmp/x/ef_shops"
     dest: "./resources/[standalone]/ef_shops"
+    overwrite: true
+  - action: download_file
+    url: "https://codeload.github.com/jgscripts/jg-stress-addon/zip/7599c7bb9cfbee8dadaf2c01aebf644516095482"
+    path: "./tmp/dl/jg-stress-addon.zip"
+  - action: unzip
+    src: "./tmp/dl/jg-stress-addon.zip"
+    dest: "./tmp/x/jg-stress-addon"
+  - action: move_path
+    src: "./tmp/x/jg-stress-addon/jg-stress-addon-7599c7bb9cfbee8dadaf2c01aebf644516095482"
+    dest: "./resources/[standalone]/jg-stress-addon"
+    overwrite: true
+  - action: download_file
+    url: "https://codeload.github.com/JustCxsper/cx-hud/zip/f397af6d76aca042ba07755f6ff39a33aeb47b6f"
+    path: "./tmp/dl/cx-hud.zip"
+  - action: unzip
+    src: "./tmp/dl/cx-hud.zip"
+    dest: "./tmp/x/cx-hud"
+  - action: move_path
+    src: "./tmp/x/cx-hud/cx-hud-f397af6d76aca042ba07755f6ff39a33aeb47b6f"
+    dest: "./resources/[standalone]/cx-hud"
     overwrite: true
   - action: download_file
     url: "https://github.com/Manason/mana_audio/releases/download/v1.1.1/mana_audio.zip"
@@ -2030,10 +2040,6 @@ tasks:
     dest: "./resources/[qbx]/qbx_vehicleshop/PACK_README.md"
     overwrite: true
   - action: copy_path
-    src: "./tmp/pack/docs/resources/qbx_hud.md"
-    dest: "./resources/[qbx]/qbx_hud/PACK_README.md"
-    overwrite: true
-  - action: copy_path
     src: "./tmp/pack/docs/resources/qbx_seatbelt.md"
     dest: "./resources/[qbx]/qbx_seatbelt/PACK_README.md"
     overwrite: true
@@ -2232,6 +2238,14 @@ tasks:
   - action: copy_path
     src: "./tmp/pack/docs/resources/ef_shops.md"
     dest: "./resources/[standalone]/ef_shops/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/jg-stress-addon.md"
+    dest: "./resources/[standalone]/jg-stress-addon/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/cx-hud.md"
+    dest: "./resources/[standalone]/cx-hud/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/mana_audio.md"

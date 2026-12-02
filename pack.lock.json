@@ -151,6 +151,12 @@
       ]
     }
   },
+  "cx-hud": {
+    "repo": "JustCxsper/cx-hud",
+    "branch": "main",
+    "commit": "f397af6d76aca042ba07755f6ff39a33aeb47b6f",
+    "release": null
+  },
   "ef_shops": {
     "repo": "jellyton255/ef_shops",
     "branch": "master",
@@ -262,6 +268,15 @@
       "dirs": [
         "illenium-appearance"
       ]
+    }
+  },
+  "jg-stress-addon": {
+    "repo": "jgscripts/jg-stress-addon",
+    "branch": "main",
+    "commit": "7599c7bb9cfbee8dadaf2c01aebf644516095482",
+    "release": {
+      "tag": "v2.0.2",
+      "assets": []
     }
   },
   "jim-chairs": {

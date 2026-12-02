@@ -91,7 +91,6 @@ DOCS = {
     'qbx_scoreboard': {'what': 'A scoreboard showing players online and which jobs are on duty.', 'play': ['Hold the scoreboard key (default **Home**) to view it.']},
     'qbx_vehiclesales': {'what': 'A used-car lot where players can sell their vehicles to other players.'},
     'qbx_vehicleshop': {'what': 'Vehicle dealerships with test drives and financing.', 'play': ['Visit the dealership blip (Premium Deluxe Motorsport and others) and target a display car.']},
-    'qbx_hud': {'what': 'The on-screen HUD: health, armour, hunger, thirst, stress, fuel and speed.', 'play': ['`/resethud` if the HUD gets stuck.']},
     'qbx_seatbelt': {'what': 'Seatbelts and harnesses. Without one you can fly through the windscreen in a crash.', 'play': ['Press **B** in a vehicle to buckle up.']},
     'qbx_management': {'what': 'Boss menus for jobs and gangs: hire, fire, promote and manage the society account.', 'play': ['Bosses use the boss menu at their workplace.']},
     'qbx_weed': {'what': 'Grow weed plants from seeds, feed and harvest them.', 'play': ['Use a weed seed item where you want to plant it.']},
@@ -298,5 +297,29 @@ DOCS = {
                   'Make one by hand any time from the txAdmin **Live Console**: `backup_database` (or `backup_database before_update` to name it).',
                   'To restore, import the `.sql` file into an empty database with HeidiSQL or your host\'s phpMyAdmin.',
                   'Change the time in `config.lua` (`Cron.Interval` is the hour, 0-23).'],
+    },
+
+    # ------------------------------------------------------------------ added in 0.1.6
+    'cx-hud': {
+        'hide_keys': ['B'], 'hide_commands': ['cxhud_seatbelt', 'bufftest'],
+        'what': 'The on-screen HUD: a player card (name, ID, job, cash, voice), health, armour, hunger, thirst and stress rings, a square minimap with street names, compass and clock, a speedometer with RPM, gear, fuel and engine, turn signals, and a weapon and ammo display.',
+        'play': ['**`/hud`** opens the settings: show or hide each part, switch MPH/KMH, and click **Edit Layout** to drag the HUD pieces where you want them. Settings are saved per player.',
+                 'In a vehicle: **Left / Right arrow** for turn signals, **Down arrow** for hazards (rebind in Settings > Key Bindings > FiveM).',
+                 'The belt indicator shows your seatbelt (**B**, from qbx_seatbelt) or racing harness.'],
+        'pack': ['Replaces qbx_hud.',
+                 "cx-hud's own seatbelt is turned off so it does not clash with qbx_seatbelt on **B**. Its belt indicator shows qbx_seatbelt's state instead.",
+                 'Stress (gained from shooting, speeding without a belt and robberies, lowered by eating, smoking and similar) comes from jg-stress-addon.',
+                 "GTA's own vehicle-name popup is hidden (in qbx_smallresources), since the HUD shows it.",
+                 "The creator's logo is removed. The logo slot stays empty until you set your own image URL."],
+        'notes': ['Colours, warning levels and which parts are shown by default are in `config.lua` (`Config.Colors`, `Config.DefaultVisible`). Set an option in `Config.MenuOptions` to `false` to stop players from changing it.',
+                  'Your own logo: put an `https://` image URL in `Config.Logo.url` and set `logo = true` in `Config.DefaultVisible`.',
+                  'On start it checks GitHub for a newer version and prints a notice in the server console. The pack pins a tested version, so you can ignore that.'],
+    },
+    'jg-stress-addon': {
+        'what': "Stress: Qbox's stress system (from qbx_hud) as its own resource. Shooting and fast driving without a seatbelt raise stress, and high stress blurs and shakes the screen.",
+        'play': ['Stress shows as a ring on the HUD once it is above 5.', 'Eat, drink, smoke or use relaxing items to lower it.'],
+        'pack': ["It takes Qbox's stress events (`hud:server:GainStress` / `RelieveStress`), so robberies, carjacking and food that change stress keep working. Qbox saves stress with the character."],
+        'notes': ['Settings are in `config/config.lua`: stress chance when shooting, speed limits, screen effects, and `WhitelistedJobs` (police get no stress by default).',
+                  "The code is Qbox's (from qbx_hud), packaged by JG Scripts. Credit goes to the Qbox project."],
     },
 }

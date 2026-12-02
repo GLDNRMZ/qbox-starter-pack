@@ -29,7 +29,6 @@ Every resource, grouped the same way as the folders in `resources/`. Click a nam
 | [qbx_scoreboard](qbx_scoreboard.md) | A scoreboard showing players online and which jobs are on duty | [qbox-project](https://github.com/qbox-project/qbx_scoreboard) |
 | [qbx_vehiclesales](qbx_vehiclesales.md) | A used-car lot where players can sell their vehicles to other players | [qbox-project](https://github.com/qbox-project/qbx_vehiclesales) |
 | [qbx_vehicleshop](qbx_vehicleshop.md) | Vehicle dealerships with test drives and financing | [qbox-project](https://github.com/qbox-project/qbx_vehicleshop) |
-| [qbx_hud](qbx_hud.md) | The on-screen HUD: health, armour, hunger, thirst, stress, fuel and speed | [qbox-project](https://github.com/qbox-project/qbx_hud) |
 | [qbx_seatbelt](qbx_seatbelt.md) | Seatbelts and harnesses | [qbox-project](https://github.com/qbox-project/qbx_seatbelt) |
 | [qbx_management](qbx_management.md) | Boss menus for jobs and gangs: hire, fire, promote and manage the society account | [qbox-project](https://github.com/qbox-project/qbx_management) |
 | [qbx_weed](qbx_weed.md) | Grow weed plants from seeds, feed and harvest them | [qbox-project](https://github.com/qbox-project/qbx_weed) |
@@ -85,6 +84,8 @@ Every resource, grouped the same way as the folders in `resources/`. Click a nam
 | [vehiclehandler](vehiclehandler.md) | Vehicle damage handling and repair/cleaning kits | [QuantumMalice](https://github.com/QuantumMalice/vehiclehandler) |
 | [nv_loadingscreen](nv_loadingscreen.md) | The loading screen: server name, description, social links, a rotating tips panel, a staff list, colour themes and optional music or video | [Seekiii](https://github.com/Seekiii/nv_loadingscreen) |
 | [ef_shops](ef_shops.md) | The stores: 24/7s, Rob's Liquor, hardware stores, Ammu-Nation and a Digital Den, with a shopping-cart interface, stock that refills on restart, price changes and job-locked shops | [jellyton255](https://github.com/jellyton255/ef_shops) |
+| [jg-stress-addon](jg-stress-addon.md) | Stress: Qbox's stress system (from qbx_hud) as its own resource | [jgscripts](https://github.com/jgscripts/jg-stress-addon) |
+| [cx-hud](cx-hud.md) | The on-screen HUD: a player card (name, ID, job, cash, voice), health, armour, hunger, thirst and stress rings, a square minimap with street names, compass and clock, a speedometer with RPM, gear, fuel and engine, turn signals, and a weapon and ammo display | [JustCxsper](https://github.com/JustCxsper/cx-hud) |
 | [mana_audio](mana_audio.md) | Plays native game sounds for other resources | [Manason](https://github.com/Manason/mana_audio) |
 
 ## Maps & assets

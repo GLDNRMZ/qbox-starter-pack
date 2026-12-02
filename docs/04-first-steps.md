@@ -62,6 +62,8 @@ A quick tour so you know everything works:
 | **K** | Crouch |
 | **Home** | Scoreboard |
 | **End** | Vehicle menu (doors, windows, seats) |
+| `/hud` | HUD settings: show or hide parts, MPH/KMH, drag the layout around |
+| **Left / Right / Down arrow** | Turn signals and hazards (in a vehicle) |
 | `/tutorial` | New player tour |
 | `/e <emote>` | Emotes |
 | `/me`, `/do` | Roleplay actions in 3D text |

@@ -26,6 +26,41 @@ PATCHES = {
         ],
     },
 
+    '[standalone]/cx-hud/config.lua': {
+        'why': ("cx-hud's own seatbelt is off because the pack uses qbx_seatbelt (B), and the HUD shows qbx_seatbelt's state "
+                "instead (see client/seatbelt.lua). The creator's logo URL is removed, so the optional logo slot stays empty until you set your own."),
+        'edits': [
+            ('Config.EnableSeatbelt    = true', 'Config.EnableSeatbelt    = false'),
+            ("url            = 'https://cxsper.dev/assets/branding/logo.png',", "url            = '', -- your logo's https URL"),
+        ],
+    },
+
+    '[standalone]/cx-hud/client/seatbelt.lua': {
+        'why': "with cx-hud's own seatbelt off, the HUD's belt indicator follows qbx_seatbelt (seatbelt or harness) instead of staying off.",
+        'edits': [
+            ("""                if not beltEnabled and State.seatbeltOn then
+                    State.seatbeltOn = false
+                end""",
+             """                if not beltEnabled then
+                    State.seatbeltOn = LocalPlayer.state.seatbelt == true or LocalPlayer.state.harness == true
+                end"""),
+        ],
+    },
+
+    '[standalone]/cx-hud/client/vehicle.lua': {
+        'why': "the belt indicator is sent to the HUD even with cx-hud's own seatbelt off (it shows qbx_seatbelt's state).",
+        'edits': [
+            ('seatbelt = Config.EnableSeatbelt ~= false and State.seatbeltOn or false,', 'seatbelt = State.seatbeltOn,'),
+        ],
+    },
+
+    '[qbx]/qbx_smallresources/qbx_hudcomponents/config.lua': {
+        'why': "GTA's vehicle-name popup (component 6) is hidden as well, as cx-hud recommends: cx-hud shows the vehicle name itself.",
+        'edits': [
+            ('hudComponents = {1, 2, 3, 4, 7, 9, 13, 19, 20, 21, 22},', 'hudComponents = {1, 2, 3, 4, 6, 7, 9, 13, 19, 20, 21, 22},'),
+        ],
+    },
+
     '[ox]/ox_inventory/data/shops.lua': {
         'why': ("General, Liquor, YouTool and Ammunation removed: ef_shops runs the convenience, liquor, hardware and "
                 "Ammu-Nation stores. Job, black-market and vending-machine shops stay here."),

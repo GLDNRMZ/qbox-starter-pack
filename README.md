@@ -13,7 +13,7 @@ You bring a computer to run it on and a free Cfx.re license key. The pack does t
 - **Crime**: car, submarine and house heists, parcel theft, pickpocketing, meth cooking, money washing, vehicle hacking, exporting, a trap phone business, hostages, dumpster diving, graffiti (peak-sprays) and a fence to sell it all to.
 - **Things to do**: skydiving, the LS Car Meet, ghost hunting, collectibles, claw machines, boomboxes and car rentals.
 - **Running the server**: an admin menu, a `/report` system so players can reach staff (sws-report), and automatic daily database backups.
-- **Quality of life**: a new-player tour, ID cards with photos, multiple jobs, portable chairs, sitting, /me, signs, self storage, gun racks, notes, payment terminals, elevators and more.
+- **Quality of life**: a customisable HUD (cx-hud: drag it into your own layout with `/hud`), a new-player tour, ID cards with photos, multiple jobs, portable chairs, sitting, /me, signs, self storage, gun racks, notes, payment terminals, elevators and more.
 
 The full list, with what each one does and how to use it, is in [docs/resources/INDEX.md](docs/resources/INDEX.md).
 
@@ -24,7 +24,7 @@ The full list, with what each one does and how to use it, is in [docs/resources/
 3. **Start txAdmin and paste this recipe URL** when it asks for a template:
 
    ```
-   https://raw.githubusercontent.com/GLDNRMZ/qbox-starter-pack/0.1.5/recipe.yaml
+   https://raw.githubusercontent.com/GLDNRMZ/qbox-starter-pack/0.1.6/recipe.yaml
    ```
 
    Step-by-step: [docs/03-install.md](docs/03-install.md).

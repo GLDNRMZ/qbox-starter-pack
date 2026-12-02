@@ -1,10 +1,10 @@
 {
   "name": "Qbox Starter Pack",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "author": "GLDNRMZ",
   "description": "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version.",
   "packRepo": "GLDNRMZ/qbox-starter-pack",
-  "packTag": "0.1.5",
+  "packTag": "0.1.6",
   "base": {
     "repo": "Qbox-project/txAdminRecipe"
   },
@@ -25,7 +25,6 @@
     {"id": "qbx_scoreboard", "repo": "qbox-project/qbx_scoreboard", "folder": "[qbx]", "source": "commit"},
     {"id": "qbx_vehiclesales", "repo": "qbox-project/qbx_vehiclesales", "folder": "[qbx]", "sql": ["qbx_vehiclesales.sql"], "source": "commit"},
     {"id": "qbx_vehicleshop", "repo": "qbox-project/qbx_vehicleshop", "folder": "[qbx]", "sql": ["vehshop.sql"], "source": "commit"},
-    {"id": "qbx_hud", "repo": "qbox-project/qbx_hud", "folder": "[qbx]", "source": "commit"},
     {"id": "qbx_seatbelt", "repo": "qbox-project/qbx_seatbelt", "folder": "[qbx]", "source": "commit"},
     {"id": "qbx_management", "repo": "qbox-project/qbx_management", "folder": "[qbx]", "source": "commit"},
     {"id": "qbx_weed", "repo": "qbox-project/qbx_weed", "folder": "[qbx]", "sql": ["sql/qbx_weed.sql"], "source": "commit"},
@@ -76,6 +75,8 @@
     {"id": "vehiclehandler", "repo": "QuantumMalice/vehiclehandler", "folder": "[standalone]", "source": "release", "images": "images"},
     {"id": "nv_loadingscreen", "repo": "Seekiii/nv_loadingscreen", "folder": "[standalone]", "source": "commit", "installEdits": "nv_loadingscreen"},
     {"id": "ef_shops", "repo": "jellyton255/ef_shops", "folder": "[standalone]", "source": "release"},
+    {"id": "jg-stress-addon", "repo": "jgscripts/jg-stress-addon", "folder": "[standalone]", "source": "commit"},
+    {"id": "cx-hud", "repo": "JustCxsper/cx-hud", "folder": "[standalone]", "source": "commit", "replaces": "qbx_hud"},
     {"id": "mana_audio", "repo": "Manason/mana_audio", "folder": "[standalone]", "source": "release"},
     {"id": "pillbox", "repo": "Lorenc95/pillbox", "folder": "[assets]"},
     {"id": "community_bridge", "repo": "TheOrderFivem/community_bridge", "folder": "[libs]"},

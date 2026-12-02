@@ -29,7 +29,7 @@ Default keys (players can rebind them in Settings > Key Bindings > FiveM):
 
 ## Set up by this pack
 
-Installed as the creator released it. Nothing to configure to get started.
+- Files replaced with the pack's version: `qbx_hudcomponents/config.lua`.
 
 ## Settings worth knowing
 

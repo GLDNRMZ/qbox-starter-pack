@@ -37,6 +37,7 @@ NC_NOTE = ('Non-commercial license: free to use on your server. If you sell anyt
 
 # Plain-language summaries for custom licenses (read from the resource's LICENSE file).
 LICENSE_SUMMARY = {
+    'jg-stress-addon': "None stated. The code is Qbox's qbx_hud stress system (qbx_hud has no license file either), packaged by JG Scripts, who ask that the Qbox project is credited",
     'nv_loadingscreen': 'Custom (Nevera Development): use on your server, download only from the original GitHub repository, no redistribution or resale, changed or not',
 }
 
@@ -85,6 +86,9 @@ def render(res, f, d):
     if d.get('play'):
         L += ['## How players use it', '', bullets(d['play']), '']
 
+    # a doc entry can hide keys/commands the pack switched off (e.g. a seatbelt key that is not registered)
+    f = dict(f, keys=[k for k in f['keys'] if k[0] not in d.get('hide_keys', [])],
+             commands=[c for c in f['commands'] if c not in d.get('hide_commands', [])])
     if f['commands'] or f['keys']:
         L += ['## Commands and keys', '']
         if f['commands']:
