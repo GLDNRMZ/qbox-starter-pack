@@ -48,6 +48,7 @@ Run through this on a fresh install before each release. Note anything that fail
 - [ ] Trains run (jim-trains): buy a metro ticket at a station, ride, press G to get off.
 - [ ] Emergency vehicle lights and sirens work (Renewed-Sirensync: Q lights, G siren, E horn). Before 0.1.17 its config did not load.
 - [ ] Buy a Kurkakola or Twerks at a 24/7 and use it (jim-consumables).
+- [ ] First join downloads the game build 3570 data once; the Money Fronts cars (e.g. `hardy`, `l352`) spawn from the dealership or `/car`. F8 shows no `gameName` warnings.
 - [ ] Weapons show on your back; carrying a stolen TV plays the carry animation. Metal detecting at Vespucci Beach. Anchor a boat (J).
 - [ ] Dumpster diving gives loot with images; sell trash to a homeless ped.
 - [ ] Drug dealer (night) buys drugs; pawn shop buys robbery loot.

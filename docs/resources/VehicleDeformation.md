@@ -17,6 +17,7 @@ Synced vehicle damage: dents and crash damage look the same for every player, no
 ## Set up by this pack
 
 - Installed as released. Nothing to configure.
+- Files replaced with the pack's version: `client/deformation.lua`.
 
 ## Settings worth knowing
 

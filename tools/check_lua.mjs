@@ -20,7 +20,8 @@ function cfxToStd(src) {
     return src
         .replace(/`[^`\n]*`/g, '0')                              // `joaat` literals
         .replace(/([\w\]\)])\s*([+\-*\/]|\.\.)=(?!=)/g, '$1 = $1 $2 ') // a += b  ->  a = a + b
-        .replace(/\?\./g, '.');                                  // a?.b -> a.b
+        .replace(/\?\./g, '.')                                   // a?.b -> a.b
+        .replace(/<\s*(const|close)\s*>/g, '');                  // Lua 5.4 local attributes (luaparse knows 5.3)
 }
 
 let files = 0, bad = 0;

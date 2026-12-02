@@ -27,7 +27,7 @@ Read the **first** error, not the last. One missing resource causes a chain of e
 | `No such export RegisterShop in resource ox_inventory` | ox_inventory was still starting when another resource called it. This can happen on a very slow first start. Restart the server; if it keeps happening, report it with your log. |
 | `Argument count mismatch` or `No such command ...` right at startup | A `.cfg` line is broken: usually a `set` with nothing in the quotes, or a semicolon somewhere in the line. |
 | Lots of `took 500ms to execute a query` lines on the first start | Normal: resources are creating their database tables. They stop after the first start. |
-| `Could not find gameName value in vehicles.meta for vehicle model ...` (F8) | Harmless. Qbox lists cars from DLCs newer than the game build the server enforces (`sv_enforceGameBuild` in `server.cfg`). Those cars just aren't available. |
+| `Could not find gameName value in vehicles.meta for vehicle model ...` (F8) | The server enforces an older game build than some cars in Qbox's vehicle list need. The pack enforces build 3570 (Money Fronts), which covers every car Qbox lists; if you lowered `sv_enforceGameBuild` in `server.cfg`, the newer cars are just unavailable. |
 | `Invalid I/O parameter pairing: <PAD_DIGITALBUTTON, ...>` (F8) | Harmless. A resource registered a controller key FiveM doesn't recognise. |
 
 ## In game
