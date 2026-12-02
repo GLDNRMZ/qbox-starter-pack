@@ -8,7 +8,8 @@ Run through this on a fresh install before each release. Note anything that fail
 - [ ] `bl_bridge` reports Qbox (not ox_core) on start.
 
 ## New character
-- [ ] Character creation and appearance editor work; apartment selection works.
+- [ ] Character creation and appearance editor work; the new character spawns, has a `house_key`, and can enter their starter apartment at WIWANG Apartments (LNS_Housing).
+- [ ] Real estate: as `realestate`, `/housing` opens; an admin can `/createhouse`; buying a house works. Console shows LNS_Housing's Node packages installed by yarn (first start only).
 - [ ] Spawned with `phone_black`, `id_card`, `driver_license`, water, sandwiches.
 - [ ] Using the ID card fills in name/photo and shows it to nearby players.
 - [ ] **F1** opens sd-phone. Messages and calls between two players work. (Photos only with a Fivemanage key.)
@@ -19,7 +20,9 @@ Run through this on a fresh install before each release. Note anything that fail
 - [ ] City Hall: get an ID card / licence (goes through the `qbx_idcard` shim to bl_idcard).
 - [ ] Buy a car at the dealership, store and take it out at a garage, keys work (**L**).
 - [ ] Fuel, seatbelt (**B**), vehicle menu (**End**).
-- [ ] Bank / ATM (Renewed-Banking). jim-payments receipts cash in at a bank.
+- [ ] Bank / ATM (lwk_bank): get a card, set a PIN, use an ATM. A police/EMS boss sees the job account. jim-payments receipts cash in at the Pacific Bank window. A sale at the dealership pays the dealership account.
+- [ ] Customs (bl_customs) charges at public shops and is free for police at Mission Row. Car wash (randol_carwash) charges $50.
+- [ ] Eating a sandwich while sitting keeps you seated (jim-consumables). Mechanic job vehicles at Benny's (jim-jobgarage).
 - [ ] Item images show for items from every category (phone, mining, Burgershot, chairs, fishing, trash).
 
 ## Jobs

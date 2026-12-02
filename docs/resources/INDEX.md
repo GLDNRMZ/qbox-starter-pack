@@ -38,7 +38,6 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [qbx_medical](qbx_medical.md) | Health, injuries, bleeding, last stand and death | [qbox-project](https://github.com/qbox-project/qbx_medical) | `[qbx]` |
 | [qbx_radialmenu](qbx_radialmenu.md) | A radial menu with quick actions (vehicle, job, emotes, etc.), shown in ox_lib's radial menu | [qbox-project](https://github.com/qbox-project/qbx_radialmenu) | `[qbx]` |
 | [qbx_police](qbx_police.md) | The police job: cuffing, escorting, searching, evidence, impound, armory and police vehicles | [qbox-project](https://github.com/qbox-project/qbx_police) | `[qbx]` |
-| [qbx_properties](qbx_properties.md) | Apartments and houses | [qbox-project](https://github.com/qbox-project/qbx_properties) | `[qbx]` |
 | [qbx_vehiclekeys](qbx_vehiclekeys.md) | Vehicle keys and locks | [qbox-project](https://github.com/qbox-project/qbx_vehiclekeys) | `[qbx]` |
 | [qbx_mechanicjob](qbx_mechanicjob.md) | The mechanic job: repair vehicle parts and set vehicle status | [qbox-project](https://github.com/qbox-project/qbx_mechanicjob) | `[qbx]` |
 | [qbx_vineyard](qbx_vineyard.md) | A legal job picking grapes at the vineyard and making wine / grape juice | [qbox-project](https://github.com/qbox-project/qbx_vineyard) | `[qbx]` |
@@ -46,7 +45,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [qbx_towjob](qbx_towjob.md) | The tow truck job: pick up broken-down vehicles and deliver them to the depot | [qbox-project](https://github.com/qbox-project/qbx_towjob) | `[qbx]` |
 | [qbx_streetraces](qbx_streetraces.md) | Quick street races with a buy-in | [qbox-project](https://github.com/qbox-project/qbx_streetraces) | `[qbx]` |
 | [qbx_storerobbery](qbx_storerobbery.md) | Rob store cash registers and safes | [qbox-project](https://github.com/qbox-project/qbx_storerobbery) | `[qbx]` |
-| [qbx_spawn](qbx_spawn.md) | The spawn selector when you load a character: last location, apartment or public spawns | [qbox-project](https://github.com/qbox-project/qbx_spawn) | `[qbx]` |
+| [qbx_spawn](qbx_spawn.md) | The spawn selector when you load a character: last location or public spawns | [qbox-project](https://github.com/qbox-project/qbx_spawn) | `[qbx]` |
 | [qbx_smallresources](qbx_smallresources.md) | Many small gameplay features: consumables, crouch (**K**), cruise control, AFK kick, no NPC dispatch, tackling, vehicle push, recoil and more | [qbox-project](https://github.com/qbox-project/qbx_smallresources) | `[qbx]` |
 | [qbx_diving](qbx_diving.md) | Dive for coral to sell, with police alerts for illegal diving | [qbox-project](https://github.com/qbox-project/qbx_diving) | `[qbx]` |
 | [qbx_divegear](qbx_divegear.md) | Diving gear items that let players breathe underwater and refill tanks | [qbox-project](https://github.com/qbox-project/qbx_divegear) | `[qbx]` |
@@ -61,9 +60,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [qbx_garbagejob](qbx_garbagejob.md) | The garbage collector job: drive a route and collect bags | [qbox-project](https://github.com/qbox-project/qbx_garbagejob) | `[qbx]` |
 | [qbx_drugs](qbx_drugs.md) | Sell drugs to NPCs on corners and run deliveries for dealers | [qbox-project](https://github.com/qbox-project/qbx_drugs) | `[qbx]` |
 | [qbx_binoculars](qbx_binoculars.md) | Use binoculars with zoom | [Qbox-project](https://github.com/Qbox-project/qbx_binoculars) | `[qbx]` |
-| [qbx_carwash](qbx_carwash.md) | Car washes around the map | [Qbox-project](https://github.com/Qbox-project/qbx_carwash) | `[qbx]` |
 | [qbx_fireworks](qbx_fireworks.md) | Firework items you can place and light | [Qbox-project](https://github.com/Qbox-project/qbx_fireworks) | `[qbx]` |
-| [qbx_customs](qbx_customs.md) | Vehicle customisation shops (Los Santos Customs) | [Qbox-project](https://github.com/Qbox-project/qbx_customs) | `[qbx]` |
 | [qbx_chat_theme](qbx_chat_theme.md) | A clean theme for the chat box | [Qbox-project](https://github.com/Qbox-project/qbx_chat_theme) | `[qbx]` |
 
 ## Standalone
@@ -76,14 +73,14 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [mhacking](mhacking.md) | A hacking minigame used by robberies | [qbox-project](https://github.com/qbox-project/mhacking) | `[qbx]` |
 | [scully_emotemenu](scully_emotemenu.md) | Emotes, walk styles and expressions | [Scullyy](https://github.com/Scullyy/scully_emotemenu) | `[other]` |
 | [ultra-voltlab](ultra-voltlab.md) | A voltage-matching minigame used by robberies | [ultrahacx](https://github.com/ultrahacx/ultra-voltlab) | `[other]` |
-| [Renewed-Banking](Renewed-Banking.md) | Banking: personal and job/gang accounts, transfers and transaction history at banks and ATMs | [Renewed-Scripts](https://github.com/Renewed-Scripts/Renewed-Banking) | `[renewed]` |
 | [illenium-appearance](illenium-appearance.md) | Character creation and clothing: create your look, clothing stores, barbers, tattoo shops and saved outfits | [iLLeniumStudios](https://github.com/iLLeniumStudios/illenium-appearance) | `[other]` |
 | [MugShotBase64](MugShotBase64.md) | Takes mugshot images of characters for other resources | [BaziForYou](https://github.com/BaziForYou/MugShotBase64) | `[other]` |
-| [Renewed-Weathersync](Renewed-Weathersync.md) | Syncs weather and time for every player | [Renewed-Scripts](https://github.com/Renewed-Scripts/Renewed-Weathersync) | `[renewed]` |
+| [Renewed-Weathersync](Renewed-Weathersync.md) | Syncs weather and time for every player | [Renewed-Scripts](https://github.com/Renewed-Scripts/Renewed-Weathersync) | `[other]` |
 | [xt-prison](xt-prison.md) | Prison: jail sentences, prison jobs and prison breaks | [xT-Development](https://github.com/xT-Development/xt-prison) | `[other]` |
 | [vehiclehandler](vehiclehandler.md) | Vehicle damage handling and repair/cleaning kits | [QuantumMalice](https://github.com/QuantumMalice/vehiclehandler) | `[other]` |
 | [nv_loadingscreen](nv_loadingscreen.md) | The loading screen: server name, description, social links, a rotating tips panel, a staff list, colour themes and optional music or video | [Seekiii](https://github.com/Seekiii/nv_loadingscreen) | `[other]` |
 | [ef_shops](ef_shops.md) | The stores: 24/7s, Rob's Liquor, hardware stores, Ammu-Nation and a Digital Den, with a shopping-cart interface, stock that refills on restart, price changes and job-locked shops | [jellyton255](https://github.com/jellyton255/ef_shops) | `[other]` |
+| [lwk_bank](lwk_bank.md) | The bank: an animated 3D interface at every bank counter and ATM, debit cards with PINs, savings goals with interest, loans with a credit score, bills, shared and business accounts, receipts and transfers | [lwkjacob](https://github.com/lwkjacob/lwk_bank) | `[other]` |
 | [jg-stress-addon](jg-stress-addon.md) | Stress: Qbox's stress system (from qbx_hud) as its own resource | [jgscripts](https://github.com/jgscripts/jg-stress-addon) | `[other]` |
 | [cx-hud](cx-hud.md) | The on-screen HUD: a player card (name, ID, job, cash, voice), health, armour, hunger, thirst and stress rings, a square minimap with street names, compass and clock, a speedometer with RPM, gear, fuel and engine, turn signals, and a weapon and ammo display | [JustCxsper](https://github.com/JustCxsper/cx-hud) | `[other]` |
 | [mana_audio](mana_audio.md) | Plays native game sounds for other resources | [Manason](https://github.com/Manason/mana_audio) | `[other]` |
@@ -161,6 +158,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [jim-recycle](jim-recycle.md) | Recycling centre job: sort recyclable materials into useful scrap | [jimathy](https://github.com/jimathy/jim-recycle) | `[jimathy]` |
 | [wasabi_fishing](wasabi_fishing.md) | Skill-based fishing with bait and a rod; sell your catch to the fish buyer | [wasabirobby](https://github.com/wasabirobby/wasabi_fishing) | `[other]` |
 | [sd-levels](sd-levels.md) | A skills/levels system with its own UI that other resources can award XP to | [Samuels-Development](https://github.com/Samuels-Development/sd-levels) | `[samuel]` |
+| [jim-jobgarage](jim-jobgarage.md) | Job vehicle garages: on-duty workers take out and return job vehicles at a parking stand, with liveries, extras, colours and items in the trunk set per vehicle | [jimathy](https://github.com/jimathy/jim-jobgarage) | `[jimathy]` |
 
 ## Crime
 
@@ -198,6 +196,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 
 | Resource | What it does | Creator | Folder |
 |---|---|---|---|
+| [LNS_Housing](LNS_Housing.md) | Housing and real estate: starter apartments for every player, houses for sale or rent through a real estate job, furniture placement, power and climate in each home, lawns that grow and need mowing, upgradable locks, burglar alarms, doorbell cameras, a locksmith and police raids with a battering ram | [LumaNodeStudios](https://github.com/LumaNodeStudios/LNS_Housing) | `[other]` |
 | [randol_tutorial](randol_tutorial.md) | A guided camera tour of useful places for new players | [Randolio](https://github.com/Randolio/randol_tutorial) | `[randolio]` |
 | [gldnrmz-openables](gldnrmz-openables.md) | Items that open into rewards: ammo boxes, cigarette packs, job starter kits and gift boxes | [GLDNRMZ](https://github.com/GLDNRMZ/gldnrmz-openables) | `[gldnrmz]` |
 | [gldnrmz-elevators](gldnrmz-elevators.md) | Multi-floor elevators that can be locked by job, grade, item or citizen ID | [GLDNRMZ](https://github.com/GLDNRMZ/gldnrmz-elevators) | `[gldnrmz]` |
@@ -207,8 +206,10 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [randol_combatlog](randol_combatlog.md) | When a player disconnects, a ghost-like clone of them stays where they were for a while, so combat logging is easy to spot | [Randolio](https://github.com/Randolio/randol_combatlog) | `[randolio]` |
 | [randol_notes](randol_notes.md) | A notepad item: write notes, tear them out and hand them to others | [Randolio](https://github.com/Randolio/randol_notes) | `[randolio]` |
 | [randol_multijob](randol_multijob.md) | Hold several jobs and switch between them | [Randolio](https://github.com/Randolio/randol_multijob) | `[randolio]` |
+| [randol_carwash](randol_carwash.md) | Car washes: drive into one of five car washes, pay $50 from your bank and the car comes out clean | [Randolio](https://github.com/Randolio/randol_carwash) | `[randolio]` |
 | [jim-payments](jim-payments.md) | Payment terminals for businesses and receipts that pay commission | [jimathy](https://github.com/jimathy/jim-payments) | `[jimathy]` |
 | [jim-chairs](jim-chairs.md) | 110 portable chairs you can place and sit on | [jimathy](https://github.com/jimathy/jim-chairs) | `[jimathy]` |
+| [jim-consumables](jim-consumables.md) | Eating and drinking animations that do not cancel your other animations, so you can eat while sitting (with jim-chairs and snipe-sitting) without standing up | [jimathy](https://github.com/jimathy/jim-consumables) | `[jimathy]` |
 | [snipe-sitting](snipe-sitting.md) | Sit on chairs and benches around the map | [snipe-scripts](https://github.com/snipe-scripts/snipe-sitting) | `[snipe]` |
 | [sd-3dme](sd-3dme.md) | 3D text above your head for roleplay actions | [Samuels-Development](https://github.com/Samuels-Development/sd-3dme) | `[samuel]` |
 | [sd-signs](sd-signs.md) | 3D channel-letter signs you type, colour and place | [Samuels-Development](https://github.com/Samuels-Development/sd-signs) | `[samuel]` |
@@ -218,3 +219,4 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [bl_idcard](bl_idcard.md) | Physical ID cards and licences with the character's photo, shown in hand | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_idcard) | `[bytelabs]` |
 | [bl_sprites](bl_sprites.md) | Smooth on-screen indicators for interaction points | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_sprites) | `[bytelabs]` |
 | [bl_vehiclemenu](bl_vehiclemenu.md) | A vehicle menu for doors, windows, seats and engine | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_vehiclemenu) | `[bytelabs]` |
+| [bl_customs](bl_customs.md) | Vehicle customisation shops: paint, wheels, body parts, performance, lights, decals and more, with a live preview | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_customs) | `[bytelabs]` |

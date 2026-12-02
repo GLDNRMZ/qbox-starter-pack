@@ -7,6 +7,9 @@ return {
             weight = 0,
             throwable = true,
         },
+        -- ===== LNS_Housing weapons =====
+        -- LNS_Housing's battering ram (its data/weapons.meta). No ox_inventory definition is published, so this one was written for the pack.
+        ['WEAPON_BATTERINGRAM'] = { label = 'Battering Ram', weight = 8000, durability = 0.1 },
 
 		['WEAPON_BATTLERIFLE'] = {
 			label = 'Battle Rifle',

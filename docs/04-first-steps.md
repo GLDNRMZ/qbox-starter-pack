@@ -34,12 +34,15 @@ Also worth a look:
 | Starting money, character slots | `resources/[qbx]/qbx_core/config/server.lua` |
 | Inventory size and keys | `ox.cfg` |
 | Jobs and pay | `resources/[qbx]/qbx_core/shared/jobs.lua` |
+| Bank name, colours, card fees, loans, interest | In game: `/bankconfig` (admins) |
+| Houses for sale, starter apartments | In game: `/createhouse`, `/createapartment` (admins). Settings: `resources/[other]/LNS_Housing/shared/settings.lua` |
+| Vehicle customs shops and prices | `resources/[bytelabs]/bl_customs/data/config.lua` |
 
 ## Try it out
 
 A quick tour so you know everything works:
 
-1. **Create a character.** You pick an apartment and design your look. You start with a phone, an ID card, a driver's licence, water and sandwiches.
+1. **Create a character** and design your look. You start with a phone, an ID card, a driver's licence, water, sandwiches and the key to your starter apartment at **WIWANG Apartments** (blip on the map).
 2. **Use your ID card** from the inventory (**Tab**). The first use fills in your photo and details.
 3. **Press F1** to open your phone.
 4. **Type `/tutorial`** for a camera tour of useful places.

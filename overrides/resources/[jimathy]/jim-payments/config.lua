@@ -1,4 +1,4 @@
--- Qbox Starter Pack: Banking set to Renewed-Banking (the business-to-bank transfer reads Config.Banking, which the default config never sets), and no bank cashier peds, because Renewed-Banking already has them.
+-- Qbox Starter Pack: Banking set to "renewed": the pack's bank, lwk_bank, answers Renewed-Banking's exports (the business-to-bank transfer reads Config.Banking, which the default config never sets). jim-payments' own ATMs, bank counters and cashier peds are off because lwk_bank runs every ATM and bank. Job receipts are still cashed in at the Pacific Bank window.
 -- Built by tools/build_configs.py from the creator's file plus the edits in tools/config_patches.py.
 -- If you need support I now have a discord available, it helps me keep track of issues and give better support.
 
@@ -72,7 +72,7 @@ Config = {
 	},
 
 	ATMs = {
-		enable = true,			-- Enable this if wanting to use jim-payments atm systems
+		enable = false,			-- Enable this if wanting to use jim-payments atm systems
 		showBlips = true,
 
 		ATMModels = { `prop_atm_01`, `prop_atm_02`, `prop_atm_03`, `prop_fleeca_atm`, `gabz_sm_pb_atmframe` },
@@ -80,7 +80,7 @@ Config = {
 	},
 
 	Banks = {
-		enable = true,			-- Enable this if wanting to use jim-payments banking systems
+		enable = false,			-- Enable this if wanting to use jim-payments banking systems
 		showBlips = true,
 
 	},

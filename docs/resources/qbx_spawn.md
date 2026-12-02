@@ -12,7 +12,7 @@
 
 ## What it does
 
-The spawn selector when you load a character: last location, apartment or public spawns.
+The spawn selector when you load a character: last location or public spawns. Your starter apartment (LNS_Housing) is at WIWANG Apartments.
 
 ## Set up by this pack
 

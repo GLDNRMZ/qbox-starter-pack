@@ -1,4 +1,4 @@
--- Qbox Starter Pack: banking set to Renewed-Banking and emotes to scully_emotemenu, which this pack uses (defaults: qb-banking, rpemotes).
+-- Qbox Starter Pack: banking set to "Renewed" (the pack's bank, lwk_bank, answers Renewed-Banking's exports) and emotes to scully_emotemenu, which this pack uses (defaults: qb-banking, rpemotes).
 -- Built by tools/build_configs.py from the creator's file plus the edits in tools/config_patches.py.
 Config = {}
 ps = {}

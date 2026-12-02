@@ -33,6 +33,7 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [bl_idcard](https://github.com/Byte-Labs-Studio/bl_idcard) | GPL-3.0 | release `v2.0.0` |
 | [bl_sprites](https://github.com/Byte-Labs-Studio/bl_sprites) | GPL-3.0 | commit `dabb5c8086` |
 | [bl_vehiclemenu](https://github.com/Byte-Labs-Studio/bl_vehiclemenu) | MIT | commit `f077e05f9c` |
+| [bl_customs](https://github.com/Byte-Labs-Studio/bl_customs) | GPL-3.0 | release `v2.2.1` |
 
 ## [GLDNRMZ](https://github.com/GLDNRMZ)
 
@@ -82,6 +83,8 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [jim-recycle](https://github.com/jimathy/jim-recycle) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | release `v3.1.0` |
 | [jim-payments](https://github.com/jimathy/jim-payments) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `d05d8626c4` |
 | [jim-chairs](https://github.com/jimathy/jim-chairs) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `62dd66491d` |
+| [jim-consumables](https://github.com/jimathy/jim-consumables) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `ce137d9089` |
+| [jim-jobgarage](https://github.com/jimathy/jim-jobgarage) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `03bdda8f4a` |
 
 ## [JustCxsper](https://github.com/JustCxsper)
 
@@ -94,6 +97,18 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | Resource | License | Version |
 |---|---|---|
 | [pillbox](https://github.com/Lorenc95/pillbox) | Custom (see LICENSE file) | commit `8b0f64cd64` |
+
+## [LumaNodeStudios](https://github.com/LumaNodeStudios)
+
+| Resource | License | Version |
+|---|---|---|
+| [LNS_Housing](https://github.com/LumaNodeStudios/LNS_Housing) | GPL-3.0 | commit `bbb18bbd70` |
+
+## [lwkjacob](https://github.com/lwkjacob)
+
+| Resource | License | Version |
+|---|---|---|
+| [lwk_bank](https://github.com/lwkjacob/lwk_bank) | GPL-3.0 | release `v1.5.0` |
 
 ## [Manason](https://github.com/Manason)
 
@@ -163,7 +178,6 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [qbx_medical](https://github.com/qbox-project/qbx_medical) | GPL-3.0 | commit `b5649d28c9` |
 | [qbx_radialmenu](https://github.com/qbox-project/qbx_radialmenu) | GPL-3.0 | commit `f7ef3aa8c0` |
 | [qbx_police](https://github.com/qbox-project/qbx_police) | GPL-3.0 | commit `7fa438fc17` |
-| [qbx_properties](https://github.com/qbox-project/qbx_properties) | GPL-3.0 | commit `9bbdb43d1c` |
 | [qbx_vehiclekeys](https://github.com/qbox-project/qbx_vehiclekeys) | GPL-3.0 | commit `898783c676` |
 | [qbx_mechanicjob](https://github.com/qbox-project/qbx_mechanicjob) | GPL-3.0 | commit `df4f23fcd0` |
 | [qbx_vineyard](https://github.com/qbox-project/qbx_vineyard) | GPL-3.0 | commit `8a9214b2df` |
@@ -193,9 +207,7 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | Resource | License | Version |
 |---|---|---|
 | [qbx_binoculars](https://github.com/Qbox-project/qbx_binoculars) | GPL-3.0 | commit `8accc3d7da` |
-| [qbx_carwash](https://github.com/Qbox-project/qbx_carwash) | GPL-3.0 | commit `25193dbed7` |
 | [qbx_fireworks](https://github.com/Qbox-project/qbx_fireworks) | GPL-3.0 | commit `ab8de4bac4` |
-| [qbx_customs](https://github.com/Qbox-project/qbx_customs) | GPL-3.0 | commit `31d6c96e5a` |
 | [qbx_chat_theme](https://github.com/Qbox-project/qbx_chat_theme) | GPL-3.0 | commit `2be7c7a8e1` |
 
 ## [QuantumMalice](https://github.com/QuantumMalice)
@@ -235,12 +247,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [randol_combatlog](https://github.com/Randolio/randol_combatlog) | Custom (use on your server; no redistribution - see README) | commit `3eeb160ce0` |
 | [randol_notes](https://github.com/Randolio/randol_notes) | Custom (use on your server; no redistribution - see README) | commit `6a743b5117` |
 | [randol_multijob](https://github.com/Randolio/randol_multijob) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `4962ae1055` on branch `qbox` |
+| [randol_carwash](https://github.com/Randolio/randol_carwash) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `bdd5a93ae2` |
 
 ## [Renewed-Scripts](https://github.com/Renewed-Scripts)
 
 | Resource | License | Version |
 |---|---|---|
-| [Renewed-Banking](https://github.com/Renewed-Scripts/Renewed-Banking) | CC-BY-NC-SA-4.0 | release `v2.1.4` |
 | [Renewed-Weathersync](https://github.com/Renewed-Scripts/Renewed-Weathersync) | GPL-3.0 | release `v1.1.8` |
 
 ## [Samuels-Development](https://github.com/Samuels-Development)

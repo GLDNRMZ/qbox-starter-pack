@@ -2,7 +2,7 @@
 $engine: 3
 $onesync: on
 name: "Qbox Starter Pack"
-version: "0.1.8"
+version: "0.1.9"
 author: "GLDNRMZ"
 description: "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version."
 
@@ -18,15 +18,15 @@ tasks:
     src: "./tmp/x/qbox-base/txAdminRecipe-0a12aa7c3e023b9d22264db4fb200d5183321b56"
     dest: "./tmp/qbox"
 
-  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.8)
+  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.9)
   - action: download_file
-    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.8"
+    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.9"
     path: "./tmp/dl/pack.zip"
   - action: unzip
     src: "./tmp/dl/pack.zip"
     dest: "./tmp/x/pack"
   - action: move_path
-    src: "./tmp/x/pack/qbox-starter-pack-0.1.8"
+    src: "./tmp/x/pack/qbox-starter-pack-0.1.9"
     dest: "./tmp/pack"
   - action: move_path
     src: "./tmp/pack/server/server.cfg"
@@ -336,22 +336,6 @@ tasks:
     dest: "./resources/[qbx]/qbx_police"
     overwrite: true
   - action: download_file
-    url: "https://codeload.github.com/qbox-project/qbx_properties/zip/9bbdb43d1c2d89ab6f90b5d6ec7f13cb0226566b"
-    path: "./tmp/dl/qbx_properties.zip"
-  - action: unzip
-    src: "./tmp/dl/qbx_properties.zip"
-    dest: "./tmp/x/qbx_properties"
-  - action: move_path
-    src: "./tmp/x/qbx_properties/qbx_properties-9bbdb43d1c2d89ab6f90b5d6ec7f13cb0226566b"
-    dest: "./resources/[qbx]/qbx_properties"
-    overwrite: true
-  - action: query_database
-    file: "./resources/[qbx]/qbx_properties/property.sql"
-  - action: query_database
-    file: "./resources/[qbx]/qbx_properties/property_garages.sql"
-  - action: query_database
-    file: "./resources/[qbx]/qbx_properties/decorations.sql"
-  - action: download_file
     url: "https://codeload.github.com/qbox-project/qbx_vehiclekeys/zip/898783c67611a1ae529a3e2f6c850361aef7e4cb"
     path: "./tmp/dl/qbx_vehiclekeys.zip"
   - action: unzip
@@ -574,16 +558,6 @@ tasks:
     dest: "./resources/[qbx]/qbx_binoculars"
     overwrite: true
   - action: download_file
-    url: "https://codeload.github.com/Qbox-project/qbx_carwash/zip/25193dbed70fddfbd1347f94cb7eb72c4f596892"
-    path: "./tmp/dl/qbx_carwash.zip"
-  - action: unzip
-    src: "./tmp/dl/qbx_carwash.zip"
-    dest: "./tmp/x/qbx_carwash"
-  - action: move_path
-    src: "./tmp/x/qbx_carwash/qbx_carwash-25193dbed70fddfbd1347f94cb7eb72c4f596892"
-    dest: "./resources/[qbx]/qbx_carwash"
-    overwrite: true
-  - action: download_file
     url: "https://codeload.github.com/Qbox-project/qbx_fireworks/zip/ab8de4bac4f30fe230de2c824d78f00babdbe557"
     path: "./tmp/dl/qbx_fireworks.zip"
   - action: unzip
@@ -592,16 +566,6 @@ tasks:
   - action: move_path
     src: "./tmp/x/qbx_fireworks/qbx_fireworks-ab8de4bac4f30fe230de2c824d78f00babdbe557"
     dest: "./resources/[qbx]/qbx_fireworks"
-    overwrite: true
-  - action: download_file
-    url: "https://codeload.github.com/Qbox-project/qbx_customs/zip/31d6c96e5a1ea5a885fbd110267f7d5e164fb32f"
-    path: "./tmp/dl/qbx_customs.zip"
-  - action: unzip
-    src: "./tmp/dl/qbx_customs.zip"
-    dest: "./tmp/x/qbx_customs"
-  - action: move_path
-    src: "./tmp/x/qbx_customs/qbx_customs-31d6c96e5a1ea5a885fbd110267f7d5e164fb32f"
-    dest: "./resources/[qbx]/qbx_customs"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Qbox-project/qbx_chat_theme/zip/2be7c7a8e1449a82880ce37a3e84ac88149d232e"
@@ -683,20 +647,6 @@ tasks:
     src: "./tmp/x/ultra-voltlab/ultra-voltlab-f673755f710f6b1d3ef392979b0c71b98825de76"
     dest: "./resources/[other]/ultra-voltlab"
     overwrite: true
-
-  # [renewed]
-  - action: download_file
-    url: "https://github.com/Renewed-Scripts/Renewed-Banking/releases/download/v2.1.4/Renewed-Banking.zip"
-    path: "./tmp/dl/Renewed-Banking.zip"
-  - action: unzip
-    src: "./tmp/dl/Renewed-Banking.zip"
-    dest: "./tmp/x/Renewed-Banking"
-  - action: move_path
-    src: "./tmp/x/Renewed-Banking/Renewed-Banking"
-    dest: "./resources/[renewed]/Renewed-Banking"
-    overwrite: true
-
-  # [other]
   - action: download_file
     url: "https://github.com/iLLeniumStudios/illenium-appearance/releases/download/v5.7.0/illenium-appearance.zip"
     path: "./tmp/dl/illenium-appearance.zip"
@@ -717,8 +667,6 @@ tasks:
     src: "./tmp/x/MugShotBase64/MugShotBase64-9fac1e8783f447666710a6518d4adef08f9cf300/MugShotBase64"
     dest: "./resources/[other]/MugShotBase64"
     overwrite: true
-
-  # [renewed]
   - action: download_file
     url: "https://github.com/Renewed-Scripts/Renewed-Weathersync/releases/download/v1.1.8/Renewed-Weathersync.zip"
     path: "./tmp/dl/Renewed-Weathersync.zip"
@@ -727,10 +675,8 @@ tasks:
     dest: "./tmp/x/Renewed-Weathersync"
   - action: move_path
     src: "./tmp/x/Renewed-Weathersync/Renewed-Weathersync"
-    dest: "./resources/[renewed]/Renewed-Weathersync"
+    dest: "./resources/[other]/Renewed-Weathersync"
     overwrite: true
-
-  # [other]
   - action: download_file
     url: "https://github.com/xT-Development/xt-prison/releases/download/v1.4.9/xt-prison.zip"
     path: "./tmp/dl/xt-prison.zip"
@@ -806,6 +752,28 @@ tasks:
     src: "./tmp/x/ef_shops"
     dest: "./resources/[other]/ef_shops"
     overwrite: true
+  - action: download_file
+    url: "https://codeload.github.com/LumaNodeStudios/LNS_Housing/zip/bbb18bbd70333940b3f1a63ef4e9b4951c901fbb"
+    path: "./tmp/dl/LNS_Housing.zip"
+  - action: unzip
+    src: "./tmp/dl/LNS_Housing.zip"
+    dest: "./tmp/x/LNS_Housing"
+  - action: move_path
+    src: "./tmp/x/LNS_Housing/LNS_Housing-bbb18bbd70333940b3f1a63ef4e9b4951c901fbb"
+    dest: "./resources/[other]/LNS_Housing"
+    overwrite: true
+  - action: download_file
+    url: "https://github.com/lwkjacob/lwk_bank/releases/download/v1.5.0/lwk_bank.zip"
+    path: "./tmp/dl/lwk_bank.zip"
+  - action: unzip
+    src: "./tmp/dl/lwk_bank.zip"
+    dest: "./tmp/x/lwk_bank"
+  - action: move_path
+    src: "./tmp/x/lwk_bank/lwk_bank"
+    dest: "./resources/[other]/lwk_bank"
+    overwrite: true
+  - action: query_database
+    file: "./resources/[other]/lwk_bank/sql/install.sql"
   - action: download_file
     url: "https://codeload.github.com/jgscripts/jg-stress-addon/zip/7599c7bb9cfbee8dadaf2c01aebf644516095482"
     path: "./tmp/dl/jg-stress-addon.zip"
@@ -1609,6 +1577,16 @@ tasks:
     src: "./tmp/x/randol_multijob/randol_multijob-4962ae105536bc47ae36dc4b12c33464fa426aa2"
     dest: "./resources/[randolio]/randol_multijob"
     overwrite: true
+  - action: download_file
+    url: "https://codeload.github.com/Randolio/randol_carwash/zip/bdd5a93ae273c134baeac271f9e0e08ea83eca4c"
+    path: "./tmp/dl/randol_carwash.zip"
+  - action: unzip
+    src: "./tmp/dl/randol_carwash.zip"
+    dest: "./tmp/x/randol_carwash"
+  - action: move_path
+    src: "./tmp/x/randol_carwash/randol_carwash-bdd5a93ae273c134baeac271f9e0e08ea83eca4c"
+    dest: "./resources/[randolio]/randol_carwash"
+    overwrite: true
 
   # [jimathy]
   - action: download_file
@@ -1630,6 +1608,26 @@ tasks:
   - action: move_path
     src: "./tmp/x/jim-chairs/jim-chairs-62dd66491d9427628b8e674911d57b8c2cba2c15"
     dest: "./resources/[jimathy]/jim-chairs"
+    overwrite: true
+  - action: download_file
+    url: "https://codeload.github.com/jimathy/jim-consumables/zip/ce137d9089eeeb18bc2c247bcca23a6bef19d620"
+    path: "./tmp/dl/jim-consumables.zip"
+  - action: unzip
+    src: "./tmp/dl/jim-consumables.zip"
+    dest: "./tmp/x/jim-consumables"
+  - action: move_path
+    src: "./tmp/x/jim-consumables/jim-consumables-ce137d9089eeeb18bc2c247bcca23a6bef19d620"
+    dest: "./resources/[jimathy]/jim-consumables"
+    overwrite: true
+  - action: download_file
+    url: "https://codeload.github.com/jimathy/jim-jobgarage/zip/03bdda8f4a27b234903edb9dcd2bfd31022ece51"
+    path: "./tmp/dl/jim-jobgarage.zip"
+  - action: unzip
+    src: "./tmp/dl/jim-jobgarage.zip"
+    dest: "./tmp/x/jim-jobgarage"
+  - action: move_path
+    src: "./tmp/x/jim-jobgarage/jim-jobgarage-03bdda8f4a27b234903edb9dcd2bfd31022ece51"
+    dest: "./resources/[jimathy]/jim-jobgarage"
     overwrite: true
 
   # [snipe]
@@ -1729,10 +1727,24 @@ tasks:
     src: "./tmp/x/bl_vehiclemenu/bl_vehiclemenu-f077e05f9c4a53764c68411da95053c1df7843b0"
     dest: "./resources/[bytelabs]/bl_vehiclemenu"
     overwrite: true
+  - action: download_file
+    url: "https://github.com/Byte-Labs-Studio/bl_customs/releases/download/v2.2.1/bl_customs.zip"
+    path: "./tmp/dl/bl_customs.zip"
+  - action: unzip
+    src: "./tmp/dl/bl_customs.zip"
+    dest: "./tmp/x/bl_customs"
+  - action: move_path
+    src: "./tmp/x/bl_customs/bl_customs"
+    dest: "./resources/[bytelabs]/bl_customs"
+    overwrite: true
 
   # Item images: each creator ships icons for their items; Qbox images are kept when names clash
   - action: copy_path
     src: "./resources/[other]/vehiclehandler/images"
+    dest: "./resources/[ox]/ox_inventory/web/images"
+    overwrite: false
+  - action: copy_path
+    src: "./resources/[other]/LNS_Housing/Install/Images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
@@ -1824,6 +1836,10 @@ tasks:
   - action: copy_path
     src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256"
     dest: "./resources/[ox]/ox_inventory/web/images"
+    overwrite: false
+  - action: copy_path
+    src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/police_stormram.png"
+    dest: "./resources/[ox]/ox_inventory/web/images/police_access_tool.png"
     overwrite: false
   - action: copy_path
     src: "./tmp/x/fivem-inventory-icons/fivem-inventory-icons-75caed25196a5b966777e383500c887f07c4a19b/png-256/empty_weed_bag.png"
@@ -2132,10 +2148,6 @@ tasks:
     dest: "./resources/[qbx]/qbx_police/PACK_README.md"
     overwrite: true
   - action: copy_path
-    src: "./tmp/pack/docs/resources/qbx_properties.md"
-    dest: "./resources/[qbx]/qbx_properties/PACK_README.md"
-    overwrite: true
-  - action: copy_path
     src: "./tmp/pack/docs/resources/qbx_vehiclekeys.md"
     dest: "./resources/[qbx]/qbx_vehiclekeys/PACK_README.md"
     overwrite: true
@@ -2224,16 +2236,8 @@ tasks:
     dest: "./resources/[qbx]/qbx_binoculars/PACK_README.md"
     overwrite: true
   - action: copy_path
-    src: "./tmp/pack/docs/resources/qbx_carwash.md"
-    dest: "./resources/[qbx]/qbx_carwash/PACK_README.md"
-    overwrite: true
-  - action: copy_path
     src: "./tmp/pack/docs/resources/qbx_fireworks.md"
     dest: "./resources/[qbx]/qbx_fireworks/PACK_README.md"
-    overwrite: true
-  - action: copy_path
-    src: "./tmp/pack/docs/resources/qbx_customs.md"
-    dest: "./resources/[qbx]/qbx_customs/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/qbx_chat_theme.md"
@@ -2264,10 +2268,6 @@ tasks:
     dest: "./resources/[other]/ultra-voltlab/PACK_README.md"
     overwrite: true
   - action: copy_path
-    src: "./tmp/pack/docs/resources/Renewed-Banking.md"
-    dest: "./resources/[renewed]/Renewed-Banking/PACK_README.md"
-    overwrite: true
-  - action: copy_path
     src: "./tmp/pack/docs/resources/illenium-appearance.md"
     dest: "./resources/[other]/illenium-appearance/PACK_README.md"
     overwrite: true
@@ -2277,7 +2277,7 @@ tasks:
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/Renewed-Weathersync.md"
-    dest: "./resources/[renewed]/Renewed-Weathersync/PACK_README.md"
+    dest: "./resources/[other]/Renewed-Weathersync/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/xt-prison.md"
@@ -2294,6 +2294,14 @@ tasks:
   - action: copy_path
     src: "./tmp/pack/docs/resources/ef_shops.md"
     dest: "./resources/[other]/ef_shops/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/LNS_Housing.md"
+    dest: "./resources/[other]/LNS_Housing/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/lwk_bank.md"
+    dest: "./resources/[other]/lwk_bank/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/jg-stress-addon.md"
@@ -2588,12 +2596,24 @@ tasks:
     dest: "./resources/[randolio]/randol_multijob/PACK_README.md"
     overwrite: true
   - action: copy_path
+    src: "./tmp/pack/docs/resources/randol_carwash.md"
+    dest: "./resources/[randolio]/randol_carwash/PACK_README.md"
+    overwrite: true
+  - action: copy_path
     src: "./tmp/pack/docs/resources/jim-payments.md"
     dest: "./resources/[jimathy]/jim-payments/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/jim-chairs.md"
     dest: "./resources/[jimathy]/jim-chairs/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/jim-consumables.md"
+    dest: "./resources/[jimathy]/jim-consumables/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/jim-jobgarage.md"
+    dest: "./resources/[jimathy]/jim-jobgarage/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/snipe-sitting.md"
@@ -2630,6 +2650,10 @@ tasks:
   - action: copy_path
     src: "./tmp/pack/docs/resources/bl_vehiclemenu.md"
     dest: "./resources/[bytelabs]/bl_vehiclemenu/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/bl_customs.md"
+    dest: "./resources/[bytelabs]/bl_customs/PACK_README.md"
     overwrite: true
   - action: move_path
     src: "./tmp/pack/docs"

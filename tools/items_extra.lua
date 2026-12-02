@@ -49,4 +49,10 @@ return {
 ['yukoncigs'] = { label = 'Yukon Cigarettes', weight = 100, stack = true, close = true, description = 'A pack of 20.' },
 ['cigarette'] = { label = 'Cigarette', weight = 5, stack = true, description = 'Bad for you.' },
 ['giftbox'] = { label = 'Gift Box', weight = 500, stack = true, close = true, description = 'What could be inside?' },
+
+-- LNS_Housing: keys, the push lawnmower and the police stash-breach tool (shared/settings.lua). Keys carry the property in their metadata.
+['house_key'] = { label = 'House Key', weight = 10, stack = false, close = true, description = 'Opens a door. Which one is written on the tag.' },
+['blank_house_key'] = { label = 'Blank Key', weight = 10, stack = true, close = true, description = 'A locksmith can cut this into a house key.' },
+['lawnmower'] = { label = 'Push Lawnmower', weight = 15000, stack = false, close = true, description = 'Keeps the lawn tidy.' },
+['police_access_tool'] = { label = 'Police Access Tool', weight = 3000, stack = false, close = true, description = 'Opens locked property storage during a raid.' },
 }

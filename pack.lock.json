@@ -1,4 +1,15 @@
 {
+  "LNS_Housing": {
+    "repo": "LumaNodeStudios/LNS_Housing",
+    "branch": "main",
+    "commit": "bbb18bbd70333940b3f1a63ef4e9b4951c901fbb",
+    "release": {
+      "tag": "v1.0.0",
+      "assets": [
+        "LNS_Housing.zip"
+      ]
+    }
+  },
   "MugShotBase64": {
     "repo": "BaziForYou/MugShotBase64",
     "branch": "main",
@@ -58,6 +69,20 @@
     "branch": "main",
     "commit": "cf425c651ff4a6cbfe232f004d017a9c4231f700",
     "release": null
+  },
+  "bl_customs": {
+    "repo": "Byte-Labs-Studio/bl_customs",
+    "branch": "main",
+    "commit": "4ece18aa93d3c34b501647648ebb09d2ef157602",
+    "release": {
+      "tag": "v2.2.1",
+      "assets": [
+        "bl_customs.zip"
+      ],
+      "dirs": [
+        "bl_customs"
+      ]
+    }
   },
   "bl_dialog": {
     "repo": "Byte-Labs-Studio/bl_dialog",
@@ -288,6 +313,26 @@
       "assets": []
     }
   },
+  "jim-consumables": {
+    "repo": "jimathy/jim-consumables",
+    "branch": "main",
+    "commit": "ce137d9089eeeb18bc2c247bcca23a6bef19d620",
+    "release": {
+      "tag": "v2.0.09",
+      "assets": [
+        "jim-consumables-2.0.09.zip"
+      ]
+    }
+  },
+  "jim-jobgarage": {
+    "repo": "jimathy/jim-jobgarage",
+    "branch": "main",
+    "commit": "03bdda8f4a27b234903edb9dcd2bfd31022ece51",
+    "release": {
+      "tag": "v2.0.02",
+      "assets": []
+    }
+  },
   "jim-mining": {
     "repo": "jimathy/jim-mining",
     "branch": "main",
@@ -336,6 +381,20 @@
       ],
       "dirs": [
         "jim_bridge"
+      ]
+    }
+  },
+  "lwk_bank": {
+    "repo": "lwkjacob/lwk_bank",
+    "branch": "main",
+    "commit": "3615c95c44d8288355f57d6622f3cfbd56d470cd",
+    "release": {
+      "tag": "v1.5.0",
+      "assets": [
+        "lwk_bank.zip"
+      ],
+      "dirs": [
+        "lwk_bank"
       ]
     }
   },
@@ -964,6 +1023,17 @@
     "branch": "main",
     "commit": "56de25b0d1264f57e7bc9e808b06617e2dfc49a5",
     "release": null
+  },
+  "randol_carwash": {
+    "repo": "Randolio/randol_carwash",
+    "branch": "main",
+    "commit": "bdd5a93ae273c134baeac271f9e0e08ea83eca4c",
+    "release": {
+      "tag": "v2.0.0",
+      "assets": [
+        "randol_carwash.zip"
+      ]
+    }
   },
   "randol_cityworker": {
     "repo": "Randolio/randol_cityworker",

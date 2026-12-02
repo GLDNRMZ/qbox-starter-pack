@@ -61,6 +61,18 @@ PATCHES = {
         ],
     },
 
+    '[randolio]/randol_tutorial/config.lua': {
+        'why': "the last stop shows WIWANG Apartments, where LNS_Housing gives every player a starter apartment (the creator's stop was the Pink Cage Motel, which has no rooms to rent in this pack).",
+        'edits': [
+            ("""            title = 'Pink Cage Motel',
+            desc = 'Need a place to stay whilst you get on your feet? Or maybe you just need a temporary spot to lay some pipe. Affordable rooms!',
+            camCoords = vec4(329.26, -253.38, 57.4, 4.68),""",
+             """            title = 'WIWANG Apartments',
+            desc = 'Your starter apartment is here, and the key is already in your pockets. Talk to the receptionist inside. Want a real house? Ask a real estate agent.',
+            camCoords = vec4(-813.0, -673.0, 34.5, 143.7),"""),
+        ],
+    },
+
     '[ox]/ox_inventory/data/shops.lua': {
         'why': ("General, Liquor, YouTool and Ammunation removed: ef_shops runs the convenience, liquor, hardware and "
                 "Ammu-Nation stores. Job, black-market and vending-machine shops stay here."),
@@ -86,7 +98,7 @@ PATCHES = {
     },
 
     '[libs]/ps_lib/Config.lua': {
-        'why': 'banking set to Renewed-Banking and emotes to scully_emotemenu, which this pack uses (defaults: qb-banking, rpemotes).',
+        'why': 'banking set to "Renewed" (the pack\'s bank, lwk_bank, answers Renewed-Banking\'s exports) and emotes to scully_emotemenu, which this pack uses (defaults: qb-banking, rpemotes).',
         'edits': [
             ('Config.Banking = "qb" -- qb, okok, Renewed, none', 'Config.Banking = "Renewed" -- qb, okok, Renewed, none'),
             ('Config.EmoteMenu = "rpemotes"', 'Config.EmoteMenu = "scully"'),
@@ -119,12 +131,67 @@ PATCHES = {
     },
 
     '[jimathy]/jim-payments/config.lua': {
-        'why': ("Banking set to Renewed-Banking (the business-to-bank transfer reads Config.Banking, which the default config "
-                "never sets), and no bank cashier peds, because Renewed-Banking already has them."),
+        'why': ("Banking set to \"renewed\": the pack's bank, lwk_bank, answers Renewed-Banking's exports (the business-to-bank "
+                "transfer reads Config.Banking, which the default config never sets). jim-payments' own ATMs, bank counters and "
+                "cashier peds are off because lwk_bank runs every ATM and bank. Job receipts are still cashed in at the Pacific Bank window."),
         'edits': [
             ('Config = {', 'Config = {\n\tBanking = "renewed", -- Qbox Starter Pack: read by server/atmserver.lua'),
             ("		Peds = true, 			-- \"true\" to enable peds spawning in banks",
              "		Peds = false, 			-- \"true\" to enable peds spawning in banks"),
+            ("\t\tenable = true,\t\t\t-- Enable this if wanting to use jim-payments atm systems",
+             "\t\tenable = false,\t\t\t-- Enable this if wanting to use jim-payments atm systems"),
+            ("\t\tenable = true,\t\t\t-- Enable this if wanting to use jim-payments banking systems",
+             "\t\tenable = false,\t\t\t-- Enable this if wanting to use jim-payments banking systems"),
+        ],
+    },
+
+    '[qbx]/qbx_core/config/client.lua': {
+        'why': ("Qbox's own apartment picker is off: qbx_properties is replaced by LNS_Housing, which gives every new player a starter "
+                "apartment (and its key) by itself. New characters spawn at the default spawn after creating their look."),
+        'edits': [
+            ('startingApartment = true,', 'startingApartment = false,'),
+        ],
+    },
+
+    '[qbx]/qbx_smallresources/qbx_consumables/server.lua': {
+        'why': ("the food and drink jim-consumables handles are left to it, so the two scripts do not both register them "
+                "(whichever started last would win). Everything else here (other food, drugs, armour, smoking) stays."),
+        'edits': [
+            ("local config = require 'qbx_consumables.config'\n",
+             "local config = require 'qbx_consumables.config'\n"
+             "for _, name in ipairs({ 'sandwich', 'tosti', 'twerks_candy', 'snikkel_candy', 'coffee', 'water_bottle', 'kurkakola', 'beer', 'whiskey', 'vodka' }) do\n"
+             "    config.consumables.food[name], config.consumables.drink[name], config.consumables.alcohol[name] = nil, nil, nil\n"
+             "end\n"),
+        ],
+    },
+
+    '[bytelabs]/bl_customs/data/config.lua': {
+        'why': ("the creator's example config made every shop free. Public shops now charge (from bank), and the Mission Row "
+                "police garage shop stays free for police only."),
+        'edits': [
+            ("moneyType = 'cash',", "moneyType = 'bank',"),
+            ('            mods = {\'decals\', \'paint\'},\n            free = true,', "            free = false,"),
+            ('re', r"(\{ pos = vector4\(450\.25, -975\.71, 25\.7, 90\.0\),\s+blip = \{[^}]*?)label = 'Customs' \}, free = true \}",
+             r"\1label = 'Police Customs' }, free = true, group = { police = 0 } }"),
+            ('re', r"(label = 'Customs' \}, )free = true \}", r"\1free = false }"),
+        ],
+    },
+
+    '[jimathy]/jim-jobgarage/config.lua': {
+        'why': "fuel set to ox_fuel, the pack's fuel script (default: ps-fuel).",
+        'edits': [
+            ('Fuel = "ps-fuel",', 'Fuel = "ox_fuel",'),
+        ],
+    },
+
+    '[jimathy]/jim-jobgarage/shared/locations.lua': {
+        'why': ("only the mechanic garage at Benny's is kept, with work vehicles. The creator's police and EMS examples are removed: "
+                "qbx_police and qbx_ambulancejob already have vehicle garages, the EMS one pointed at the old hospital, and the police "
+                "one put heavy armour and a door ram in every car. Add garages for other jobs here."),
+        'edits': [
+            ('re', r'(?s)(            list = \{\n)                \["cheburek"\] = \{.*?\n                \},\n                \["burrito3"\] = \{ \},',
+             r'\1                ["burrito3"] = { },\n                ["towtruck"] = { },\n                ["flatbed"] = { },'),
+            ('re', r'(?s)\n    \{ \tzoneEnable = true,\n        job = "police",.*\n\}', '\n}'),
         ],
     },
 

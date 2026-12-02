@@ -820,6 +820,19 @@ return {
         }
     },
 
+    -- ===== lwk_bank =====
+    -- lwkjacob/lwk_bank (GPL-3.0), README (images load from lwk_bank itself)
+    ['bank_card'] = {
+        label = 'Bank Card', weight = 10, stack = false, close = true,
+        description = 'A debit card. Use it at any ATM.',
+        client = { image = 'nui://lwk_bank/images/bank_card.png' },
+    },
+
+    ['bank_receipt'] = {
+        label = 'Bank Receipt', weight = 1, stack = false, close = true,
+        client = { image = 'nui://lwk_bank/images/bank_receipt.png', export = 'lwk_bank.useReceipt' },
+    },
+
     -- ===== sd-phone =====
     -- Samuels-Development/sd-phone (GPL-3.0). From https://docs.samueldev.shop/resources/phone/installation
     ['phone_black'] = {
@@ -3739,4 +3752,12 @@ return {
     ['cigarette'] = { label = 'Cigarette', weight = 5, stack = true, description = 'Bad for you.' },
 
     ['giftbox'] = { label = 'Gift Box', weight = 500, stack = true, close = true, description = 'What could be inside?' },
+
+    ['house_key'] = { label = 'House Key', weight = 10, stack = false, close = true, description = 'Opens a door. Which one is written on the tag.' },
+
+    ['blank_house_key'] = { label = 'Blank Key', weight = 10, stack = true, close = true, description = 'A locksmith can cut this into a house key.' },
+
+    ['lawnmower'] = { label = 'Push Lawnmower', weight = 15000, stack = false, close = true, description = 'Keeps the lawn tidy.' },
+
+    ['police_access_tool'] = { label = 'Police Access Tool', weight = 3000, stack = false, close = true, description = 'Opens locked property storage during a raid.' },
 }

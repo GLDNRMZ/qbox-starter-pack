@@ -1,102 +1,176 @@
 {
   "ox_inventory": {
     "credit": "Samuels-Development/ox_inventory (GPL-3.0): the bags and duty belts this fork ships. Their sizes are set in its modules/items/containers.lua.",
-    "only": ["backpack_fashion", "backpack_small", "backpack_urban", "backpack_gamer", "backpack_medium", "backpack_hiking",
-             "backpack_large", "duffel_bag_sport", "duffel_bag", "briefcase", "medic_bag", "police_duty_belt", "police_duty_belt_heavy"],
-    "files": ["[ox]/ox_inventory/data/items.lua"]
+    "only": [
+      "backpack_fashion",
+      "backpack_small",
+      "backpack_urban",
+      "backpack_gamer",
+      "backpack_medium",
+      "backpack_hiking",
+      "backpack_large",
+      "duffel_bag_sport",
+      "duffel_bag",
+      "briefcase",
+      "medic_bag",
+      "police_duty_belt",
+      "police_duty_belt_heavy"
+    ],
+    "files": [
+      "[ox]/ox_inventory/data/items.lua"
+    ]
   },
   "sd-phone": {
     "credit": "Samuels-Development/sd-phone (GPL-3.0). From https://docs.samueldev.shop/resources/phone/installation",
-    "files": ["https://docs.samueldev.shop/configs/sd-phone-items-ox.lua"]
+    "files": [
+      "https://docs.samueldev.shop/configs/sd-phone-items-ox.lua"
+    ]
   },
   "sd-tablet": {
     "credit": "Samuels-Development/sd-tablet. From https://docs.samueldev.shop/resources/tablet/installation",
-    "files": ["https://docs.samueldev.shop/resources/tablet/installation.md"]
+    "files": [
+      "https://docs.samueldev.shop/resources/tablet/installation.md"
+    ]
   },
   "sd-policetape": {
     "credit": "Samuels-Development/sd-policetape (GPL-3.0), README",
-    "files": ["[samuel]/sd-policetape/README.md"]
+    "files": [
+      "[samuel]/sd-policetape/README.md"
+    ]
   },
   "randol_fingerprint": {
     "credit": "Randolio/randol_fingerprint, README",
-    "files": ["[randolio]/randol_fingerprint/README.md"]
+    "files": [
+      "[randolio]/randol_fingerprint/README.md"
+    ]
   },
   "jim-mining": {
     "credit": "jimathy/jim-mining. From https://jixelpatterns.gitbook.io/docs/free-assets/jim-mining/installation",
-    "files": ["https://jixelpatterns.gitbook.io/docs/free-assets/jim-mining/installation.md"]
+    "files": [
+      "https://jixelpatterns.gitbook.io/docs/free-assets/jim-mining/installation.md"
+    ]
   },
   "jim-recycle": {
     "credit": "jimathy/jim-recycle. From https://jixelpatterns.gitbook.io/docs/free-assets/jim-recycle/installation",
-    "files": ["https://jixelpatterns.gitbook.io/docs/free-assets/jim-recycle/installation.md"]
+    "files": [
+      "https://jixelpatterns.gitbook.io/docs/free-assets/jim-recycle/installation.md"
+    ]
   },
   "wasabi_fishing": {
     "credit": "wasabirobby/wasabi_fishing, Inventory_Items/QBCore/ox_inventory.txt",
-    "files": ["[other]/wasabi_fishing/Inventory_Items/QBCore/ox_inventory.txt"]
+    "files": [
+      "[other]/wasabi_fishing/Inventory_Items/QBCore/ox_inventory.txt"
+    ]
   },
   "randol_burgershot": {
     "credit": "Randolio/randol_burgershot, README",
-    "files": ["[randolio]/randol_burgershot/README.md"]
+    "files": [
+      "[randolio]/randol_burgershot/README.md"
+    ]
   },
   "randol_newspaper": {
     "credit": "Randolio/randol_newspaper, README (goes in weapons.lua, not items.lua)",
     "target": "weapons",
-    "files": ["[randolio]/randol_newspaper/README.md"]
+    "files": [
+      "[randolio]/randol_newspaper/README.md"
+    ]
   },
   "randol_carheist": {
     "credit": "Randolio/randol_carheist, README",
-    "files": ["[randolio]/randol_carheist/README.md"]
+    "files": [
+      "[randolio]/randol_carheist/README.md"
+    ]
   },
   "randol_vehhack": {
     "credit": "Randolio/randol_vehhack, README",
-    "files": ["[randolio]/randol_vehhack/README.md"]
+    "files": [
+      "[randolio]/randol_vehhack/README.md"
+    ]
   },
   "sd-trapphone": {
     "credit": "Samuels-Development/sd-trapphone (GPL-3.0), items.md",
-    "files": ["[samuel]/sd-trapphone/items.md"]
+    "files": [
+      "[samuel]/sd-trapphone/items.md"
+    ]
   },
   "sd-parceltheft": {
     "credit": "Samuels-Development/sd-parceltheft (GPL-3.0), readme",
-    "files": ["[samuel]/sd-parceltheft/readme.md"]
+    "files": [
+      "[samuel]/sd-parceltheft/readme.md"
+    ]
   },
   "bl_houserobbery": {
     "credit": "Byte-Labs-Studio/bl_houserobbery (MIT), README",
-    "files": ["[bytelabs]/bl_houserobbery/README.md"]
+    "files": [
+      "[bytelabs]/bl_houserobbery/README.md"
+    ]
   },
   "gldnrmz-dumpsters": {
     "credit": "GLDNRMZ/gldnrmz-dumpsters, README (qb-core format, converted to ox_inventory by the build)",
     "format": "qb",
-    "files": ["[gldnrmz]/gldnrmz-dumpsters/README.md"]
+    "files": [
+      "[gldnrmz]/gldnrmz-dumpsters/README.md"
+    ]
   },
   "randol_ghosthunting": {
     "credit": "Randolio/randol_ghosthunting, README",
-    "files": ["[randolio]/randol_ghosthunting/README.md"]
+    "files": [
+      "[randolio]/randol_ghosthunting/README.md"
+    ]
   },
   "randol_notes": {
     "credit": "Randolio/randol_notes, README",
-    "files": ["[randolio]/randol_notes/README.md"]
+    "files": [
+      "[randolio]/randol_notes/README.md"
+    ]
   },
   "jim-payments": {
     "credit": "jimathy/jim-payments. From https://jixelpatterns.gitbook.io/docs/free-assets/jim-payments/installation",
-    "files": ["https://jixelpatterns.gitbook.io/docs/free-assets/jim-payments/installation.md"]
+    "files": [
+      "https://jixelpatterns.gitbook.io/docs/free-assets/jim-payments/installation.md"
+    ]
   },
   "jim-chairs": {
     "credit": "jimathy/jim-chairs. From https://jixelpatterns.gitbook.io/docs/free-assets/jim-chairs/installation",
-    "files": ["https://jixelpatterns.gitbook.io/docs/free-assets/jim-chairs/installation.md"]
+    "files": [
+      "https://jixelpatterns.gitbook.io/docs/free-assets/jim-chairs/installation.md"
+    ]
   },
   "sd-gunracks": {
     "credit": "Samuels-Development/sd-gunracks (GPL-3.0), items.md",
-    "files": ["[samuel]/sd-gunracks/items.md"]
+    "files": [
+      "[samuel]/sd-gunracks/items.md"
+    ]
   },
   "bl_idcard": {
     "credit": "Byte-Labs-Studio/bl_idcard (GPL-3.0), readme",
-    "files": ["[bytelabs]/bl_idcard/readme.md"]
+    "files": [
+      "[bytelabs]/bl_idcard/readme.md"
+    ]
   },
   "peak-sprays": {
     "credit": "Peak-Studios/peak-sprays (MIT), install/ox-inventory/install.txt",
-    "files": ["[other]/peak-sprays/install/ox-inventory/install.txt"]
+    "files": [
+      "[other]/peak-sprays/install/ox-inventory/install.txt"
+    ]
   },
   "vehiclehandler": {
     "credit": "QuantumMalice/vehiclehandler, README",
-    "files": ["[other]/vehiclehandler/README.md"]
+    "files": [
+      "[other]/vehiclehandler/README.md"
+    ]
+  },
+  "lwk_bank": {
+    "credit": "lwkjacob/lwk_bank (GPL-3.0), README (images load from lwk_bank itself)",
+    "files": [
+      "[other]/lwk_bank/README.md"
+    ]
+  },
+  "LNS_Housing weapons": {
+    "credit": "LNS_Housing's battering ram (its data/weapons.meta). No ox_inventory definition is published, so this one was written for the pack.",
+    "target": "weapons",
+    "files": [
+      "pack:tools/weapons_extra.lua"
+    ]
   }
 }

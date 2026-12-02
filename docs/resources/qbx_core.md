@@ -24,7 +24,7 @@ Commands found in the code (some are admin-only or need a job): `/addjob`, `/add
 - `shared/jobs.lua`: Qbox's jobs plus a Burgershot job for randol_burgershot.
 - `server.cfg` allows 3 jobs per player for randol_multijob.
 - Database tables imported during install: `qbx_core.sql`.
-- Files replaced with the pack's version: `config/server.lua`, `config/shared.lua`, `shared/jobs.lua`.
+- Files replaced with the pack's version: `config/client.lua`, `config/server.lua`, `config/shared.lua`, `shared/jobs.lua`.
 
 ## Settings worth knowing
 

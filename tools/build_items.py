@@ -159,6 +159,9 @@ def main():
                 # creator's install docs (Jimathy's GitBook, Samuel's docs) fetched as markdown/lua
                 p = os.path.join(ROOT, 'tools', '.cache', re.sub(r'[^\w.\-]', '_', src[8:]))
                 download(src, p)
+            elif src.startswith('pack:'):
+                # a file written for the pack, relative to the repository root
+                p = os.path.join(ROOT, src[5:])
             else:
                 p = src if os.path.isabs(src) else os.path.join(server, 'resources', src)
             raw = open(lp(p), encoding='utf8', errors='ignore').read()
