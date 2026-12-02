@@ -191,6 +191,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 |---|---|---|
 | [peak-sprays](https://github.com/Peak-Studios/peak-sprays) | MIT | commit `d4668f076f` |
 
+## [PickleModsCommunity](https://github.com/PickleModsCommunity)
+
+| Resource | License | Version |
+|---|---|---|
+| [pickle_rental](https://github.com/PickleModsCommunity/pickle_rental) | Pickle License: free to use, including on monetized servers; changed copies may be shared only under the same license with its notices; no selling copies or putting it in a paid pack | commit `57febe13b3` |
+
 ## [Project-Sloth](https://github.com/Project-Sloth)
 
 | Resource | License | Version |
@@ -345,7 +351,6 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | Resource | License | Version |
 |---|---|---|
 | [snipe-boombox](https://github.com/snipe-scripts/snipe-boombox) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `ab08fe6999` |
-| [snipe-carrental](https://github.com/snipe-scripts/snipe-carrental) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `dc4dd55308` |
 | [snipe-sitting](https://github.com/snipe-scripts/snipe-sitting) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `87c918054e` |
 
 ## [SwisserDev](https://github.com/SwisserDev)

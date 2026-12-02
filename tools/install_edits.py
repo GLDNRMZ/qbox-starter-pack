@@ -2,7 +2,8 @@
 
 Used for resources whose license does not let the pack host a modified copy of their files
 (nv_loadingscreen: "download only from the original GitHub repository", no modified redistribution;
-VehicleDeformation: no publishing of modified files except a fork of the official repository).
+VehicleDeformation: no publishing of modified files except a fork of the official repository;
+pickle_rental: changed copies only under the Pickle License).
 The pack repository holds only these search/replace rules; the resource itself is downloaded untouched
 from its creator and edited locally, like a server owner editing their own config.
 
@@ -45,6 +46,18 @@ NV_TIPS = '''const tipsConfig = [
 ];'''
 
 INSTALL_EDITS = {
+    'pickle_rental': [
+        # Pickle License: changed copies may only be shared under the Pickle License, so the pack edits on install
+        # instead of hosting a changed config.
+        ('config.lua', r'Config\.Debug = true', 'Config.Debug = false'),
+        # Rented vehicles get keys from qbx_vehiclekeys (its qb-compatible client event).
+        ('config.lua', r'-- Replace this line with your export / event to give keys for your vehicle\.', 'TriggerEvent("vehiclekeys:client:SetOwner", plate)'),
+        # An everyday car instead of the Adder supercar for $400.
+        # (Three single-line edits: replacements cannot use $1, and the lookahead picks the Adder's price only.)
+        ('config.lua', r'label = "Adder",', 'label = "Asea",'),
+        ('config.lua', r'model = `adder`,', 'model = `asea`,'),
+        ('config.lua', r'price = 400,(?=\s*groups = nil[^\n]*\s*\},\s*\{\s*label = "Blade")', 'price = 150,'),
+    ],
     'VehicleDeformation': [
         # License: no publishing of modified files. The creator ships debug printing on, which logged every
         # damaged vehicle it loaded to each player's F8 console.

@@ -1,10 +1,10 @@
 {
   "name": "Qbox Starter Pack",
-  "version": "0.1.19",
+  "version": "0.1.20",
   "author": "GLDNRMZ",
   "description": "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version.",
   "packRepo": "GLDNRMZ/qbox-starter-pack",
-  "packTag": "0.1.19",
+  "packTag": "0.1.20",
   "base": {"repo": "Qbox-project/txAdminRecipe"},
   "resources": [
     {"id": "cfx-server-data", "repo": "citizenfx/cfx-server-data", "folder": "[cfx-default]", "subpath": "resources", "flatten": true, "docs": false, "remove": ["[gameplay]/chat"]},
@@ -142,6 +142,7 @@
     {"id": "sd-parceltheft", "repo": "Samuels-Development/sd-parceltheft", "folder": "[samuel]", "category": "[crime]", "images": "images"},
     {"id": "bl_houserobbery", "repo": "Byte-Labs-Studio/bl_houserobbery", "folder": "[bytelabs]", "category": "[crime]", "replaces": "qbx_houserobbery"},
     {"id": "peak-sprays", "repo": "Peak-Studios/peak-sprays", "folder": "[other]", "category": "[crime]", "source": "commit", "sql": ["install/install.sql"], "images": "install/inventory_images"},
+    {"id": "pickle_rental", "repo": "PickleModsCommunity/pickle_rental", "folder": "[other]", "category": "[activities]", "source": "commit", "installEdits": "pickle_rental"},
     {"id": "gldnrmz-hostage", "repo": "GLDNRMZ/gldnrmz-hostage", "folder": "[gldnrmz]", "category": "[crime]"},
     {"id": "gldnrmz-dumpsters", "repo": "GLDNRMZ/gldnrmz-dumpsters", "folder": "[gldnrmz]", "category": "[crime]", "images": "images"},
     {"id": "gldnrmz-buyers", "repo": "GLDNRMZ/gldnrmz-buyers", "folder": "[gldnrmz]", "category": "[crime]"},
@@ -152,7 +153,6 @@
     {"id": "randol_lanterns", "repo": "Randolio/randol_lanterns", "folder": "[randolio]", "category": "[activities]"},
     {"id": "gldnrmz-clawmachine", "repo": "GLDNRMZ/gldnrmz-clawmachine", "folder": "[gldnrmz]", "category": "[activities]"},
     {"id": "snipe-boombox", "repo": "snipe-scripts/snipe-boombox", "folder": "[snipe]", "category": "[activities]"},
-    {"id": "snipe-carrental", "repo": "snipe-scripts/snipe-carrental", "folder": "[snipe]", "category": "[activities]"},
     {"id": "randol_tutorial", "repo": "Randolio/randol_tutorial", "folder": "[randolio]", "category": "[qol]"},
     {"id": "gldnrmz-openables", "repo": "GLDNRMZ/gldnrmz-openables", "folder": "[gldnrmz]", "category": "[qol]", "images": "images"},
     {"id": "gldnrmz-elevators", "repo": "GLDNRMZ/gldnrmz-elevators", "folder": "[gldnrmz]", "category": "[qol]"},

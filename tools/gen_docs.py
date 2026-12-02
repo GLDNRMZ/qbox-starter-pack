@@ -37,6 +37,7 @@ NC_NOTE = ('Non-commercial license: free to use on your server. If you sell anyt
 
 # Plain-language summaries for custom licenses (read from the resource's LICENSE file).
 LICENSE_SUMMARY = {
+    'pickle_rental': 'Pickle License: free to use, including on monetized servers; changed copies may be shared only under the same license with its notices; no selling copies or putting it in a paid pack',
     'jg-stress-addon': "None stated. The code is Qbox's qbx_hud stress system (qbx_hud has no license file either), packaged by JG Scripts, who ask that the Qbox project is credited",
     'nv_loadingscreen': 'Custom (Nevera Development): use on your server, download only from the original GitHub repository, no redistribution or resale, changed or not',
 }

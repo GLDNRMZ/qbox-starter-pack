@@ -2,7 +2,7 @@
 $engine: 3
 $onesync: on
 name: "Qbox Starter Pack"
-version: "0.1.19"
+version: "0.1.20"
 author: "GLDNRMZ"
 description: "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version."
 
@@ -18,15 +18,15 @@ tasks:
     src: "./tmp/x/qbox-base/txAdminRecipe-0a12aa7c3e023b9d22264db4fb200d5183321b56"
     dest: "./tmp/qbox"
 
-  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.19)
+  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.20)
   - action: download_file
-    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.19"
+    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.20"
     path: "./tmp/dl/pack.zip"
   - action: unzip
     src: "./tmp/dl/pack.zip"
     dest: "./tmp/x/pack"
   - action: move_path
-    src: "./tmp/x/pack/qbox-starter-pack-0.1.19"
+    src: "./tmp/x/pack/qbox-starter-pack-0.1.20"
     dest: "./tmp/pack"
   - action: move_path
     src: "./tmp/pack/server/server.cfg"
@@ -1587,6 +1587,41 @@ tasks:
     overwrite: true
   - action: query_database
     file: "./resources/[other]/peak-sprays/install/install.sql"
+  - action: download_file
+    url: "https://codeload.github.com/PickleModsCommunity/pickle_rental/zip/57febe13b3e2ec0a4e65b896d5ba01426d2c10a4"
+    path: "./tmp/dl/pickle_rental.zip"
+  - action: unzip
+    src: "./tmp/dl/pickle_rental.zip"
+    dest: "./tmp/x/pickle_rental"
+  - action: move_path
+    src: "./tmp/x/pickle_rental/pickle_rental-57febe13b3e2ec0a4e65b896d5ba01426d2c10a4"
+    dest: "./resources/[other]/pickle_rental"
+    overwrite: true
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[other]/pickle_rental/config.lua"
+    search: "Config\\.Debug = true"
+    replace: "Config.Debug = false"
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[other]/pickle_rental/config.lua"
+    search: "-- Replace this line with your export / event to give keys for your vehicle\\."
+    replace: "TriggerEvent(\"vehiclekeys:client:SetOwner\", plate)"
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[other]/pickle_rental/config.lua"
+    search: "label = \"Adder\","
+    replace: "label = \"Asea\","
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[other]/pickle_rental/config.lua"
+    search: "model = `adder`,"
+    replace: "model = `asea`,"
+  - action: replace_string
+    mode: "literal"
+    file: "./resources/[other]/pickle_rental/config.lua"
+    search: "price = 400,(?=\\s*groups = nil[^\\n]*\\s*\\},\\s*\\{\\s*label = \"Blade\")"
+    replace: "price = 150,"
 
   # [gldnrmz]
   - action: download_file
@@ -1694,16 +1729,6 @@ tasks:
   - action: move_path
     src: "./tmp/x/snipe-boombox/snipe-boombox-ab08fe6999b929e3746c44672a9a98e6de306c71"
     dest: "./resources/[snipe]/snipe-boombox"
-    overwrite: true
-  - action: download_file
-    url: "https://codeload.github.com/snipe-scripts/snipe-carrental/zip/dc4dd55308d8ff90906dde3a57b7842a46bbf618"
-    path: "./tmp/dl/snipe-carrental.zip"
-  - action: unzip
-    src: "./tmp/dl/snipe-carrental.zip"
-    dest: "./tmp/x/snipe-carrental"
-  - action: move_path
-    src: "./tmp/x/snipe-carrental/snipe-carrental-dc4dd55308d8ff90906dde3a57b7842a46bbf618"
-    dest: "./resources/[snipe]/snipe-carrental"
     overwrite: true
 
   # [randolio]
@@ -2818,6 +2843,10 @@ tasks:
     dest: "./resources/[other]/peak-sprays/PACK_README.md"
     overwrite: true
   - action: copy_path
+    src: "./tmp/pack/docs/resources/pickle_rental.md"
+    dest: "./resources/[other]/pickle_rental/PACK_README.md"
+    overwrite: true
+  - action: copy_path
     src: "./tmp/pack/docs/resources/gldnrmz-hostage.md"
     dest: "./resources/[gldnrmz]/gldnrmz-hostage/PACK_README.md"
     overwrite: true
@@ -2856,10 +2885,6 @@ tasks:
   - action: copy_path
     src: "./tmp/pack/docs/resources/snipe-boombox.md"
     dest: "./resources/[snipe]/snipe-boombox/PACK_README.md"
-    overwrite: true
-  - action: copy_path
-    src: "./tmp/pack/docs/resources/snipe-carrental.md"
-    dest: "./resources/[snipe]/snipe-carrental/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_tutorial.md"

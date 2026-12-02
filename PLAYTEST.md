@@ -55,7 +55,8 @@ Run through this on a fresh install before each release. Note anything that fail
 - [ ] Trap phone, vehicle hacking, hostage.
 
 ## Activities and the rest
-- [ ] Skydiving, car meet interior loads, ghost hunting camera, claw machine prizes, boombox, car rental demo station.
+- [ ] Skydiving, car meet interior loads, ghost hunting camera, claw machine prizes, boombox.
+- [ ] Rent a car at the Strawberry Ave rental desk (pickle_rental): keys work, then return it at the desk and get the deposit back.
 - [ ] Chairs, sitting, `/me`, signs, self storage, gun racks, notes, elevators.
 - [ ] Admin: `/admin` (ps-adminmenu), sd-itemspawner.
 

@@ -725,6 +725,15 @@
       "assets": []
     }
   },
+  "pickle_rental": {
+    "repo": "PickleModsCommunity/pickle_rental",
+    "branch": "main",
+    "commit": "57febe13b3e2ec0a4e65b896d5ba01426d2c10a4",
+    "release": {
+      "tag": "v1.1.0",
+      "assets": []
+    }
+  },
   "pillbox": {
     "repo": "Lorenc95/pillbox",
     "branch": "main",

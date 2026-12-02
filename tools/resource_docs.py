@@ -229,7 +229,6 @@ DOCS = {
     'gldnrmz-clawmachine': {'what': 'Claw machines with server-checked item and cash prizes.', 'pack': ['Prize pool uses items that exist in this pack (food, gift boxes, jewellery, racing USB).']},
     'snipe-boombox': {'what': 'A placeable boombox that plays YouTube links.', 'play': ['Use the `boombox` item to place it.'],
                       'pack': ['Its target option goes through ox_target\'s qtarget compatibility. It called qb-target, which this pack does not have.']},
-    'snipe-carrental': {'what': 'Vehicle rental stations.', 'play': ['Rent a vehicle at a rental station.'], 'notes': ['A demo station is created on first start. Admins add more with `/rentalcreator` (**F7**).']},
 
     # ------------------------------------------------------------------ qol
     'randol_tutorial': {'what': 'A guided camera tour of useful places for new players.', 'play': ['`/tutorial` starts the tour; **Backspace** skips it.']},
@@ -544,5 +543,17 @@ DOCS = {
         'pack': ["Ticket money is not paid into a `cityhall` society account (the pack has none); the fee simply leaves the economy.",
                  "Fixed: the server now charges the configured ticket price. The original charged whatever price the player's game sent."],
         'notes': ["Ticket price, blips and seating are in `config.lua`. Its creator notes that train syncing can drift on very busy servers (150+ players)."],
+    },
+
+    # ------------------------------------------------------------------ added in 0.1.20
+    'pickle_rental': {
+        'what': "Vehicle rentals with a deposit: cars, boats, planes and helicopters. Return the vehicle in time and undamaged to get the deposit back.",
+        'play': ["Rental desks (blips): cars south of Mission Row near Strawberry Ave, boats at the Puerto del Sol marina, planes and helicopters at LSIA.",
+                 "Walk up to the clerk, browse the vehicles and rent one with cash. You get the keys.",
+                 "Bring it back to the same desk to return it. The refund shrinks with the time you kept it (60 minutes max) and the damage it took."],
+        'pack': ["Replaces snipe-carrental.",
+                 "During install: debug printing off, keys given through qbx_vehiclekeys, and the Adder on the car list swapped for an Asea. Its license (the Pickle License) only allows sharing changed copies under that license, so the pack makes these edits on your server instead of hosting a changed file."],
+        'notes': ["Desks, vehicles, prices, blips and the rental time are all in `config.lua`. Add `groups = {[\"police\"] = 0}` to a vehicle to limit it to a job.",
+                  "Rentals are paid and refunded in cash."],
     },
 }

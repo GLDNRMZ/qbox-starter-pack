@@ -196,6 +196,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | Resource | What it does | Creator | Folder |
 |---|---|---|---|
 | [md-metaldetecting](md-metaldetecting.md) | Metal detecting on beaches and grass: dig up coins, jewellery, scrap and junk, level up to detect faster, and sell your finds | [Mustachedom](https://github.com/Mustachedom/md-metaldetecting) | `[mustache]` |
+| [pickle_rental](pickle_rental.md) | Vehicle rentals with a deposit: cars, boats, planes and helicopters | [PickleModsCommunity](https://github.com/PickleModsCommunity/pickle_rental) | `[other]` |
 | [randol_skydiving](randol_skydiving.md) | Solo skydiving jumps based on GTA Online's Junk Energy jumps, with several paid jump spots, parachute styles and smoke trails | [Randolio](https://github.com/Randolio/randol_skydiving) | `[randolio]` |
 | [randol_carmeet](randol_carmeet.md) | The LS Car Meet from GTA Online, using the game's own interior | [Randolio](https://github.com/Randolio/randol_carmeet) | `[randolio]` |
 | [randol_ghosthunting](randol_ghosthunting.md) | GTA Online inspired ghost hunting: photograph ghosts at night | [Randolio](https://github.com/Randolio/randol_ghosthunting) | `[randolio]` |
@@ -203,7 +204,6 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [randol_lanterns](randol_lanterns.md) | GTA Online inspired lantern collecting | [Randolio](https://github.com/Randolio/randol_lanterns) | `[randolio]` |
 | [gldnrmz-clawmachine](gldnrmz-clawmachine.md) | Claw machines with server-checked item and cash prizes | [GLDNRMZ](https://github.com/GLDNRMZ/gldnrmz-clawmachine) | `[gldnrmz]` |
 | [snipe-boombox](snipe-boombox.md) | A placeable boombox that plays YouTube links | [snipe-scripts](https://github.com/snipe-scripts/snipe-boombox) | `[snipe]` |
-| [snipe-carrental](snipe-carrental.md) | Vehicle rental stations | [snipe-scripts](https://github.com/snipe-scripts/snipe-carrental) | `[snipe]` |
 | [jim-trains](jim-trains.md) | Trains on the map: metro and freight trains run on GTA's tracks, with station blips | [jimathy](https://github.com/jimathy/jim-trains) | `[jimathy]` |
 
 ## Quality of life
