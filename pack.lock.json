@@ -468,6 +468,17 @@
       ]
     }
   },
+  "jim-trains": {
+    "repo": "jimathy/jim-trains",
+    "branch": "main",
+    "commit": "ea6d29ee8dd5a723b78d44e6b7a5f62aadbe152f",
+    "release": {
+      "tag": "v1.5.0",
+      "assets": [
+        "jim-trains-1.5.0.zip"
+      ]
+    }
+  },
   "jim_bridge": {
     "repo": "jimathy/jim_bridge",
     "branch": "main",

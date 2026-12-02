@@ -1,10 +1,10 @@
 {
   "name": "Qbox Starter Pack",
-  "version": "0.1.15",
+  "version": "0.1.16",
   "author": "GLDNRMZ",
   "description": "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version.",
   "packRepo": "GLDNRMZ/qbox-starter-pack",
-  "packTag": "0.1.15",
+  "packTag": "0.1.16",
   "base": {"repo": "Qbox-project/txAdminRecipe"},
   "resources": [
     {"id": "cfx-server-data", "repo": "citizenfx/cfx-server-data", "folder": "[cfx-default]", "subpath": "resources", "flatten": true, "docs": false, "remove": ["[gameplay]/chat"]},
@@ -167,6 +167,7 @@
     {"id": "jim-chairs", "repo": "jimathy/jim-chairs", "folder": "[jimathy]", "category": "[qol]", "images": "image"},
     {"id": "jim-consumables", "repo": "jimathy/jim-consumables", "folder": "[jimathy]", "category": "[qol]", "source": "commit"},
     {"id": "jim-jobgarage", "repo": "jimathy/jim-jobgarage", "folder": "[jimathy]", "category": "[jobs]", "source": "commit"},
+    {"id": "jim-trains", "repo": "jimathy/jim-trains", "folder": "[jimathy]", "category": "[activities]", "source": "commit"},
     {"id": "snipe-sitting", "repo": "snipe-scripts/snipe-sitting", "folder": "[snipe]", "category": "[qol]"},
     {"id": "sd-3dme", "repo": "Samuels-Development/sd-3dme", "folder": "[samuel]", "category": "[qol]"},
     {"id": "sd-signs", "repo": "Samuels-Development/sd-signs", "folder": "[samuel]", "category": "[qol]"},

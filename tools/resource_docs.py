@@ -535,4 +535,13 @@ DOCS = {
         'play': ["In a boat, press **J** to lower or raise the anchor."],
         'pack': ["Key moved to **J** (the default, N, is FiveM's push-to-talk key)."],
     },
+
+    # ------------------------------------------------------------------ added in 0.1.16
+    'jim-trains': {
+        'what': "Trains on the map: metro and freight trains run on GTA's tracks, with station blips. Metro rides need a ticket from the machine at the station.",
+        'play': ["Buy a metro ticket at a station ticket machine (charged to your bank), board, and you are seated for the ride. Press **G** to get off at the next station."],
+        'pack': ["Ticket money is not paid into a `cityhall` society account (the pack has none); the fee simply leaves the economy.",
+                 "Fixed: the server now charges the configured ticket price. The original charged whatever price the player's game sent."],
+        'notes': ["Ticket price, blips and seating are in `config.lua`. Its creator notes that train syncing can drift on very busy servers (150+ players)."],
+    },
 }

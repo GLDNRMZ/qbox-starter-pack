@@ -2,7 +2,7 @@
 $engine: 3
 $onesync: on
 name: "Qbox Starter Pack"
-version: "0.1.15"
+version: "0.1.16"
 author: "GLDNRMZ"
 description: "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version."
 
@@ -18,15 +18,15 @@ tasks:
     src: "./tmp/x/qbox-base/txAdminRecipe-0a12aa7c3e023b9d22264db4fb200d5183321b56"
     dest: "./tmp/qbox"
 
-  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.15)
+  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.16)
   - action: download_file
-    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.15"
+    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.16"
     path: "./tmp/dl/pack.zip"
   - action: unzip
     src: "./tmp/dl/pack.zip"
     dest: "./tmp/x/pack"
   - action: move_path
-    src: "./tmp/x/pack/qbox-starter-pack-0.1.15"
+    src: "./tmp/x/pack/qbox-starter-pack-0.1.16"
     dest: "./tmp/pack"
   - action: move_path
     src: "./tmp/pack/server/server.cfg"
@@ -1841,6 +1841,16 @@ tasks:
     src: "./tmp/x/jim-jobgarage/jim-jobgarage-03bdda8f4a27b234903edb9dcd2bfd31022ece51"
     dest: "./resources/[jimathy]/jim-jobgarage"
     overwrite: true
+  - action: download_file
+    url: "https://codeload.github.com/jimathy/jim-trains/zip/ea6d29ee8dd5a723b78d44e6b7a5f62aadbe152f"
+    path: "./tmp/dl/jim-trains.zip"
+  - action: unzip
+    src: "./tmp/dl/jim-trains.zip"
+    dest: "./tmp/x/jim-trains"
+  - action: move_path
+    src: "./tmp/x/jim-trains/jim-trains-ea6d29ee8dd5a723b78d44e6b7a5f62aadbe152f"
+    dest: "./resources/[jimathy]/jim-trains"
+    overwrite: true
 
   # [snipe]
   - action: download_file
@@ -2894,6 +2904,10 @@ tasks:
   - action: copy_path
     src: "./tmp/pack/docs/resources/jim-jobgarage.md"
     dest: "./resources/[jimathy]/jim-jobgarage/PACK_README.md"
+    overwrite: true
+  - action: copy_path
+    src: "./tmp/pack/docs/resources/jim-trains.md"
+    dest: "./resources/[jimathy]/jim-trains/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/snipe-sitting.md"

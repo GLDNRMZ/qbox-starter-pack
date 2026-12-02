@@ -13,7 +13,7 @@ You bring a computer to run it on and a free Cfx.re license key. The pack does t
 - **Legal jobs**: pizza, newspaper, food, parcel and car delivery, city worker, trucking, cargo, mining and jewellery crafting, recycling, fishing, hunting, lumberjack, IT repair, house cleaning, greenskeeper, plus Qbox's own.
 - **Businesses to work at**: the Vanilla Unicorn and Tequi-la-la bars (hire staff, make and sell drinks, take catering orders, all run by md-jobs), mechanic shops, real estate and the car dealership.
 - **Crime**: a full drug trade (md-drugs: weed, coke, crack, heroin, meth, LSD, XTC, shrooms, lean and pills, with corner selling, deliveries and wholesale), store, car, submarine and house heists, robbing locals at gunpoint, parcel theft, pickpocketing, money washing, vehicle hacking, exporting, a trap phone business, hostages, dumpster diving, graffiti (peak-sprays) and a fence to sell it all to.
-- **Things to do**: skydiving, the LS Car Meet, ghost hunting, metal detecting, collectibles, claw machines, boomboxes and car rentals.
+- **Things to do**: metro and freight trains, skydiving, the LS Car Meet, ghost hunting, metal detecting, collectibles, claw machines, boomboxes and car rentals.
 - **Running the server**: an admin menu, a `/report` system so players can reach staff (sws-report), and automatic daily database backups.
 - **Quality of life**: a customisable HUD (cx-hud: drag it into your own layout with `/hud`), weapons shown on your back and bulky items carried in your hands, boat anchors, a new-player tour, ID cards with photos, multiple jobs, portable chairs, sitting, /me, signs, self storage, gun racks, notes, payment terminals, elevators and more.
 
@@ -26,7 +26,7 @@ The full list, with what each one does and how to use it, is in [docs/resources/
 3. **Start txAdmin and paste this recipe URL** when it asks for a template:
 
    ```
-   https://raw.githubusercontent.com/GLDNRMZ/qbox-starter-pack/0.1.15/recipe.yaml
+   https://raw.githubusercontent.com/GLDNRMZ/qbox-starter-pack/0.1.16/recipe.yaml
    ```
 
    Step-by-step: [docs/03-install.md](docs/03-install.md).

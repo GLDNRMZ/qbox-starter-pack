@@ -4,6 +4,18 @@ Keys are paths relative to the server's resources folder. `why` goes in the file
 """
 
 PATCHES = {
+    '[jimathy]/jim-trains/config.lua': {
+        'why': "ticket money is not paid into a `cityhall` society account, which this pack does not create; the fee simply leaves the economy.",
+        'edits': [('societyAccount = "cityhall",', 'societyAccount = "",')],
+    },
+
+    '[jimathy]/jim-trains/server.lua': {
+        'why': "the ticket is charged at the configured price. The original charged whatever price the player's game sent, so a cheater could send any amount, including a negative one.",
+        'edits': [
+            ("    chargePlayer(price, chargeType, src)", "    price = Config.General.chargeAmount\n    chargePlayer(price, chargeType, src)"),
+        ],
+    },
+
     '[mustache]/md-drugs/shared/config.lua': {
         'why': "police alerts go to ps-dispatch and animations use scully_emotemenu, which this pack uses (defaults: ox dispatch, rpemotes).",
         'edits': [

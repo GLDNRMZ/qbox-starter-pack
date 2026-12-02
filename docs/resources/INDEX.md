@@ -204,6 +204,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [gldnrmz-clawmachine](gldnrmz-clawmachine.md) | Claw machines with server-checked item and cash prizes | [GLDNRMZ](https://github.com/GLDNRMZ/gldnrmz-clawmachine) | `[gldnrmz]` |
 | [snipe-boombox](snipe-boombox.md) | A placeable boombox that plays YouTube links | [snipe-scripts](https://github.com/snipe-scripts/snipe-boombox) | `[snipe]` |
 | [snipe-carrental](snipe-carrental.md) | Vehicle rental stations | [snipe-scripts](https://github.com/snipe-scripts/snipe-carrental) | `[snipe]` |
+| [jim-trains](jim-trains.md) | Trains on the map: metro and freight trains run on GTA's tracks, with station blips | [jimathy](https://github.com/jimathy/jim-trains) | `[jimathy]` |
 
 ## Quality of life
 

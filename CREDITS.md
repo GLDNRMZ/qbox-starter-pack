@@ -105,6 +105,7 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [jim-chairs](https://github.com/jimathy/jim-chairs) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `62dd66491d` |
 | [jim-consumables](https://github.com/jimathy/jim-consumables) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `ce137d9089` |
 | [jim-jobgarage](https://github.com/jimathy/jim-jobgarage) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `03bdda8f4a` |
+| [jim-trains](https://github.com/jimathy/jim-trains) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `ea6d29ee8d` |
 
 ## [JustCxsper](https://github.com/JustCxsper)
 
