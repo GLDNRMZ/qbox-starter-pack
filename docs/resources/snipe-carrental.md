@@ -8,7 +8,7 @@
 | Source | [github.com/snipe-scripts/snipe-carrental](https://github.com/snipe-scripts/snipe-carrental) |
 | Version in this pack | commit `dc4dd55308` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[activities]/snipe-carrental` |
+| Installed at | `resources/[snipe]/snipe-carrental` |
 
 ## What it does
 

@@ -8,7 +8,7 @@
 | Source | [github.com/Project-Sloth/ps-dispatch](https://github.com/Project-Sloth/ps-dispatch) |
 | Version in this pack | commit `d488316ae7` |
 | License | GPL-3.0 |
-| Installed at | `resources/[police]/ps-dispatch` |
+| Installed at | `resources/[projectsloth]/ps-dispatch` |
 
 ## What it does
 

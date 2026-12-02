@@ -27,8 +27,8 @@ Also worth a look:
 | What | Where |
 |---|---|
 | Server name shown in game | `resources/[qbx]/qbx_core/config/shared.lua` (`serverName`) |
-| Loading screen name, text, colours, tips, socials | `resources/[standalone]/nv_loadingscreen/html/config.js` |
-| Shop prices and stock | `resources/[standalone]/ef_shops/config/shop_items.lua` |
+| Loading screen name, text, colours, tips, socials | `resources/[other]/nv_loadingscreen/html/config.js` |
+| Shop prices and stock | `resources/[other]/ef_shops/config/shop_items.lua` |
 | Inventory layout (slots or grid), equipment slots, rarities | `resources/[ox]/ox_inventory/data/ui.lua` |
 | Starting items for new characters | `resources/[qbx]/qbx_core/config/shared.lua` (`starterItems`) |
 | Starting money, character slots | `resources/[qbx]/qbx_core/config/server.lua` |
@@ -78,8 +78,8 @@ Each resource's `PACK_README.md` lists its own commands and keys.
 - Set up your server listing on the Cfx.re portal.
 - Look through the job list and pay in `jobs.lua`, and shop prices in each resource's config.
 - Make sure only your staff have admin. Check `permissions.cfg`.
-- Database backups are made automatically every day at 06:00 (server time) into `resources/[admin]/mps-cfx-db-backuper/backups/`. Copy them off the server now and then. Type `backup_database` in the Live Console for one right now.
+- Database backups are made automatically every day at 06:00 (server time) into `resources/[other]/mps-cfx-db-backuper/backups/`. Copy them off the server now and then. Type `backup_database` in the Live Console for one right now.
 - Give your staff `group.mod` or `group.admin` in `permissions.cfg` so they can answer `/report`s.
-- Back up `resources/[phone]/sd-phone/.secret`. sd-phone creates it on first start to encrypt saved passwords; if it is lost, every phone account has to reset its password.
+- Back up `resources/[samuel]/sd-phone/.secret`. sd-phone creates it on first start to encrypt saved passwords; if it is lost, every phone account has to reset its password.
 
 Next: [5. Optional keys](05-optional-keys.md)

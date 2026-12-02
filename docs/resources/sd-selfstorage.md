@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-selfstorage](https://github.com/Samuels-Development/sd-selfstorage) |
 | Version in this pack | commit `8d1d9d165d` |
 | License | GPL-3.0 |
-| Installed at | `resources/[qol]/sd-selfstorage` |
+| Installed at | `resources/[samuel]/sd-selfstorage` |
 
 ## What it does
 

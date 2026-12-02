@@ -154,16 +154,16 @@ def main():
             d = {}
         f = facts[rid]
         open(os.path.join(OUT, f'{rid}.md'), 'w', encoding='utf8', newline='\n').write(render(res, f, d))
-        cat = CATEGORY.get(res['folder'], res['folder'])
+        cat = CATEGORY.get(res.get('category') or res['folder'], res['folder'])
         what = d.get('what', '').split('. ')[0].rstrip('.')
-        rows.setdefault(cat, []).append(f"| [{rid}]({rid}.md) | {what} | [{res['repo'].split('/')[0]}](https://github.com/{res['repo']}) |")
+        rows.setdefault(cat, []).append(f"| [{rid}]({rid}.md) | {what} | [{res['repo'].split('/')[0]}](https://github.com/{res['repo']}) | `{res['folder']}` |")
         owner = res['repo'].split('/')[0]
         credits.setdefault(owner, []).append((rid, res['repo'], license_text(rid, f), version_text(f)))
 
     idx = ['# Resources in the pack', '',
-           'Every resource, grouped the same way as the folders in `resources/`. Click a name for how it is set up and how to use it.', '']
+           'Every resource, grouped by what it does. In your server, `resources/` is sorted by creator instead: the "Installed at" line on each page shows where it is. Click a name for how it is set up and how to use it.', '']
     for cat in [CATEGORY[k] for k in CATEGORY if CATEGORY[k] in rows]:
-        idx += [f'## {cat}', '', '| Resource | What it does | Creator |', '|---|---|---|', *rows[cat], '']
+        idx += [f'## {cat}', '', '| Resource | What it does | Creator | Folder |', '|---|---|---|---|', *rows[cat], '']
     open(os.path.join(OUT, 'INDEX.md'), 'w', encoding='utf8', newline='\n').write('\n'.join(idx))
 
     cr = ['# Credits', '',

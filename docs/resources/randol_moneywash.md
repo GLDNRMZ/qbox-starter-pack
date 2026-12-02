@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_moneywash](https://github.com/Randolio/randol_moneywash) |
 | Version in this pack | commit `2dc34d9045` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[crime]/randol_moneywash` |
+| Installed at | `resources/[randolio]/randol_moneywash` |
 
 ## What it does
 

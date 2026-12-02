@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-gunracks](https://github.com/Samuels-Development/sd-gunracks) |
 | Version in this pack | release `v1.0.0` |
 | License | GPL-3.0 |
-| Installed at | `resources/[qol]/sd-gunracks` |
+| Installed at | `resources/[samuel]/sd-gunracks` |
 
 ## What it does
 

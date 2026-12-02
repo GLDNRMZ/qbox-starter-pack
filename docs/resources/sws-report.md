@@ -8,7 +8,7 @@
 | Source | [github.com/SwisserDev/sws-report](https://github.com/SwisserDev/sws-report) |
 | Version in this pack | release `v2.0.0` |
 | License | MIT |
-| Installed at | `resources/[admin]/sws-report` |
+| Installed at | `resources/[other]/sws-report` |
 
 ## What it does
 

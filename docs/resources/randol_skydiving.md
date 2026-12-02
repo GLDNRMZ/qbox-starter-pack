@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_skydiving](https://github.com/Randolio/randol_skydiving) |
 | Version in this pack | commit `859ed40257` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[activities]/randol_skydiving` |
+| Installed at | `resources/[randolio]/randol_skydiving` |
 
 ## What it does
 

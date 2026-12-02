@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_cityworker](https://github.com/Randolio/randol_cityworker) |
 | Version in this pack | commit `63361ecc3c` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[jobs]/randol_cityworker` |
+| Installed at | `resources/[randolio]/randol_cityworker` |
 
 ## What it does
 

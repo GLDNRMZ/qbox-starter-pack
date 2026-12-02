@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_fingerprint](https://github.com/Randolio/randol_fingerprint) |
 | Version in this pack | commit `dd35936646` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[police]/randol_fingerprint` |
+| Installed at | `resources/[randolio]/randol_fingerprint` |
 
 ## What it does
 

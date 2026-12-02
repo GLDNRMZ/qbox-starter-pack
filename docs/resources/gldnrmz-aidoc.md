@@ -8,7 +8,7 @@
 | Source | [github.com/GLDNRMZ/gldnrmz-aidoc](https://github.com/GLDNRMZ/gldnrmz-aidoc) |
 | Version in this pack | commit `3e486c3423` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[ems]/gldnrmz-aidoc` |
+| Installed at | `resources/[gldnrmz]/gldnrmz-aidoc` |
 
 ## What it does
 

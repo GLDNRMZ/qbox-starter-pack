@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_knockout](https://github.com/Randolio/randol_knockout) |
 | Version in this pack | commit `b6875dbdb2` |
 | License | GPL-3.0 |
-| Installed at | `resources/[qol]/randol_knockout` |
+| Installed at | `resources/[randolio]/randol_knockout` |
 
 ## What it does
 

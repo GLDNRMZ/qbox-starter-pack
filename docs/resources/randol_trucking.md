@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_trucking](https://github.com/Randolio/randol_trucking) |
 | Version in this pack | commit `09408992d9` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[jobs]/randol_trucking` |
+| Installed at | `resources/[randolio]/randol_trucking` |
 | Replaces | `qbx_truckerjob` from Qbox's default recipe |
 
 ## What it does

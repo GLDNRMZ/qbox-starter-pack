@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_lanterns](https://github.com/Randolio/randol_lanterns) |
 | Version in this pack | commit `b7025c1853` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[activities]/randol_lanterns` |
+| Installed at | `resources/[randolio]/randol_lanterns` |
 
 ## What it does
 

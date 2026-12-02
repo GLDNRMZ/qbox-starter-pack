@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_multijob](https://github.com/Randolio/randol_multijob) |
 | Version in this pack | commit `4962ae1055` on branch `qbox` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[qol]/randol_multijob` |
+| Installed at | `resources/[randolio]/randol_multijob` |
 
 ## What it does
 

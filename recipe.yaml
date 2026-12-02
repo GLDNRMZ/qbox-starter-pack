@@ -2,7 +2,7 @@
 $engine: 3
 $onesync: on
 name: "Qbox Starter Pack"
-version: "0.1.6"
+version: "0.1.7"
 author: "GLDNRMZ"
 description: "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version."
 
@@ -18,15 +18,15 @@ tasks:
     src: "./tmp/x/qbox-base/txAdminRecipe-0a12aa7c3e023b9d22264db4fb200d5183321b56"
     dest: "./tmp/qbox"
 
-  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.6)
+  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.7)
   - action: download_file
-    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.6"
+    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.7"
     path: "./tmp/dl/pack.zip"
   - action: unzip
     src: "./tmp/dl/pack.zip"
     dest: "./tmp/x/pack"
   - action: move_path
-    src: "./tmp/x/pack/qbox-starter-pack-0.1.6"
+    src: "./tmp/x/pack/qbox-starter-pack-0.1.7"
     dest: "./tmp/pack"
   - action: move_path
     src: "./tmp/pack/server/server.cfg"
@@ -141,6 +141,8 @@ tasks:
     src: "./tmp/x/ox_fuel/ox_fuel"
     dest: "./resources/[ox]/ox_fuel"
     overwrite: true
+
+  # [qbx]
   - action: download_file
     url: "https://codeload.github.com/Qbox-project/qbx_invimages/zip/817472083aca92bd21145eec4a78f6b5052f07a1"
     path: "./tmp/dl/qbx_invimages.zip"
@@ -151,14 +153,14 @@ tasks:
     src: "./tmp/x/qbx_invimages/qbx_invimages-817472083aca92bd21145eec4a78f6b5052f07a1/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: true
+
+  # [other]
   - action: download_file
     url: "https://codeload.github.com/SwisserDev/fivem-inventory-icons/zip/75caed25196a5b966777e383500c887f07c4a19b"
     path: "./tmp/dl/fivem-inventory-icons.zip"
   - action: unzip
     src: "./tmp/dl/fivem-inventory-icons.zip"
     dest: "./tmp/x/fivem-inventory-icons"
-
-  # [voice]
   - action: download_file
     url: "https://codeload.github.com/AvarianKnight/pma-voice/zip/6c9d96ed7a02e30912f1a0ce92629bf9afbbca8c"
     path: "./tmp/dl/pma-voice.zip"
@@ -167,8 +169,10 @@ tasks:
     dest: "./tmp/x/pma-voice"
   - action: move_path
     src: "./tmp/x/pma-voice/pma-voice-6c9d96ed7a02e30912f1a0ce92629bf9afbbca8c"
-    dest: "./resources/[voice]/pma-voice"
+    dest: "./resources/[other]/pma-voice"
     overwrite: true
+
+  # [qbx]
   - action: download_file
     url: "https://github.com/qbox-project/mm_radio/releases/download/v0.2.1/mm_radio.zip"
     path: "./tmp/dl/mm_radio.zip"
@@ -177,10 +181,8 @@ tasks:
     dest: "./tmp/x/mm_radio"
   - action: move_path
     src: "./tmp/x/mm_radio/mm_radio"
-    dest: "./resources/[voice]/mm_radio"
+    dest: "./resources/[qbx]/mm_radio"
     overwrite: true
-
-  # [qbx]
   - action: download_file
     url: "https://codeload.github.com/qbox-project/qbx_core/zip/5e43f63e9cf484549074ced8fee470520d4973d7"
     path: "./tmp/dl/qbx_core.zip"
@@ -612,7 +614,7 @@ tasks:
     dest: "./resources/[qbx]/qbx_chat_theme"
     overwrite: true
 
-  # [standalone]
+  # [other]
   - action: download_file
     url: "https://codeload.github.com/Bob74/bob74_ipl/zip/037dd6c71f6894be771e9343008223d7a3305d79"
     path: "./tmp/dl/bob74_ipl.zip"
@@ -621,8 +623,10 @@ tasks:
     dest: "./tmp/x/bob74_ipl"
   - action: move_path
     src: "./tmp/x/bob74_ipl/bob74_ipl-037dd6c71f6894be771e9343008223d7a3305d79"
-    dest: "./resources/[standalone]/bob74_ipl"
+    dest: "./resources/[other]/bob74_ipl"
     overwrite: true
+
+  # [qbx]
   - action: download_file
     url: "https://codeload.github.com/qbox-project/safecracker/zip/9252ee803fbc7efd834e14d1b4334f6c3db084ee"
     path: "./tmp/dl/safecracker.zip"
@@ -631,8 +635,10 @@ tasks:
     dest: "./tmp/x/safecracker"
   - action: move_path
     src: "./tmp/x/safecracker/safecracker-9252ee803fbc7efd834e14d1b4334f6c3db084ee"
-    dest: "./resources/[standalone]/safecracker"
+    dest: "./resources/[qbx]/safecracker"
     overwrite: true
+
+  # [other]
   - action: download_file
     url: "https://github.com/itschip/screencapture/releases/download/v0.17.3/screencapture.zip"
     path: "./tmp/dl/screencapture.zip"
@@ -641,8 +647,10 @@ tasks:
     dest: "./tmp/x/screencapture"
   - action: move_path
     src: "./tmp/x/screencapture/screencapture"
-    dest: "./resources/[standalone]/screencapture"
+    dest: "./resources/[other]/screencapture"
     overwrite: true
+
+  # [qbx]
   - action: download_file
     url: "https://github.com/qbox-project/mhacking/releases/download/v0.2.1/mhacking.zip"
     path: "./tmp/dl/mhacking.zip"
@@ -651,8 +659,10 @@ tasks:
     dest: "./tmp/x/mhacking"
   - action: move_path
     src: "./tmp/x/mhacking"
-    dest: "./resources/[standalone]/mhacking"
+    dest: "./resources/[qbx]/mhacking"
     overwrite: true
+
+  # [other]
   - action: download_file
     url: "https://codeload.github.com/Scullyy/scully_emotemenu/zip/494cd18b8a381ff12fc603a0aae8a3968667177a"
     path: "./tmp/dl/scully_emotemenu.zip"
@@ -661,7 +671,7 @@ tasks:
     dest: "./tmp/x/scully_emotemenu"
   - action: move_path
     src: "./tmp/x/scully_emotemenu/scully_emotemenu-494cd18b8a381ff12fc603a0aae8a3968667177a"
-    dest: "./resources/[standalone]/scully_emotemenu"
+    dest: "./resources/[other]/scully_emotemenu"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/ultrahacx/ultra-voltlab/zip/f673755f710f6b1d3ef392979b0c71b98825de76"
@@ -671,8 +681,10 @@ tasks:
     dest: "./tmp/x/ultra-voltlab"
   - action: move_path
     src: "./tmp/x/ultra-voltlab/ultra-voltlab-f673755f710f6b1d3ef392979b0c71b98825de76"
-    dest: "./resources/[standalone]/ultra-voltlab"
+    dest: "./resources/[other]/ultra-voltlab"
     overwrite: true
+
+  # [renewed]
   - action: download_file
     url: "https://github.com/Renewed-Scripts/Renewed-Banking/releases/download/v2.1.4/Renewed-Banking.zip"
     path: "./tmp/dl/Renewed-Banking.zip"
@@ -681,8 +693,10 @@ tasks:
     dest: "./tmp/x/Renewed-Banking"
   - action: move_path
     src: "./tmp/x/Renewed-Banking/Renewed-Banking"
-    dest: "./resources/[standalone]/Renewed-Banking"
+    dest: "./resources/[renewed]/Renewed-Banking"
     overwrite: true
+
+  # [other]
   - action: download_file
     url: "https://github.com/iLLeniumStudios/illenium-appearance/releases/download/v5.7.0/illenium-appearance.zip"
     path: "./tmp/dl/illenium-appearance.zip"
@@ -691,7 +705,7 @@ tasks:
     dest: "./tmp/x/illenium-appearance"
   - action: move_path
     src: "./tmp/x/illenium-appearance/illenium-appearance"
-    dest: "./resources/[standalone]/illenium-appearance"
+    dest: "./resources/[other]/illenium-appearance"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/BaziForYou/MugShotBase64/zip/9fac1e8783f447666710a6518d4adef08f9cf300"
@@ -701,8 +715,10 @@ tasks:
     dest: "./tmp/x/MugShotBase64"
   - action: move_path
     src: "./tmp/x/MugShotBase64/MugShotBase64-9fac1e8783f447666710a6518d4adef08f9cf300/MugShotBase64"
-    dest: "./resources/[standalone]/MugShotBase64"
+    dest: "./resources/[other]/MugShotBase64"
     overwrite: true
+
+  # [renewed]
   - action: download_file
     url: "https://github.com/Renewed-Scripts/Renewed-Weathersync/releases/download/v1.1.8/Renewed-Weathersync.zip"
     path: "./tmp/dl/Renewed-Weathersync.zip"
@@ -711,8 +727,10 @@ tasks:
     dest: "./tmp/x/Renewed-Weathersync"
   - action: move_path
     src: "./tmp/x/Renewed-Weathersync/Renewed-Weathersync"
-    dest: "./resources/[standalone]/Renewed-Weathersync"
+    dest: "./resources/[renewed]/Renewed-Weathersync"
     overwrite: true
+
+  # [other]
   - action: download_file
     url: "https://github.com/xT-Development/xt-prison/releases/download/v1.4.9/xt-prison.zip"
     path: "./tmp/dl/xt-prison.zip"
@@ -721,7 +739,7 @@ tasks:
     dest: "./tmp/x/xt-prison"
   - action: move_path
     src: "./tmp/x/xt-prison/xt-prison"
-    dest: "./resources/[standalone]/xt-prison"
+    dest: "./resources/[other]/xt-prison"
     overwrite: true
   - action: download_file
     url: "https://github.com/QuantumMalice/vehiclehandler/releases/download/v1.4.7/vehiclehandler.zip"
@@ -731,7 +749,7 @@ tasks:
     dest: "./tmp/x/vehiclehandler"
   - action: move_path
     src: "./tmp/x/vehiclehandler/vehiclehandler"
-    dest: "./resources/[standalone]/vehiclehandler"
+    dest: "./resources/[other]/vehiclehandler"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Seekiii/nv_loadingscreen/zip/696e6c76326bb6f7771e0db082eb665d6a4b3ae9"
@@ -741,41 +759,41 @@ tasks:
     dest: "./tmp/x/nv_loadingscreen"
   - action: move_path
     src: "./tmp/x/nv_loadingscreen/nv_loadingscreen-696e6c76326bb6f7771e0db082eb665d6a4b3ae9"
-    dest: "./resources/[standalone]/nv_loadingscreen"
+    dest: "./resources/[other]/nv_loadingscreen"
     overwrite: true
   - action: replace_string
     mode: "literal"
-    file: "./resources/[standalone]/nv_loadingscreen/html/config.js"
+    file: "./resources/[other]/nv_loadingscreen/html/config.js"
     search: "var staff_team = \\[[\\s\\S]*?\\n\\]"
     replace: "var staff_team = []"
   - action: replace_string
     mode: "literal"
-    file: "./resources/[standalone]/nv_loadingscreen/html/config.js"
+    file: "./resources/[other]/nv_loadingscreen/html/config.js"
     search: "const showStaffTeam = true"
     replace: "const showStaffTeam = false"
   - action: replace_string
     mode: "literal"
-    file: "./resources/[standalone]/nv_loadingscreen/html/config.js"
+    file: "./resources/[other]/nv_loadingscreen/html/config.js"
     search: "const tipsConfig = \\[[\\s\\S]*?\\n\\];"
     replace: "const tipsConfig = [\n    {\n        title: \"Welcome to the city\",\n        text: \"New here? Type /tutorial once you have loaded in for a tour of the places worth knowing.\",\n        img: \"\",\n        timeout: 10\n    },\n    {\n        title: \"Your phone\",\n        text: \"Press F1 to open your phone. Messages, calls, banking, maps, garages and more are all in there.\",\n        img: \"\",\n        timeout: 10\n    },\n    {\n        title: \"Interacting\",\n        text: \"Hold Left Alt and look at people, vehicles and objects to see what you can do with them.\",\n        img: \"\",\n        timeout: 10\n    },\n    {\n        title: \"Getting a job\",\n        text: \"Visit City Hall for legal jobs, or look for job blips on the map. Press F10 to switch between your jobs.\",\n        img: \"\",\n        timeout: 10\n    },\n    {\n        title: \"Quick menus\",\n        text: \"Tab opens your inventory, Z opens the radial menu, and B buckles your seatbelt.\",\n        img: \"\",\n        timeout: 10\n    },\n];"
   - action: replace_string
     mode: "literal"
-    file: "./resources/[standalone]/nv_loadingscreen/html/config.js"
+    file: "./resources/[other]/nv_loadingscreen/html/config.js"
     search: "const name = \"[^\"\\n]*\""
     replace: "const name = \"<strong>YOUR</strong> SERVER\""
   - action: replace_string
     mode: "literal"
-    file: "./resources/[standalone]/nv_loadingscreen/html/config.js"
+    file: "./resources/[other]/nv_loadingscreen/html/config.js"
     search: "const underName = \"[^\"\\n]*\""
     replace: "const underName = \"ROLE<b>PLAY</b>\""
   - action: replace_string
     mode: "literal"
-    file: "./resources/[standalone]/nv_loadingscreen/html/config.js"
+    file: "./resources/[other]/nv_loadingscreen/html/config.js"
     search: "const desc = \"[^\"\\n]*\""
-    replace: "const desc = \"Change this text in resources/[standalone]/nv_loadingscreen/html/config.js\""
+    replace: "const desc = \"Change this text in resources/[other]/nv_loadingscreen/html/config.js\""
   - action: replace_string
     mode: "literal"
-    file: "./resources/[standalone]/nv_loadingscreen/html/config.js"
+    file: "./resources/[other]/nv_loadingscreen/html/config.js"
     search: "const discord = \"[^\"\\n]*\""
     replace: "const discord = \"\""
   - action: download_file
@@ -786,7 +804,7 @@ tasks:
     dest: "./tmp/x/ef_shops"
   - action: move_path
     src: "./tmp/x/ef_shops"
-    dest: "./resources/[standalone]/ef_shops"
+    dest: "./resources/[other]/ef_shops"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/jgscripts/jg-stress-addon/zip/7599c7bb9cfbee8dadaf2c01aebf644516095482"
@@ -796,7 +814,7 @@ tasks:
     dest: "./tmp/x/jg-stress-addon"
   - action: move_path
     src: "./tmp/x/jg-stress-addon/jg-stress-addon-7599c7bb9cfbee8dadaf2c01aebf644516095482"
-    dest: "./resources/[standalone]/jg-stress-addon"
+    dest: "./resources/[other]/jg-stress-addon"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/JustCxsper/cx-hud/zip/f397af6d76aca042ba07755f6ff39a33aeb47b6f"
@@ -806,7 +824,7 @@ tasks:
     dest: "./tmp/x/cx-hud"
   - action: move_path
     src: "./tmp/x/cx-hud/cx-hud-f397af6d76aca042ba07755f6ff39a33aeb47b6f"
-    dest: "./resources/[standalone]/cx-hud"
+    dest: "./resources/[other]/cx-hud"
     overwrite: true
   - action: download_file
     url: "https://github.com/Manason/mana_audio/releases/download/v1.1.1/mana_audio.zip"
@@ -816,10 +834,8 @@ tasks:
     dest: "./tmp/x/mana_audio"
   - action: move_path
     src: "./tmp/x/mana_audio/mana_audio"
-    dest: "./resources/[standalone]/mana_audio"
+    dest: "./resources/[other]/mana_audio"
     overwrite: true
-
-  # [assets]
   - action: download_file
     url: "https://codeload.github.com/Lorenc95/pillbox/zip/8b0f64cd64e86d1d0f4d48f96d74b8a74724a1fd"
     path: "./tmp/dl/pillbox.zip"
@@ -828,10 +844,8 @@ tasks:
     dest: "./tmp/x/pillbox"
   - action: move_path
     src: "./tmp/x/pillbox/pillbox-8b0f64cd64e86d1d0f4d48f96d74b8a74724a1fd"
-    dest: "./resources/[assets]/pillbox"
+    dest: "./resources/[other]/pillbox"
     overwrite: true
-
-  # [libs]
   - action: download_file
     url: "https://github.com/TheOrderFivem/community_bridge/releases/download/0.13.6/community_bridge.zip"
     path: "./tmp/dl/community_bridge.zip"
@@ -840,8 +854,10 @@ tasks:
     dest: "./tmp/x/community_bridge"
   - action: move_path
     src: "./tmp/x/community_bridge/community_bridge"
-    dest: "./resources/[libs]/community_bridge"
+    dest: "./resources/[other]/community_bridge"
     overwrite: true
+
+  # [jimathy]
   - action: download_file
     url: "https://github.com/jimathy/jim_bridge/releases/download/v2.1.09/jim_bridge-2.1.09.zip"
     path: "./tmp/dl/jim_bridge.zip"
@@ -850,8 +866,10 @@ tasks:
     dest: "./tmp/x/jim_bridge"
   - action: move_path
     src: "./tmp/x/jim_bridge/jim_bridge"
-    dest: "./resources/[libs]/jim_bridge"
+    dest: "./resources/[jimathy]/jim_bridge"
     overwrite: true
+
+  # [samuel]
   - action: download_file
     url: "https://codeload.github.com/Samuels-Development/sd_lib/zip/a009ce95c1dfe21edd2005ea86a0640ec8544195"
     path: "./tmp/dl/sd_lib.zip"
@@ -860,8 +878,10 @@ tasks:
     dest: "./tmp/x/sd_lib"
   - action: move_path
     src: "./tmp/x/sd_lib/sd_lib-a009ce95c1dfe21edd2005ea86a0640ec8544195"
-    dest: "./resources/[libs]/sd_lib"
+    dest: "./resources/[samuel]/sd_lib"
     overwrite: true
+
+  # [bytelabs]
   - action: download_file
     url: "https://codeload.github.com/Byte-Labs-Studio/bl_bridge/zip/cf425c651ff4a6cbfe232f004d017a9c4231f700"
     path: "./tmp/dl/bl_bridge.zip"
@@ -870,8 +890,10 @@ tasks:
     dest: "./tmp/x/bl_bridge"
   - action: move_path
     src: "./tmp/x/bl_bridge/bl_bridge-cf425c651ff4a6cbfe232f004d017a9c4231f700"
-    dest: "./resources/[libs]/bl_bridge"
+    dest: "./resources/[bytelabs]/bl_bridge"
     overwrite: true
+
+  # [projectsloth]
   - action: download_file
     url: "https://codeload.github.com/Project-Sloth/ps_lib/zip/03ef1861d34a977b4374b4cf20bbaa806e154833"
     path: "./tmp/dl/ps_lib.zip"
@@ -880,10 +902,12 @@ tasks:
     dest: "./tmp/x/ps_lib"
   - action: move_path
     src: "./tmp/x/ps_lib/ps_lib-03ef1861d34a977b4374b4cf20bbaa806e154833"
-    dest: "./resources/[libs]/ps_lib"
+    dest: "./resources/[projectsloth]/ps_lib"
     overwrite: true
   - action: query_database
-    file: "./resources/[libs]/ps_lib/modules/ORM/server/orm.sql"
+    file: "./resources/[projectsloth]/ps_lib/modules/ORM/server/orm.sql"
+
+  # [other]
   - action: download_file
     url: "https://github.com/mkafrin/PolyZone/releases/download/v2.6.2/PolyZone.zip"
     path: "./tmp/dl/PolyZone.zip"
@@ -892,7 +916,7 @@ tasks:
     dest: "./tmp/x/PolyZone"
   - action: move_path
     src: "./tmp/x/PolyZone"
-    dest: "./resources/[libs]/PolyZone"
+    dest: "./resources/[other]/PolyZone"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/qbcore-framework/qb-interior/zip/0af85e04673eeee832dd607b8972fe02e9795e72"
@@ -902,8 +926,10 @@ tasks:
     dest: "./tmp/x/qb-interior"
   - action: move_path
     src: "./tmp/x/qb-interior/qb-interior-0af85e04673eeee832dd607b8972fe02e9795e72"
-    dest: "./resources/[libs]/qb-interior"
+    dest: "./resources/[other]/qb-interior"
     overwrite: true
+
+  # [bytelabs]
   - action: download_file
     url: "https://github.com/Byte-Labs-Studio/bl_ui/releases/download/v2.1.0/bl_ui.zip"
     path: "./tmp/dl/bl_ui.zip"
@@ -912,7 +938,7 @@ tasks:
     dest: "./tmp/x/bl_ui"
   - action: move_path
     src: "./tmp/x/bl_ui/bl_ui"
-    dest: "./resources/[libs]/bl_ui"
+    dest: "./resources/[bytelabs]/bl_ui"
     overwrite: true
   - action: download_file
     url: "https://github.com/Byte-Labs-Studio/bl_dialog/releases/download/v1.1.0/bl_dialog.zip"
@@ -922,8 +948,10 @@ tasks:
     dest: "./tmp/x/bl_dialog"
   - action: move_path
     src: "./tmp/x/bl_dialog"
-    dest: "./resources/[libs]/bl_dialog"
+    dest: "./resources/[bytelabs]/bl_dialog"
     overwrite: true
+
+  # [samuel]
   - action: download_file
     url: "https://github.com/Samuels-Development/sd-interact/releases/download/v1.0.2/sd-interact.zip"
     path: "./tmp/dl/sd-interact.zip"
@@ -932,10 +960,8 @@ tasks:
     dest: "./tmp/x/sd-interact"
   - action: move_path
     src: "./tmp/x/sd-interact/sd-interact"
-    dest: "./resources/[libs]/sd-interact"
+    dest: "./resources/[samuel]/sd-interact"
     overwrite: true
-
-  # [phone]
   - action: download_file
     url: "https://github.com/Samuels-Development/sd-phone/releases/download/v1.1.2/sd-phone.zip"
     path: "./tmp/dl/sd-phone.zip"
@@ -944,7 +970,7 @@ tasks:
     dest: "./tmp/x/sd-phone"
   - action: move_path
     src: "./tmp/x/sd-phone/sd-phone"
-    dest: "./resources/[phone]/sd-phone"
+    dest: "./resources/[samuel]/sd-phone"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Samuels-Development/sd-phone-props/zip/7252bdefd3d147c9d1c928be6b81cfdb0357f287"
@@ -954,7 +980,7 @@ tasks:
     dest: "./tmp/x/sd-phone-props"
   - action: move_path
     src: "./tmp/x/sd-phone-props/sd-phone-props-7252bdefd3d147c9d1c928be6b81cfdb0357f287"
-    dest: "./resources/[phone]/sd-phone-props"
+    dest: "./resources/[samuel]/sd-phone-props"
     overwrite: true
   - action: download_file
     url: "https://github.com/Samuels-Development/sd-tablet/releases/download/v1.0.8/sd-tablet.zip"
@@ -964,7 +990,7 @@ tasks:
     dest: "./tmp/x/sd-tablet"
   - action: move_path
     src: "./tmp/x/sd-tablet/sd-tablet"
-    dest: "./resources/[phone]/sd-tablet"
+    dest: "./resources/[samuel]/sd-tablet"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Samuels-Development/sd-tablet-props/zip/c45d4baf5888f09353c0cf0052aff240c9b5a544"
@@ -974,10 +1000,10 @@ tasks:
     dest: "./tmp/x/sd-tablet-props"
   - action: move_path
     src: "./tmp/x/sd-tablet-props/sd-tablet-props-c45d4baf5888f09353c0cf0052aff240c9b5a544"
-    dest: "./resources/[phone]/sd-tablet-props"
+    dest: "./resources/[samuel]/sd-tablet-props"
     overwrite: true
 
-  # [admin]
+  # [projectsloth]
   - action: download_file
     url: "https://codeload.github.com/Project-Sloth/ps-adminmenu/zip/5157d513e2cd22e6d04305643aaa806106db6523"
     path: "./tmp/dl/ps-adminmenu.zip"
@@ -986,8 +1012,10 @@ tasks:
     dest: "./tmp/x/ps-adminmenu"
   - action: move_path
     src: "./tmp/x/ps-adminmenu/ps-adminmenu-5157d513e2cd22e6d04305643aaa806106db6523"
-    dest: "./resources/[admin]/ps-adminmenu"
+    dest: "./resources/[projectsloth]/ps-adminmenu"
     overwrite: true
+
+  # [samuel]
   - action: download_file
     url: "https://github.com/Samuels-Development/sd-itemspawner/releases/download/v1.0.0/sd-itemspawner-v1.0.0.zip"
     path: "./tmp/dl/sd-itemspawner.zip"
@@ -996,8 +1024,10 @@ tasks:
     dest: "./tmp/x/sd-itemspawner"
   - action: move_path
     src: "./tmp/x/sd-itemspawner/sd-itemspawner"
-    dest: "./resources/[admin]/sd-itemspawner"
+    dest: "./resources/[samuel]/sd-itemspawner"
     overwrite: true
+
+  # [other]
   - action: download_file
     url: "https://github.com/SwisserDev/sws-report/releases/download/v2.0.0/sws-report-v2.0.0.zip"
     path: "./tmp/dl/sws-report.zip"
@@ -1006,10 +1036,10 @@ tasks:
     dest: "./tmp/x/sws-report"
   - action: move_path
     src: "./tmp/x/sws-report"
-    dest: "./resources/[admin]/sws-report"
+    dest: "./resources/[other]/sws-report"
     overwrite: true
   - action: query_database
-    file: "./resources/[admin]/sws-report/sql/install.sql"
+    file: "./resources/[other]/sws-report/sql/install.sql"
   - action: download_file
     url: "https://github.com/Maximus7474/mps-cfx-db-backuper/releases/download/v1.0.0/mps-cfx-db-backuper.zip"
     path: "./tmp/dl/mps-cfx-db-backuper.zip"
@@ -1018,10 +1048,10 @@ tasks:
     dest: "./tmp/x/mps-cfx-db-backuper"
   - action: move_path
     src: "./tmp/x/mps-cfx-db-backuper"
-    dest: "./resources/[admin]/mps-cfx-db-backuper"
+    dest: "./resources/[other]/mps-cfx-db-backuper"
     overwrite: true
 
-  # [police]
+  # [projectsloth]
   - action: download_file
     url: "https://codeload.github.com/Project-Sloth/ps-dispatch/zip/d488316ae7f579740c93f8bd873fc552a48a7038"
     path: "./tmp/dl/ps-dispatch.zip"
@@ -1030,7 +1060,7 @@ tasks:
     dest: "./tmp/x/ps-dispatch"
   - action: move_path
     src: "./tmp/x/ps-dispatch/ps-dispatch-d488316ae7f579740c93f8bd873fc552a48a7038"
-    dest: "./resources/[police]/ps-dispatch"
+    dest: "./resources/[projectsloth]/ps-dispatch"
     overwrite: true
   - action: download_file
     url: "https://github.com/Project-Sloth/ps-mdt/releases/download/3.1.4/ps-mdt-3.1.4.zip"
@@ -1040,25 +1070,27 @@ tasks:
     dest: "./tmp/x/ps-mdt"
   - action: move_path
     src: "./tmp/x/ps-mdt/ps-mdt"
-    dest: "./resources/[police]/ps-mdt"
+    dest: "./resources/[projectsloth]/ps-mdt"
     overwrite: true
   - action: replace_string
     mode: "literal"
-    file: "./resources/[police]/ps-mdt/sql/qbx.sql"
+    file: "./resources/[projectsloth]/ps-mdt/sql/qbx.sql"
     search: "END\\s*//\\s*\\r?\\n\\s*DELIMITER\\s*;"
     replace: "END;"
   - action: replace_string
     mode: "literal"
-    file: "./resources/[police]/ps-mdt/sql/qbx.sql"
+    file: "./resources/[projectsloth]/ps-mdt/sql/qbx.sql"
     search: "DELIMITER\\s*//\\s*\\r?\\n"
     replace: ""
   - action: replace_string
     mode: "literal"
-    file: "./resources/[police]/ps-mdt/sql/qbx.sql"
+    file: "./resources/[projectsloth]/ps-mdt/sql/qbx.sql"
     search: "NO_AUTO_CREATE_USER,?"
     replace: ""
   - action: query_database
-    file: "./resources/[police]/ps-mdt/sql/qbx.sql"
+    file: "./resources/[projectsloth]/ps-mdt/sql/qbx.sql"
+
+  # [samuel]
   - action: download_file
     url: "https://github.com/Samuels-Development/sd-policeradar/releases/download/v3.0.3/sd-policeradar-v3.0.3.zip"
     path: "./tmp/dl/sd-policeradar.zip"
@@ -1067,7 +1099,7 @@ tasks:
     dest: "./tmp/x/sd-policeradar"
   - action: move_path
     src: "./tmp/x/sd-policeradar/sd-policeradar"
-    dest: "./resources/[police]/sd-policeradar"
+    dest: "./resources/[samuel]/sd-policeradar"
     overwrite: true
   - action: download_file
     url: "https://github.com/Samuels-Development/sd-policetape/releases/download/v1.0.2/sd-policetape.zip"
@@ -1077,8 +1109,10 @@ tasks:
     dest: "./tmp/x/sd-policetape"
   - action: move_path
     src: "./tmp/x/sd-policetape/sd-policetape"
-    dest: "./resources/[police]/sd-policetape"
+    dest: "./resources/[samuel]/sd-policetape"
     overwrite: true
+
+  # [randolio]
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_fingerprint/zip/dd35936646f76f945266c173961e7b66bbf70238"
     path: "./tmp/dl/randol_fingerprint.zip"
@@ -1087,10 +1121,8 @@ tasks:
     dest: "./tmp/x/randol_fingerprint"
   - action: move_path
     src: "./tmp/x/randol_fingerprint/randol_fingerprint-dd35936646f76f945266c173961e7b66bbf70238"
-    dest: "./resources/[police]/randol_fingerprint"
+    dest: "./resources/[randolio]/randol_fingerprint"
     overwrite: true
-
-  # [ems]
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_pulsecheck/zip/d43edff8affc80c6df6c32c21caf37594e198fba"
     path: "./tmp/dl/randol_pulsecheck.zip"
@@ -1099,7 +1131,7 @@ tasks:
     dest: "./tmp/x/randol_pulsecheck"
   - action: move_path
     src: "./tmp/x/randol_pulsecheck/randol_pulsecheck-d43edff8affc80c6df6c32c21caf37594e198fba"
-    dest: "./resources/[ems]/randol_pulsecheck"
+    dest: "./resources/[randolio]/randol_pulsecheck"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_grandma/zip/7a0dd8d033c4d36fbe090f03671bbb3aec915a4d"
@@ -1109,8 +1141,10 @@ tasks:
     dest: "./tmp/x/randol_grandma"
   - action: move_path
     src: "./tmp/x/randol_grandma/randol_grandma-7a0dd8d033c4d36fbe090f03671bbb3aec915a4d"
-    dest: "./resources/[ems]/randol_grandma"
+    dest: "./resources/[randolio]/randol_grandma"
     overwrite: true
+
+  # [gldnrmz]
   - action: download_file
     url: "https://codeload.github.com/GLDNRMZ/gldnrmz-aidoc/zip/3e486c3423066dfd90b3512061668a196d50bfb7"
     path: "./tmp/dl/gldnrmz-aidoc.zip"
@@ -1119,10 +1153,10 @@ tasks:
     dest: "./tmp/x/gldnrmz-aidoc"
   - action: move_path
     src: "./tmp/x/gldnrmz-aidoc/gldnrmz-aidoc-3e486c3423066dfd90b3512061668a196d50bfb7"
-    dest: "./resources/[ems]/gldnrmz-aidoc"
+    dest: "./resources/[gldnrmz]/gldnrmz-aidoc"
     overwrite: true
 
-  # [jobs]
+  # [randolio]
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_pizzajob/zip/a1a7cc1ede8a0a2c9bdda0c72dd72a79067324cc"
     path: "./tmp/dl/randol_pizzajob.zip"
@@ -1131,7 +1165,7 @@ tasks:
     dest: "./tmp/x/randol_pizzajob"
   - action: move_path
     src: "./tmp/x/randol_pizzajob/randol_pizzajob-a1a7cc1ede8a0a2c9bdda0c72dd72a79067324cc"
-    dest: "./resources/[jobs]/randol_pizzajob"
+    dest: "./resources/[randolio]/randol_pizzajob"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_burgershot/zip/7c85ab98a8de012f021c119e0069b0aabbf976ae"
@@ -1141,7 +1175,7 @@ tasks:
     dest: "./tmp/x/randol_burgershot"
   - action: move_path
     src: "./tmp/x/randol_burgershot/randol_burgershot-7c85ab98a8de012f021c119e0069b0aabbf976ae"
-    dest: "./resources/[jobs]/randol_burgershot"
+    dest: "./resources/[randolio]/randol_burgershot"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_cityworker/zip/63361ecc3c0b04ad4d31fac4df446b3298c61d2a"
@@ -1151,7 +1185,7 @@ tasks:
     dest: "./tmp/x/randol_cityworker"
   - action: move_path
     src: "./tmp/x/randol_cityworker/randol_cityworker-63361ecc3c0b04ad4d31fac4df446b3298c61d2a"
-    dest: "./resources/[jobs]/randol_cityworker"
+    dest: "./resources/[randolio]/randol_cityworker"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_newspaper/zip/b5eaef0fa55408bc7484ddecba01e6b0bb911e6a"
@@ -1161,7 +1195,7 @@ tasks:
     dest: "./tmp/x/randol_newspaper"
   - action: move_path
     src: "./tmp/x/randol_newspaper/randol_newspaper-b5eaef0fa55408bc7484ddecba01e6b0bb911e6a"
-    dest: "./resources/[jobs]/randol_newspaper"
+    dest: "./resources/[randolio]/randol_newspaper"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_cargo/zip/666359c99203aae2b80b25b33b1866107138feed"
@@ -1171,7 +1205,7 @@ tasks:
     dest: "./tmp/x/randol_cargo"
   - action: move_path
     src: "./tmp/x/randol_cargo/randol_cargo-666359c99203aae2b80b25b33b1866107138feed"
-    dest: "./resources/[jobs]/randol_cargo"
+    dest: "./resources/[randolio]/randol_cargo"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_trucking/zip/09408992d9c640f97d3844a787ebb5017b668058"
@@ -1181,8 +1215,10 @@ tasks:
     dest: "./tmp/x/randol_trucking"
   - action: move_path
     src: "./tmp/x/randol_trucking/randol_trucking-09408992d9c640f97d3844a787ebb5017b668058"
-    dest: "./resources/[jobs]/randol_trucking"
+    dest: "./resources/[randolio]/randol_trucking"
     overwrite: true
+
+  # [gldnrmz]
   - action: download_file
     url: "https://codeload.github.com/GLDNRMZ/gldnrmz-housekeeper/zip/212113582f870e3b7d63c46e31f07f64f63e8ecc"
     path: "./tmp/dl/gldnrmz-housekeeper.zip"
@@ -1191,7 +1227,7 @@ tasks:
     dest: "./tmp/x/gldnrmz-housekeeper"
   - action: move_path
     src: "./tmp/x/gldnrmz-housekeeper/gldnrmz-housekeeper-212113582f870e3b7d63c46e31f07f64f63e8ecc"
-    dest: "./resources/[jobs]/gldnrmz-housekeeper"
+    dest: "./resources/[gldnrmz]/gldnrmz-housekeeper"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/GLDNRMZ/gldnrmz-greenskeeper/zip/8462760e9bc66ea7dff84968959952e0e23f11f4"
@@ -1201,8 +1237,10 @@ tasks:
     dest: "./tmp/x/gldnrmz-greenskeeper"
   - action: move_path
     src: "./tmp/x/gldnrmz-greenskeeper/gldnrmz-greenskeeper-8462760e9bc66ea7dff84968959952e0e23f11f4"
-    dest: "./resources/[jobs]/gldnrmz-greenskeeper"
+    dest: "./resources/[gldnrmz]/gldnrmz-greenskeeper"
     overwrite: true
+
+  # [jimathy]
   - action: download_file
     url: "https://github.com/jimathy/jim-mining/releases/download/v3.0.12/jim-mining-3.0.12.zip"
     path: "./tmp/dl/jim-mining.zip"
@@ -1211,7 +1249,7 @@ tasks:
     dest: "./tmp/x/jim-mining"
   - action: move_path
     src: "./tmp/x/jim-mining/jim-mining"
-    dest: "./resources/[jobs]/jim-mining"
+    dest: "./resources/[jimathy]/jim-mining"
     overwrite: true
   - action: download_file
     url: "https://github.com/jimathy/jim-recycle/releases/download/v3.1.0/jim-recycle-3.1.0.zip"
@@ -1221,8 +1259,10 @@ tasks:
     dest: "./tmp/x/jim-recycle"
   - action: move_path
     src: "./tmp/x/jim-recycle/jim-recycle"
-    dest: "./resources/[jobs]/jim-recycle"
+    dest: "./resources/[jimathy]/jim-recycle"
     overwrite: true
+
+  # [other]
   - action: download_file
     url: "https://codeload.github.com/wasabirobby/wasabi_fishing/zip/93081d6d2399a64bb97b767b40e3d553d18db342"
     path: "./tmp/dl/wasabi_fishing.zip"
@@ -1231,8 +1271,10 @@ tasks:
     dest: "./tmp/x/wasabi_fishing"
   - action: move_path
     src: "./tmp/x/wasabi_fishing/wasabi_fishing-93081d6d2399a64bb97b767b40e3d553d18db342"
-    dest: "./resources/[jobs]/wasabi_fishing"
+    dest: "./resources/[other]/wasabi_fishing"
     overwrite: true
+
+  # [samuel]
   - action: download_file
     url: "https://codeload.github.com/Samuels-Development/sd-levels/zip/d822c0119fec7ad8a9b2bba00dd4b8f66c74c6a5"
     path: "./tmp/dl/sd-levels.zip"
@@ -1241,10 +1283,10 @@ tasks:
     dest: "./tmp/x/sd-levels"
   - action: move_path
     src: "./tmp/x/sd-levels/sd-levels-d822c0119fec7ad8a9b2bba00dd4b8f66c74c6a5"
-    dest: "./resources/[jobs]/sd-levels"
+    dest: "./resources/[samuel]/sd-levels"
     overwrite: true
 
-  # [crime]
+  # [randolio]
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_carheist/zip/858842631a8057687dbe94742815f1ba9a4c1a18"
     path: "./tmp/dl/randol_carheist.zip"
@@ -1253,7 +1295,7 @@ tasks:
     dest: "./tmp/x/randol_carheist"
   - action: move_path
     src: "./tmp/x/randol_carheist/randol_carheist-858842631a8057687dbe94742815f1ba9a4c1a18"
-    dest: "./resources/[crime]/randol_carheist"
+    dest: "./resources/[randolio]/randol_carheist"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_subheist/zip/b6e39695b28f23216f7cf6f460ab6c33cca5a24c"
@@ -1263,7 +1305,7 @@ tasks:
     dest: "./tmp/x/randol_subheist"
   - action: move_path
     src: "./tmp/x/randol_subheist/randol_subheist-b6e39695b28f23216f7cf6f460ab6c33cca5a24c"
-    dest: "./resources/[crime]/randol_subheist"
+    dest: "./resources/[randolio]/randol_subheist"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_moneywash/zip/2dc34d9045516d1e5d57fc3024d284b2265b4a2b"
@@ -1273,7 +1315,7 @@ tasks:
     dest: "./tmp/x/randol_moneywash"
   - action: move_path
     src: "./tmp/x/randol_moneywash/randol_moneywash-2dc34d9045516d1e5d57fc3024d284b2265b4a2b"
-    dest: "./resources/[crime]/randol_moneywash"
+    dest: "./resources/[randolio]/randol_moneywash"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_pickpocket/zip/d4357ed025f60a04de411df63111fa82331e6494"
@@ -1283,7 +1325,7 @@ tasks:
     dest: "./tmp/x/randol_pickpocket"
   - action: move_path
     src: "./tmp/x/randol_pickpocket/randol_pickpocket-d4357ed025f60a04de411df63111fa82331e6494"
-    dest: "./resources/[crime]/randol_pickpocket"
+    dest: "./resources/[randolio]/randol_pickpocket"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_vehhack/zip/bcb1a3bb3d8ec7ec63a761ee4729aefd814627b6"
@@ -1293,7 +1335,7 @@ tasks:
     dest: "./tmp/x/randol_vehhack"
   - action: move_path
     src: "./tmp/x/randol_vehhack/randol_vehhack-bcb1a3bb3d8ec7ec63a761ee4729aefd814627b6"
-    dest: "./resources/[crime]/randol_vehhack"
+    dest: "./resources/[randolio]/randol_vehhack"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_exporting/zip/a32300cd4a679a0c7f4e22ff808074b899c74a7f"
@@ -1303,7 +1345,7 @@ tasks:
     dest: "./tmp/x/randol_exporting"
   - action: move_path
     src: "./tmp/x/randol_exporting/randol_exporting-a32300cd4a679a0c7f4e22ff808074b899c74a7f"
-    dest: "./resources/[crime]/randol_exporting"
+    dest: "./resources/[randolio]/randol_exporting"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_meth/zip/12c6387a674cd9e9e02f737b08437b4559d525d9"
@@ -1313,8 +1355,10 @@ tasks:
     dest: "./tmp/x/randol_meth"
   - action: move_path
     src: "./tmp/x/randol_meth/randol_meth-12c6387a674cd9e9e02f737b08437b4559d525d9"
-    dest: "./resources/[crime]/randol_meth"
+    dest: "./resources/[randolio]/randol_meth"
     overwrite: true
+
+  # [samuel]
   - action: download_file
     url: "https://github.com/Samuels-Development/sd-trapphone/releases/download/v1.0.1/sd-trapphone.zip"
     path: "./tmp/dl/sd-trapphone.zip"
@@ -1323,7 +1367,7 @@ tasks:
     dest: "./tmp/x/sd-trapphone"
   - action: move_path
     src: "./tmp/x/sd-trapphone/sd-trapphone"
-    dest: "./resources/[crime]/sd-trapphone"
+    dest: "./resources/[samuel]/sd-trapphone"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Samuels-Development/sd-parceltheft/zip/2240c033e0c0ecb3796e4e4a9d1e991ab9c0ae4f"
@@ -1333,8 +1377,10 @@ tasks:
     dest: "./tmp/x/sd-parceltheft"
   - action: move_path
     src: "./tmp/x/sd-parceltheft/sd-parceltheft-2240c033e0c0ecb3796e4e4a9d1e991ab9c0ae4f"
-    dest: "./resources/[crime]/sd-parceltheft"
+    dest: "./resources/[samuel]/sd-parceltheft"
     overwrite: true
+
+  # [bytelabs]
   - action: download_file
     url: "https://codeload.github.com/Byte-Labs-Studio/bl_houserobbery/zip/9ddd86c39b610d5addcf9877f4078eaab74b7920"
     path: "./tmp/dl/bl_houserobbery.zip"
@@ -1343,8 +1389,10 @@ tasks:
     dest: "./tmp/x/bl_houserobbery"
   - action: move_path
     src: "./tmp/x/bl_houserobbery/bl_houserobbery-9ddd86c39b610d5addcf9877f4078eaab74b7920"
-    dest: "./resources/[crime]/bl_houserobbery"
+    dest: "./resources/[bytelabs]/bl_houserobbery"
     overwrite: true
+
+  # [other]
   - action: download_file
     url: "https://codeload.github.com/Peak-Studios/peak-sprays/zip/d4668f076f3be26d96d10a21288fca1e158d4c0f"
     path: "./tmp/dl/peak-sprays.zip"
@@ -1353,10 +1401,12 @@ tasks:
     dest: "./tmp/x/peak-sprays"
   - action: move_path
     src: "./tmp/x/peak-sprays/peak-sprays-d4668f076f3be26d96d10a21288fca1e158d4c0f"
-    dest: "./resources/[crime]/peak-sprays"
+    dest: "./resources/[other]/peak-sprays"
     overwrite: true
   - action: query_database
-    file: "./resources/[crime]/peak-sprays/install/install.sql"
+    file: "./resources/[other]/peak-sprays/install/install.sql"
+
+  # [gldnrmz]
   - action: download_file
     url: "https://codeload.github.com/GLDNRMZ/gldnrmz-hostage/zip/34c09faf9fcbc08818cb922c2d0a2bd1cdbb26ad"
     path: "./tmp/dl/gldnrmz-hostage.zip"
@@ -1365,7 +1415,7 @@ tasks:
     dest: "./tmp/x/gldnrmz-hostage"
   - action: move_path
     src: "./tmp/x/gldnrmz-hostage/gldnrmz-hostage-34c09faf9fcbc08818cb922c2d0a2bd1cdbb26ad"
-    dest: "./resources/[crime]/gldnrmz-hostage"
+    dest: "./resources/[gldnrmz]/gldnrmz-hostage"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/GLDNRMZ/gldnrmz-dumpsters/zip/ac4507111da9b3f26eb485f8f70fe09953cfe582"
@@ -1375,7 +1425,7 @@ tasks:
     dest: "./tmp/x/gldnrmz-dumpsters"
   - action: move_path
     src: "./tmp/x/gldnrmz-dumpsters/gldnrmz-dumpsters-ac4507111da9b3f26eb485f8f70fe09953cfe582"
-    dest: "./resources/[crime]/gldnrmz-dumpsters"
+    dest: "./resources/[gldnrmz]/gldnrmz-dumpsters"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/GLDNRMZ/gldnrmz-buyers/zip/023bb69dabadcca740bbb55b93b30bcbc4e8a4ef"
@@ -1385,10 +1435,10 @@ tasks:
     dest: "./tmp/x/gldnrmz-buyers"
   - action: move_path
     src: "./tmp/x/gldnrmz-buyers/gldnrmz-buyers-023bb69dabadcca740bbb55b93b30bcbc4e8a4ef"
-    dest: "./resources/[crime]/gldnrmz-buyers"
+    dest: "./resources/[gldnrmz]/gldnrmz-buyers"
     overwrite: true
 
-  # [activities]
+  # [randolio]
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_skydiving/zip/859ed40257327f4d3d1ca5ed23c3b9c35055bb29"
     path: "./tmp/dl/randol_skydiving.zip"
@@ -1397,7 +1447,7 @@ tasks:
     dest: "./tmp/x/randol_skydiving"
   - action: move_path
     src: "./tmp/x/randol_skydiving/randol_skydiving-859ed40257327f4d3d1ca5ed23c3b9c35055bb29"
-    dest: "./resources/[activities]/randol_skydiving"
+    dest: "./resources/[randolio]/randol_skydiving"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_carmeet/zip/a4f88276e9176f53c8d46a4bb341d44b0e92c580"
@@ -1407,7 +1457,7 @@ tasks:
     dest: "./tmp/x/randol_carmeet"
   - action: move_path
     src: "./tmp/x/randol_carmeet/randol_carmeet-a4f88276e9176f53c8d46a4bb341d44b0e92c580"
-    dest: "./resources/[activities]/randol_carmeet"
+    dest: "./resources/[randolio]/randol_carmeet"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_ghosthunting/zip/db5ff3551766993f8727e32be2b488bb9a4b655f"
@@ -1417,7 +1467,7 @@ tasks:
     dest: "./tmp/x/randol_ghosthunting"
   - action: move_path
     src: "./tmp/x/randol_ghosthunting/randol_ghosthunting-db5ff3551766993f8727e32be2b488bb9a4b655f"
-    dest: "./resources/[activities]/randol_ghosthunting"
+    dest: "./resources/[randolio]/randol_ghosthunting"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_gscache/zip/20c035586a0a176b25d52a66ca47439a0ba29bd4"
@@ -1427,7 +1477,7 @@ tasks:
     dest: "./tmp/x/randol_gscache"
   - action: move_path
     src: "./tmp/x/randol_gscache/randol_gscache-20c035586a0a176b25d52a66ca47439a0ba29bd4"
-    dest: "./resources/[activities]/randol_gscache"
+    dest: "./resources/[randolio]/randol_gscache"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_lanterns/zip/b7025c1853268cb31833453a6ea537d0c6b822ec"
@@ -1437,8 +1487,10 @@ tasks:
     dest: "./tmp/x/randol_lanterns"
   - action: move_path
     src: "./tmp/x/randol_lanterns/randol_lanterns-b7025c1853268cb31833453a6ea537d0c6b822ec"
-    dest: "./resources/[activities]/randol_lanterns"
+    dest: "./resources/[randolio]/randol_lanterns"
     overwrite: true
+
+  # [gldnrmz]
   - action: download_file
     url: "https://codeload.github.com/GLDNRMZ/gldnrmz-clawmachine/zip/25a62e71a58ab82cd7cedd3b95021a9229283dcd"
     path: "./tmp/dl/gldnrmz-clawmachine.zip"
@@ -1447,8 +1499,10 @@ tasks:
     dest: "./tmp/x/gldnrmz-clawmachine"
   - action: move_path
     src: "./tmp/x/gldnrmz-clawmachine/gldnrmz-clawmachine-25a62e71a58ab82cd7cedd3b95021a9229283dcd"
-    dest: "./resources/[activities]/gldnrmz-clawmachine"
+    dest: "./resources/[gldnrmz]/gldnrmz-clawmachine"
     overwrite: true
+
+  # [snipe]
   - action: download_file
     url: "https://codeload.github.com/snipe-scripts/snipe-boombox/zip/ab08fe6999b929e3746c44672a9a98e6de306c71"
     path: "./tmp/dl/snipe-boombox.zip"
@@ -1457,7 +1511,7 @@ tasks:
     dest: "./tmp/x/snipe-boombox"
   - action: move_path
     src: "./tmp/x/snipe-boombox/snipe-boombox-ab08fe6999b929e3746c44672a9a98e6de306c71"
-    dest: "./resources/[activities]/snipe-boombox"
+    dest: "./resources/[snipe]/snipe-boombox"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/snipe-scripts/snipe-carrental/zip/dc4dd55308d8ff90906dde3a57b7842a46bbf618"
@@ -1467,10 +1521,10 @@ tasks:
     dest: "./tmp/x/snipe-carrental"
   - action: move_path
     src: "./tmp/x/snipe-carrental/snipe-carrental-dc4dd55308d8ff90906dde3a57b7842a46bbf618"
-    dest: "./resources/[activities]/snipe-carrental"
+    dest: "./resources/[snipe]/snipe-carrental"
     overwrite: true
 
-  # [qol]
+  # [randolio]
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_tutorial/zip/707d19984d801498ad3dee8f5a6313d5603c02ff"
     path: "./tmp/dl/randol_tutorial.zip"
@@ -1479,8 +1533,10 @@ tasks:
     dest: "./tmp/x/randol_tutorial"
   - action: move_path
     src: "./tmp/x/randol_tutorial/randol_tutorial-707d19984d801498ad3dee8f5a6313d5603c02ff"
-    dest: "./resources/[qol]/randol_tutorial"
+    dest: "./resources/[randolio]/randol_tutorial"
     overwrite: true
+
+  # [gldnrmz]
   - action: download_file
     url: "https://codeload.github.com/GLDNRMZ/gldnrmz-openables/zip/fdb8e57fd4187623c23b4255aa1db3ef826e5e64"
     path: "./tmp/dl/gldnrmz-openables.zip"
@@ -1489,7 +1545,7 @@ tasks:
     dest: "./tmp/x/gldnrmz-openables"
   - action: move_path
     src: "./tmp/x/gldnrmz-openables/gldnrmz-openables-fdb8e57fd4187623c23b4255aa1db3ef826e5e64"
-    dest: "./resources/[qol]/gldnrmz-openables"
+    dest: "./resources/[gldnrmz]/gldnrmz-openables"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/GLDNRMZ/gldnrmz-elevators/zip/8e12f0196227ded4096a1f04086d3260f66f547d"
@@ -1499,7 +1555,7 @@ tasks:
     dest: "./tmp/x/gldnrmz-elevators"
   - action: move_path
     src: "./tmp/x/gldnrmz-elevators/gldnrmz-elevators-8e12f0196227ded4096a1f04086d3260f66f547d"
-    dest: "./resources/[qol]/gldnrmz-elevators"
+    dest: "./resources/[gldnrmz]/gldnrmz-elevators"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/GLDNRMZ/gldnrmz-smallresources/zip/94cb461158ef9fcb8333f4369298cd2710609165"
@@ -1509,8 +1565,10 @@ tasks:
     dest: "./tmp/x/gldnrmz-smallresources"
   - action: move_path
     src: "./tmp/x/gldnrmz-smallresources/gldnrmz-smallresources-94cb461158ef9fcb8333f4369298cd2710609165"
-    dest: "./resources/[qol]/gldnrmz-smallresources"
+    dest: "./resources/[gldnrmz]/gldnrmz-smallresources"
     overwrite: true
+
+  # [randolio]
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_carry/zip/56de25b0d1264f57e7bc9e808b06617e2dfc49a5"
     path: "./tmp/dl/randol_carry.zip"
@@ -1519,7 +1577,7 @@ tasks:
     dest: "./tmp/x/randol_carry"
   - action: move_path
     src: "./tmp/x/randol_carry/randol_carry-56de25b0d1264f57e7bc9e808b06617e2dfc49a5"
-    dest: "./resources/[qol]/randol_carry"
+    dest: "./resources/[randolio]/randol_carry"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_knockout/zip/b6875dbdb27ca803957646ae4b0520f722a6b607"
@@ -1529,7 +1587,7 @@ tasks:
     dest: "./tmp/x/randol_knockout"
   - action: move_path
     src: "./tmp/x/randol_knockout/randol_knockout-b6875dbdb27ca803957646ae4b0520f722a6b607"
-    dest: "./resources/[qol]/randol_knockout"
+    dest: "./resources/[randolio]/randol_knockout"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_combatlog/zip/3eeb160ce0c4ff63bbfbf50a5130be24cdb5ce4e"
@@ -1539,7 +1597,7 @@ tasks:
     dest: "./tmp/x/randol_combatlog"
   - action: move_path
     src: "./tmp/x/randol_combatlog/randol_combatlog-3eeb160ce0c4ff63bbfbf50a5130be24cdb5ce4e"
-    dest: "./resources/[qol]/randol_combatlog"
+    dest: "./resources/[randolio]/randol_combatlog"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_notes/zip/6a743b51171ee42fdf6bb6946eb25dcda836d637"
@@ -1549,7 +1607,7 @@ tasks:
     dest: "./tmp/x/randol_notes"
   - action: move_path
     src: "./tmp/x/randol_notes/randol_notes-6a743b51171ee42fdf6bb6946eb25dcda836d637"
-    dest: "./resources/[qol]/randol_notes"
+    dest: "./resources/[randolio]/randol_notes"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Randolio/randol_multijob/zip/4962ae105536bc47ae36dc4b12c33464fa426aa2"
@@ -1559,8 +1617,10 @@ tasks:
     dest: "./tmp/x/randol_multijob"
   - action: move_path
     src: "./tmp/x/randol_multijob/randol_multijob-4962ae105536bc47ae36dc4b12c33464fa426aa2"
-    dest: "./resources/[qol]/randol_multijob"
+    dest: "./resources/[randolio]/randol_multijob"
     overwrite: true
+
+  # [jimathy]
   - action: download_file
     url: "https://codeload.github.com/jimathy/jim-payments/zip/d05d8626c45360bcc0f6b55cc810bba6e45f29ed"
     path: "./tmp/dl/jim-payments.zip"
@@ -1569,7 +1629,7 @@ tasks:
     dest: "./tmp/x/jim-payments"
   - action: move_path
     src: "./tmp/x/jim-payments/jim-payments-d05d8626c45360bcc0f6b55cc810bba6e45f29ed"
-    dest: "./resources/[qol]/jim-payments"
+    dest: "./resources/[jimathy]/jim-payments"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/jimathy/jim-chairs/zip/62dd66491d9427628b8e674911d57b8c2cba2c15"
@@ -1579,8 +1639,10 @@ tasks:
     dest: "./tmp/x/jim-chairs"
   - action: move_path
     src: "./tmp/x/jim-chairs/jim-chairs-62dd66491d9427628b8e674911d57b8c2cba2c15"
-    dest: "./resources/[qol]/jim-chairs"
+    dest: "./resources/[jimathy]/jim-chairs"
     overwrite: true
+
+  # [snipe]
   - action: download_file
     url: "https://codeload.github.com/snipe-scripts/snipe-sitting/zip/87c918054e024b7eff3307cd9e143404be5e33d7"
     path: "./tmp/dl/snipe-sitting.zip"
@@ -1589,8 +1651,10 @@ tasks:
     dest: "./tmp/x/snipe-sitting"
   - action: move_path
     src: "./tmp/x/snipe-sitting/snipe-sitting-87c918054e024b7eff3307cd9e143404be5e33d7"
-    dest: "./resources/[qol]/snipe-sitting"
+    dest: "./resources/[snipe]/snipe-sitting"
     overwrite: true
+
+  # [samuel]
   - action: download_file
     url: "https://codeload.github.com/Samuels-Development/sd-3dme/zip/11f6c2756e65c275bea54b6e6053cdc7dbd733e2"
     path: "./tmp/dl/sd-3dme.zip"
@@ -1599,7 +1663,7 @@ tasks:
     dest: "./tmp/x/sd-3dme"
   - action: move_path
     src: "./tmp/x/sd-3dme/sd-3dme-11f6c2756e65c275bea54b6e6053cdc7dbd733e2"
-    dest: "./resources/[qol]/sd-3dme"
+    dest: "./resources/[samuel]/sd-3dme"
     overwrite: true
   - action: download_file
     url: "https://github.com/Samuels-Development/sd-signs/releases/download/v1.1.0/sd-signs-v1.1.0.zip"
@@ -1609,7 +1673,7 @@ tasks:
     dest: "./tmp/x/sd-signs"
   - action: move_path
     src: "./tmp/x/sd-signs/sd-signs"
-    dest: "./resources/[qol]/sd-signs"
+    dest: "./resources/[samuel]/sd-signs"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Samuels-Development/sd-selfstorage/zip/8d1d9d165de0821e952424aa94f2097a9ea77b29"
@@ -1619,7 +1683,7 @@ tasks:
     dest: "./tmp/x/sd-selfstorage"
   - action: move_path
     src: "./tmp/x/sd-selfstorage/sd-selfstorage-8d1d9d165de0821e952424aa94f2097a9ea77b29"
-    dest: "./resources/[qol]/sd-selfstorage"
+    dest: "./resources/[samuel]/sd-selfstorage"
     overwrite: true
   - action: download_file
     url: "https://github.com/Samuels-Development/sd-gunracks/releases/download/v1.0.0/sd-gunracks.zip"
@@ -1629,7 +1693,7 @@ tasks:
     dest: "./tmp/x/sd-gunracks"
   - action: move_path
     src: "./tmp/x/sd-gunracks/sd-gunracks"
-    dest: "./resources/[qol]/sd-gunracks"
+    dest: "./resources/[samuel]/sd-gunracks"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Samuels-Development/sd-density/zip/3e7a5a0c70f90da33cfb8c81e6b6005f03d8129e"
@@ -1639,8 +1703,10 @@ tasks:
     dest: "./tmp/x/sd-density"
   - action: move_path
     src: "./tmp/x/sd-density/sd-density-3e7a5a0c70f90da33cfb8c81e6b6005f03d8129e"
-    dest: "./resources/[qol]/sd-density"
+    dest: "./resources/[samuel]/sd-density"
     overwrite: true
+
+  # [bytelabs]
   - action: download_file
     url: "https://github.com/Byte-Labs-Studio/bl_idcard/releases/download/v2.0.0/bl_idcard.zip"
     path: "./tmp/dl/bl_idcard.zip"
@@ -1649,10 +1715,10 @@ tasks:
     dest: "./tmp/x/bl_idcard"
   - action: move_path
     src: "./tmp/x/bl_idcard/bl_idcard"
-    dest: "./resources/[qol]/bl_idcard"
+    dest: "./resources/[bytelabs]/bl_idcard"
     overwrite: true
   - action: query_database
-    file: "./resources/[qol]/bl_idcard/sql/schema.sql"
+    file: "./resources/[bytelabs]/bl_idcard/sql/schema.sql"
   - action: download_file
     url: "https://codeload.github.com/Byte-Labs-Studio/bl_sprites/zip/dabb5c80866fc7fd92474cd2606c3246a1b5ea44"
     path: "./tmp/dl/bl_sprites.zip"
@@ -1661,7 +1727,7 @@ tasks:
     dest: "./tmp/x/bl_sprites"
   - action: move_path
     src: "./tmp/x/bl_sprites/bl_sprites-dabb5c80866fc7fd92474cd2606c3246a1b5ea44"
-    dest: "./resources/[qol]/bl_sprites"
+    dest: "./resources/[bytelabs]/bl_sprites"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/Byte-Labs-Studio/bl_vehiclemenu/zip/f077e05f9c4a53764c68411da95053c1df7843b0"
@@ -1671,96 +1737,96 @@ tasks:
     dest: "./tmp/x/bl_vehiclemenu"
   - action: move_path
     src: "./tmp/x/bl_vehiclemenu/bl_vehiclemenu-f077e05f9c4a53764c68411da95053c1df7843b0"
-    dest: "./resources/[qol]/bl_vehiclemenu"
+    dest: "./resources/[bytelabs]/bl_vehiclemenu"
     overwrite: true
 
   # Item images: each creator ships icons for their items; Qbox images are kept when names clash
   - action: copy_path
-    src: "./resources/[standalone]/vehiclehandler/images"
+    src: "./resources/[other]/vehiclehandler/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[phone]/sd-phone/images"
+    src: "./resources/[samuel]/sd-phone/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[phone]/sd-tablet/images"
+    src: "./resources/[samuel]/sd-tablet/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[police]/sd-policetape/images"
+    src: "./resources/[samuel]/sd-policetape/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[police]/randol_fingerprint/image"
+    src: "./resources/[randolio]/randol_fingerprint/image"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[jobs]/randol_burgershot/images"
+    src: "./resources/[randolio]/randol_burgershot/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[jobs]/randol_newspaper/image"
+    src: "./resources/[randolio]/randol_newspaper/image"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[jobs]/jim-mining/images"
+    src: "./resources/[jimathy]/jim-mining/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[jobs]/jim-recycle/images"
+    src: "./resources/[jimathy]/jim-recycle/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[jobs]/wasabi_fishing/Inventory_Items/InventoryImages"
+    src: "./resources/[other]/wasabi_fishing/Inventory_Items/InventoryImages"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[crime]/randol_carheist/image"
+    src: "./resources/[randolio]/randol_carheist/image"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[crime]/sd-trapphone/images"
+    src: "./resources/[samuel]/sd-trapphone/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[crime]/sd-parceltheft/images"
+    src: "./resources/[samuel]/sd-parceltheft/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[crime]/peak-sprays/install/inventory_images"
+    src: "./resources/[other]/peak-sprays/install/inventory_images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[crime]/gldnrmz-dumpsters/images"
+    src: "./resources/[gldnrmz]/gldnrmz-dumpsters/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[activities]/randol_ghosthunting/image"
+    src: "./resources/[randolio]/randol_ghosthunting/image"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[qol]/gldnrmz-openables/images"
+    src: "./resources/[gldnrmz]/gldnrmz-openables/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[qol]/randol_notes/images"
+    src: "./resources/[randolio]/randol_notes/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[qol]/jim-payments/images"
+    src: "./resources/[jimathy]/jim-payments/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[qol]/jim-chairs/image"
+    src: "./resources/[jimathy]/jim-chairs/image"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[qol]/sd-gunracks/images"
+    src: "./resources/[samuel]/sd-gunracks/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
   - action: copy_path
-    src: "./resources/[qol]/bl_idcard/images"
+    src: "./resources/[bytelabs]/bl_idcard/images"
     dest: "./resources/[ox]/ox_inventory/web/images"
     overwrite: false
 
@@ -2013,11 +2079,11 @@ tasks:
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/pma-voice.md"
-    dest: "./resources/[voice]/pma-voice/PACK_README.md"
+    dest: "./resources/[other]/pma-voice/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/mm_radio.md"
-    dest: "./resources/[voice]/mm_radio/PACK_README.md"
+    dest: "./resources/[qbx]/mm_radio/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/qbx_core.md"
@@ -2185,395 +2251,395 @@ tasks:
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/bob74_ipl.md"
-    dest: "./resources/[standalone]/bob74_ipl/PACK_README.md"
+    dest: "./resources/[other]/bob74_ipl/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/safecracker.md"
-    dest: "./resources/[standalone]/safecracker/PACK_README.md"
+    dest: "./resources/[qbx]/safecracker/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/screencapture.md"
-    dest: "./resources/[standalone]/screencapture/PACK_README.md"
+    dest: "./resources/[other]/screencapture/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/mhacking.md"
-    dest: "./resources/[standalone]/mhacking/PACK_README.md"
+    dest: "./resources/[qbx]/mhacking/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/scully_emotemenu.md"
-    dest: "./resources/[standalone]/scully_emotemenu/PACK_README.md"
+    dest: "./resources/[other]/scully_emotemenu/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/ultra-voltlab.md"
-    dest: "./resources/[standalone]/ultra-voltlab/PACK_README.md"
+    dest: "./resources/[other]/ultra-voltlab/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/Renewed-Banking.md"
-    dest: "./resources/[standalone]/Renewed-Banking/PACK_README.md"
+    dest: "./resources/[renewed]/Renewed-Banking/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/illenium-appearance.md"
-    dest: "./resources/[standalone]/illenium-appearance/PACK_README.md"
+    dest: "./resources/[other]/illenium-appearance/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/MugShotBase64.md"
-    dest: "./resources/[standalone]/MugShotBase64/PACK_README.md"
+    dest: "./resources/[other]/MugShotBase64/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/Renewed-Weathersync.md"
-    dest: "./resources/[standalone]/Renewed-Weathersync/PACK_README.md"
+    dest: "./resources/[renewed]/Renewed-Weathersync/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/xt-prison.md"
-    dest: "./resources/[standalone]/xt-prison/PACK_README.md"
+    dest: "./resources/[other]/xt-prison/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/vehiclehandler.md"
-    dest: "./resources/[standalone]/vehiclehandler/PACK_README.md"
+    dest: "./resources/[other]/vehiclehandler/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/nv_loadingscreen.md"
-    dest: "./resources/[standalone]/nv_loadingscreen/PACK_README.md"
+    dest: "./resources/[other]/nv_loadingscreen/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/ef_shops.md"
-    dest: "./resources/[standalone]/ef_shops/PACK_README.md"
+    dest: "./resources/[other]/ef_shops/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/jg-stress-addon.md"
-    dest: "./resources/[standalone]/jg-stress-addon/PACK_README.md"
+    dest: "./resources/[other]/jg-stress-addon/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/cx-hud.md"
-    dest: "./resources/[standalone]/cx-hud/PACK_README.md"
+    dest: "./resources/[other]/cx-hud/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/mana_audio.md"
-    dest: "./resources/[standalone]/mana_audio/PACK_README.md"
+    dest: "./resources/[other]/mana_audio/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/pillbox.md"
-    dest: "./resources/[assets]/pillbox/PACK_README.md"
+    dest: "./resources/[other]/pillbox/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/community_bridge.md"
-    dest: "./resources/[libs]/community_bridge/PACK_README.md"
+    dest: "./resources/[other]/community_bridge/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/jim_bridge.md"
-    dest: "./resources/[libs]/jim_bridge/PACK_README.md"
+    dest: "./resources/[jimathy]/jim_bridge/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd_lib.md"
-    dest: "./resources/[libs]/sd_lib/PACK_README.md"
+    dest: "./resources/[samuel]/sd_lib/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/bl_bridge.md"
-    dest: "./resources/[libs]/bl_bridge/PACK_README.md"
+    dest: "./resources/[bytelabs]/bl_bridge/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/ps_lib.md"
-    dest: "./resources/[libs]/ps_lib/PACK_README.md"
+    dest: "./resources/[projectsloth]/ps_lib/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/PolyZone.md"
-    dest: "./resources/[libs]/PolyZone/PACK_README.md"
+    dest: "./resources/[other]/PolyZone/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/qb-interior.md"
-    dest: "./resources/[libs]/qb-interior/PACK_README.md"
+    dest: "./resources/[other]/qb-interior/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/bl_ui.md"
-    dest: "./resources/[libs]/bl_ui/PACK_README.md"
+    dest: "./resources/[bytelabs]/bl_ui/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/bl_dialog.md"
-    dest: "./resources/[libs]/bl_dialog/PACK_README.md"
+    dest: "./resources/[bytelabs]/bl_dialog/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-interact.md"
-    dest: "./resources/[libs]/sd-interact/PACK_README.md"
+    dest: "./resources/[samuel]/sd-interact/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-phone.md"
-    dest: "./resources/[phone]/sd-phone/PACK_README.md"
+    dest: "./resources/[samuel]/sd-phone/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-phone-props.md"
-    dest: "./resources/[phone]/sd-phone-props/PACK_README.md"
+    dest: "./resources/[samuel]/sd-phone-props/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-tablet.md"
-    dest: "./resources/[phone]/sd-tablet/PACK_README.md"
+    dest: "./resources/[samuel]/sd-tablet/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-tablet-props.md"
-    dest: "./resources/[phone]/sd-tablet-props/PACK_README.md"
+    dest: "./resources/[samuel]/sd-tablet-props/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/ps-adminmenu.md"
-    dest: "./resources/[admin]/ps-adminmenu/PACK_README.md"
+    dest: "./resources/[projectsloth]/ps-adminmenu/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-itemspawner.md"
-    dest: "./resources/[admin]/sd-itemspawner/PACK_README.md"
+    dest: "./resources/[samuel]/sd-itemspawner/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sws-report.md"
-    dest: "./resources/[admin]/sws-report/PACK_README.md"
+    dest: "./resources/[other]/sws-report/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/mps-cfx-db-backuper.md"
-    dest: "./resources/[admin]/mps-cfx-db-backuper/PACK_README.md"
+    dest: "./resources/[other]/mps-cfx-db-backuper/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/ps-dispatch.md"
-    dest: "./resources/[police]/ps-dispatch/PACK_README.md"
+    dest: "./resources/[projectsloth]/ps-dispatch/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/ps-mdt.md"
-    dest: "./resources/[police]/ps-mdt/PACK_README.md"
+    dest: "./resources/[projectsloth]/ps-mdt/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-policeradar.md"
-    dest: "./resources/[police]/sd-policeradar/PACK_README.md"
+    dest: "./resources/[samuel]/sd-policeradar/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-policetape.md"
-    dest: "./resources/[police]/sd-policetape/PACK_README.md"
+    dest: "./resources/[samuel]/sd-policetape/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_fingerprint.md"
-    dest: "./resources/[police]/randol_fingerprint/PACK_README.md"
+    dest: "./resources/[randolio]/randol_fingerprint/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_pulsecheck.md"
-    dest: "./resources/[ems]/randol_pulsecheck/PACK_README.md"
+    dest: "./resources/[randolio]/randol_pulsecheck/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_grandma.md"
-    dest: "./resources/[ems]/randol_grandma/PACK_README.md"
+    dest: "./resources/[randolio]/randol_grandma/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/gldnrmz-aidoc.md"
-    dest: "./resources/[ems]/gldnrmz-aidoc/PACK_README.md"
+    dest: "./resources/[gldnrmz]/gldnrmz-aidoc/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_pizzajob.md"
-    dest: "./resources/[jobs]/randol_pizzajob/PACK_README.md"
+    dest: "./resources/[randolio]/randol_pizzajob/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_burgershot.md"
-    dest: "./resources/[jobs]/randol_burgershot/PACK_README.md"
+    dest: "./resources/[randolio]/randol_burgershot/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_cityworker.md"
-    dest: "./resources/[jobs]/randol_cityworker/PACK_README.md"
+    dest: "./resources/[randolio]/randol_cityworker/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_newspaper.md"
-    dest: "./resources/[jobs]/randol_newspaper/PACK_README.md"
+    dest: "./resources/[randolio]/randol_newspaper/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_cargo.md"
-    dest: "./resources/[jobs]/randol_cargo/PACK_README.md"
+    dest: "./resources/[randolio]/randol_cargo/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_trucking.md"
-    dest: "./resources/[jobs]/randol_trucking/PACK_README.md"
+    dest: "./resources/[randolio]/randol_trucking/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/gldnrmz-housekeeper.md"
-    dest: "./resources/[jobs]/gldnrmz-housekeeper/PACK_README.md"
+    dest: "./resources/[gldnrmz]/gldnrmz-housekeeper/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/gldnrmz-greenskeeper.md"
-    dest: "./resources/[jobs]/gldnrmz-greenskeeper/PACK_README.md"
+    dest: "./resources/[gldnrmz]/gldnrmz-greenskeeper/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/jim-mining.md"
-    dest: "./resources/[jobs]/jim-mining/PACK_README.md"
+    dest: "./resources/[jimathy]/jim-mining/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/jim-recycle.md"
-    dest: "./resources/[jobs]/jim-recycle/PACK_README.md"
+    dest: "./resources/[jimathy]/jim-recycle/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/wasabi_fishing.md"
-    dest: "./resources/[jobs]/wasabi_fishing/PACK_README.md"
+    dest: "./resources/[other]/wasabi_fishing/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-levels.md"
-    dest: "./resources/[jobs]/sd-levels/PACK_README.md"
+    dest: "./resources/[samuel]/sd-levels/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_carheist.md"
-    dest: "./resources/[crime]/randol_carheist/PACK_README.md"
+    dest: "./resources/[randolio]/randol_carheist/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_subheist.md"
-    dest: "./resources/[crime]/randol_subheist/PACK_README.md"
+    dest: "./resources/[randolio]/randol_subheist/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_moneywash.md"
-    dest: "./resources/[crime]/randol_moneywash/PACK_README.md"
+    dest: "./resources/[randolio]/randol_moneywash/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_pickpocket.md"
-    dest: "./resources/[crime]/randol_pickpocket/PACK_README.md"
+    dest: "./resources/[randolio]/randol_pickpocket/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_vehhack.md"
-    dest: "./resources/[crime]/randol_vehhack/PACK_README.md"
+    dest: "./resources/[randolio]/randol_vehhack/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_exporting.md"
-    dest: "./resources/[crime]/randol_exporting/PACK_README.md"
+    dest: "./resources/[randolio]/randol_exporting/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_meth.md"
-    dest: "./resources/[crime]/randol_meth/PACK_README.md"
+    dest: "./resources/[randolio]/randol_meth/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-trapphone.md"
-    dest: "./resources/[crime]/sd-trapphone/PACK_README.md"
+    dest: "./resources/[samuel]/sd-trapphone/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-parceltheft.md"
-    dest: "./resources/[crime]/sd-parceltheft/PACK_README.md"
+    dest: "./resources/[samuel]/sd-parceltheft/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/bl_houserobbery.md"
-    dest: "./resources/[crime]/bl_houserobbery/PACK_README.md"
+    dest: "./resources/[bytelabs]/bl_houserobbery/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/peak-sprays.md"
-    dest: "./resources/[crime]/peak-sprays/PACK_README.md"
+    dest: "./resources/[other]/peak-sprays/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/gldnrmz-hostage.md"
-    dest: "./resources/[crime]/gldnrmz-hostage/PACK_README.md"
+    dest: "./resources/[gldnrmz]/gldnrmz-hostage/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/gldnrmz-dumpsters.md"
-    dest: "./resources/[crime]/gldnrmz-dumpsters/PACK_README.md"
+    dest: "./resources/[gldnrmz]/gldnrmz-dumpsters/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/gldnrmz-buyers.md"
-    dest: "./resources/[crime]/gldnrmz-buyers/PACK_README.md"
+    dest: "./resources/[gldnrmz]/gldnrmz-buyers/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_skydiving.md"
-    dest: "./resources/[activities]/randol_skydiving/PACK_README.md"
+    dest: "./resources/[randolio]/randol_skydiving/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_carmeet.md"
-    dest: "./resources/[activities]/randol_carmeet/PACK_README.md"
+    dest: "./resources/[randolio]/randol_carmeet/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_ghosthunting.md"
-    dest: "./resources/[activities]/randol_ghosthunting/PACK_README.md"
+    dest: "./resources/[randolio]/randol_ghosthunting/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_gscache.md"
-    dest: "./resources/[activities]/randol_gscache/PACK_README.md"
+    dest: "./resources/[randolio]/randol_gscache/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_lanterns.md"
-    dest: "./resources/[activities]/randol_lanterns/PACK_README.md"
+    dest: "./resources/[randolio]/randol_lanterns/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/gldnrmz-clawmachine.md"
-    dest: "./resources/[activities]/gldnrmz-clawmachine/PACK_README.md"
+    dest: "./resources/[gldnrmz]/gldnrmz-clawmachine/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/snipe-boombox.md"
-    dest: "./resources/[activities]/snipe-boombox/PACK_README.md"
+    dest: "./resources/[snipe]/snipe-boombox/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/snipe-carrental.md"
-    dest: "./resources/[activities]/snipe-carrental/PACK_README.md"
+    dest: "./resources/[snipe]/snipe-carrental/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_tutorial.md"
-    dest: "./resources/[qol]/randol_tutorial/PACK_README.md"
+    dest: "./resources/[randolio]/randol_tutorial/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/gldnrmz-openables.md"
-    dest: "./resources/[qol]/gldnrmz-openables/PACK_README.md"
+    dest: "./resources/[gldnrmz]/gldnrmz-openables/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/gldnrmz-elevators.md"
-    dest: "./resources/[qol]/gldnrmz-elevators/PACK_README.md"
+    dest: "./resources/[gldnrmz]/gldnrmz-elevators/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/gldnrmz-smallresources.md"
-    dest: "./resources/[qol]/gldnrmz-smallresources/PACK_README.md"
+    dest: "./resources/[gldnrmz]/gldnrmz-smallresources/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_carry.md"
-    dest: "./resources/[qol]/randol_carry/PACK_README.md"
+    dest: "./resources/[randolio]/randol_carry/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_knockout.md"
-    dest: "./resources/[qol]/randol_knockout/PACK_README.md"
+    dest: "./resources/[randolio]/randol_knockout/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_combatlog.md"
-    dest: "./resources/[qol]/randol_combatlog/PACK_README.md"
+    dest: "./resources/[randolio]/randol_combatlog/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_notes.md"
-    dest: "./resources/[qol]/randol_notes/PACK_README.md"
+    dest: "./resources/[randolio]/randol_notes/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/randol_multijob.md"
-    dest: "./resources/[qol]/randol_multijob/PACK_README.md"
+    dest: "./resources/[randolio]/randol_multijob/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/jim-payments.md"
-    dest: "./resources/[qol]/jim-payments/PACK_README.md"
+    dest: "./resources/[jimathy]/jim-payments/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/jim-chairs.md"
-    dest: "./resources/[qol]/jim-chairs/PACK_README.md"
+    dest: "./resources/[jimathy]/jim-chairs/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/snipe-sitting.md"
-    dest: "./resources/[qol]/snipe-sitting/PACK_README.md"
+    dest: "./resources/[snipe]/snipe-sitting/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-3dme.md"
-    dest: "./resources/[qol]/sd-3dme/PACK_README.md"
+    dest: "./resources/[samuel]/sd-3dme/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-signs.md"
-    dest: "./resources/[qol]/sd-signs/PACK_README.md"
+    dest: "./resources/[samuel]/sd-signs/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-selfstorage.md"
-    dest: "./resources/[qol]/sd-selfstorage/PACK_README.md"
+    dest: "./resources/[samuel]/sd-selfstorage/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-gunracks.md"
-    dest: "./resources/[qol]/sd-gunracks/PACK_README.md"
+    dest: "./resources/[samuel]/sd-gunracks/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-density.md"
-    dest: "./resources/[qol]/sd-density/PACK_README.md"
+    dest: "./resources/[samuel]/sd-density/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/bl_idcard.md"
-    dest: "./resources/[qol]/bl_idcard/PACK_README.md"
+    dest: "./resources/[bytelabs]/bl_idcard/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/bl_sprites.md"
-    dest: "./resources/[qol]/bl_sprites/PACK_README.md"
+    dest: "./resources/[bytelabs]/bl_sprites/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/bl_vehiclemenu.md"
-    dest: "./resources/[qol]/bl_vehiclemenu/PACK_README.md"
+    dest: "./resources/[bytelabs]/bl_vehiclemenu/PACK_README.md"
     overwrite: true
   - action: move_path
     src: "./tmp/pack/docs"

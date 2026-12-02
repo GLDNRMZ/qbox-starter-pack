@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_notes](https://github.com/Randolio/randol_notes) |
 | Version in this pack | commit `6a743b5117` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[qol]/randol_notes` |
+| Installed at | `resources/[randolio]/randol_notes` |
 
 ## What it does
 

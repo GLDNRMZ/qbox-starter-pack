@@ -8,7 +8,7 @@
 | Source | [github.com/Maximus7474/mps-cfx-db-backuper](https://github.com/Maximus7474/mps-cfx-db-backuper) |
 | Version in this pack | release `v1.0.0` |
 | License | MIT |
-| Installed at | `resources/[admin]/mps-cfx-db-backuper` |
+| Installed at | `resources/[other]/mps-cfx-db-backuper` |
 
 ## What it does
 

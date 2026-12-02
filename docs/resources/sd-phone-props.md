@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-phone-props](https://github.com/Samuels-Development/sd-phone-props) |
 | Version in this pack | commit `7252bdefd3` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[phone]/sd-phone-props` |
+| Installed at | `resources/[samuel]/sd-phone-props` |
 
 ## What it does
 

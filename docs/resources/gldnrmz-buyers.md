@@ -8,7 +8,7 @@
 | Source | [github.com/GLDNRMZ/gldnrmz-buyers](https://github.com/GLDNRMZ/gldnrmz-buyers) |
 | Version in this pack | commit `023bb69dab` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[crime]/gldnrmz-buyers` |
+| Installed at | `resources/[gldnrmz]/gldnrmz-buyers` |
 
 ## What it does
 

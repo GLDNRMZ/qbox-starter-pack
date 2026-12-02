@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-policeradar](https://github.com/Samuels-Development/sd-policeradar) |
 | Version in this pack | release `v3.0.3` |
 | License | GPL-3.0 |
-| Installed at | `resources/[police]/sd-policeradar` |
+| Installed at | `resources/[samuel]/sd-policeradar` |
 
 ## What it does
 

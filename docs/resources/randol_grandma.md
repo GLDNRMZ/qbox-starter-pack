@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_grandma](https://github.com/Randolio/randol_grandma) |
 | Version in this pack | commit `7a0dd8d033` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[ems]/randol_grandma` |
+| Installed at | `resources/[randolio]/randol_grandma` |
 
 ## What it does
 

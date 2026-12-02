@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-density](https://github.com/Samuels-Development/sd-density) |
 | Version in this pack | commit `3e7a5a0c70` |
 | License | GPL-3.0 |
-| Installed at | `resources/[qol]/sd-density` |
+| Installed at | `resources/[samuel]/sd-density` |
 | Replaces | `qbx_density` from Qbox's default recipe |
 
 ## What it does

@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_meth](https://github.com/Randolio/randol_meth) |
 | Version in this pack | commit `12c6387a67` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[crime]/randol_meth` |
+| Installed at | `resources/[randolio]/randol_meth` |
 
 ## What it does
 

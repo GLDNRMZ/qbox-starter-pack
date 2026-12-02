@@ -8,7 +8,7 @@
 | Source | [github.com/snipe-scripts/snipe-sitting](https://github.com/snipe-scripts/snipe-sitting) |
 | Version in this pack | commit `87c918054e` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[qol]/snipe-sitting` |
+| Installed at | `resources/[snipe]/snipe-sitting` |
 
 ## What it does
 

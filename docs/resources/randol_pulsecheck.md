@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_pulsecheck](https://github.com/Randolio/randol_pulsecheck) |
 | Version in this pack | commit `d43edff8af` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[ems]/randol_pulsecheck` |
+| Installed at | `resources/[randolio]/randol_pulsecheck` |
 
 ## What it does
 

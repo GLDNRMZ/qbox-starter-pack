@@ -8,7 +8,7 @@
 | Source | [github.com/itschip/screencapture](https://github.com/itschip/screencapture) |
 | Version in this pack | release `v0.17.3` |
 | License | AGPL-3.0 |
-| Installed at | `resources/[standalone]/screencapture` |
+| Installed at | `resources/[other]/screencapture` |
 
 ## What it does
 

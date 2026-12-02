@@ -8,7 +8,7 @@
 | Source | [github.com/qbox-project/mhacking](https://github.com/qbox-project/mhacking) |
 | Version in this pack | release `v0.2.1` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[standalone]/mhacking` |
+| Installed at | `resources/[qbx]/mhacking` |
 
 ## What it does
 

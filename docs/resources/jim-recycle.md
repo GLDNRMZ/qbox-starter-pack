@@ -8,7 +8,7 @@
 | Source | [github.com/jimathy/jim-recycle](https://github.com/jimathy/jim-recycle) |
 | Version in this pack | release `v3.1.0` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[jobs]/jim-recycle` |
+| Installed at | `resources/[jimathy]/jim-recycle` |
 | Replaces | `qbx_recyclejob` from Qbox's default recipe |
 
 ## What it does

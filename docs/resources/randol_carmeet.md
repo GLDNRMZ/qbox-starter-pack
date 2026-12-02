@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_carmeet](https://github.com/Randolio/randol_carmeet) |
 | Version in this pack | commit `a4f88276e9` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[activities]/randol_carmeet` |
+| Installed at | `resources/[randolio]/randol_carmeet` |
 
 ## What it does
 

@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-itemspawner](https://github.com/Samuels-Development/sd-itemspawner) |
 | Version in this pack | release `v1.0.0` |
 | License | GPL-3.0 |
-| Installed at | `resources/[admin]/sd-itemspawner` |
+| Installed at | `resources/[samuel]/sd-itemspawner` |
 
 ## What it does
 

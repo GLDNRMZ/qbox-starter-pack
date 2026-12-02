@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-phone](https://github.com/Samuels-Development/sd-phone) |
 | Version in this pack | release `v1.1.2` |
 | License | GPL-3.0 |
-| Installed at | `resources/[phone]/sd-phone` |
+| Installed at | `resources/[samuel]/sd-phone` |
 
 ## What it does
 

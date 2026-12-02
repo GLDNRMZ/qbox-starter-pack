@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_subheist](https://github.com/Randolio/randol_subheist) |
 | Version in this pack | commit `b6e39695b2` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[crime]/randol_subheist` |
+| Installed at | `resources/[randolio]/randol_subheist` |
 
 ## What it does
 

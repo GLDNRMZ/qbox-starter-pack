@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_ghosthunting](https://github.com/Randolio/randol_ghosthunting) |
 | Version in this pack | commit `db5ff35517` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[activities]/randol_ghosthunting` |
+| Installed at | `resources/[randolio]/randol_ghosthunting` |
 
 ## What it does
 

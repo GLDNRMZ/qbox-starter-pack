@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-parceltheft](https://github.com/Samuels-Development/sd-parceltheft) |
 | Version in this pack | commit `2240c033e0` |
 | License | GPL-3.0 |
-| Installed at | `resources/[crime]/sd-parceltheft` |
+| Installed at | `resources/[samuel]/sd-parceltheft` |
 
 ## What it does
 

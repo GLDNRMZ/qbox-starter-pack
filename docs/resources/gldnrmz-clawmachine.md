@@ -8,7 +8,7 @@
 | Source | [github.com/GLDNRMZ/gldnrmz-clawmachine](https://github.com/GLDNRMZ/gldnrmz-clawmachine) |
 | Version in this pack | commit `25a62e71a5` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[activities]/gldnrmz-clawmachine` |
+| Installed at | `resources/[gldnrmz]/gldnrmz-clawmachine` |
 
 ## What it does
 

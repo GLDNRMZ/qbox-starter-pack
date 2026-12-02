@@ -8,7 +8,7 @@
 | Source | [github.com/jimathy/jim-payments](https://github.com/jimathy/jim-payments) |
 | Version in this pack | commit `d05d8626c4` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[qol]/jim-payments` |
+| Installed at | `resources/[jimathy]/jim-payments` |
 
 ## What it does
 

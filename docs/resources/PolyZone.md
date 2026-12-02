@@ -8,7 +8,7 @@
 | Source | [github.com/mkafrin/PolyZone](https://github.com/mkafrin/PolyZone) |
 | Version in this pack | release `v2.6.2` |
 | License | MIT |
-| Installed at | `resources/[libs]/PolyZone` |
+| Installed at | `resources/[other]/PolyZone` |
 
 ## What it does
 

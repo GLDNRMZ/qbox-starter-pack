@@ -8,7 +8,7 @@
 | Source | [github.com/ultrahacx/ultra-voltlab](https://github.com/ultrahacx/ultra-voltlab) |
 | Version in this pack | commit `f673755f71` |
 | License | CC-BY-NC-SA-4.0 |
-| Installed at | `resources/[standalone]/ultra-voltlab` |
+| Installed at | `resources/[other]/ultra-voltlab` |
 
 > **Note:** Non-commercial license: free to use on your server. If you sell anything on your server (Tebex perks, priority queue), read the license or ask the creator first.
 

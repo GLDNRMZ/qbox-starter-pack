@@ -8,7 +8,7 @@
 | Source | [github.com/Byte-Labs-Studio/bl_sprites](https://github.com/Byte-Labs-Studio/bl_sprites) |
 | Version in this pack | commit `dabb5c8086` |
 | License | GPL-3.0 |
-| Installed at | `resources/[qol]/bl_sprites` |
+| Installed at | `resources/[bytelabs]/bl_sprites` |
 
 ## What it does
 

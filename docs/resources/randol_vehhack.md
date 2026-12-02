@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_vehhack](https://github.com/Randolio/randol_vehhack) |
 | Version in this pack | commit `bcb1a3bb3d` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[crime]/randol_vehhack` |
+| Installed at | `resources/[randolio]/randol_vehhack` |
 
 ## What it does
 

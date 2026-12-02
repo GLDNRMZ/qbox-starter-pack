@@ -8,7 +8,7 @@
 | Source | [github.com/GLDNRMZ/gldnrmz-greenskeeper](https://github.com/GLDNRMZ/gldnrmz-greenskeeper) |
 | Version in this pack | commit `8462760e9b` |
 | License | GPL-3.0 |
-| Installed at | `resources/[jobs]/gldnrmz-greenskeeper` |
+| Installed at | `resources/[gldnrmz]/gldnrmz-greenskeeper` |
 
 ## What it does
 

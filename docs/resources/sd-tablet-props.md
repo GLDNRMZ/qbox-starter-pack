@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-tablet-props](https://github.com/Samuels-Development/sd-tablet-props) |
 | Version in this pack | commit `c45d4baf58` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[phone]/sd-tablet-props` |
+| Installed at | `resources/[samuel]/sd-tablet-props` |
 
 ## What it does
 

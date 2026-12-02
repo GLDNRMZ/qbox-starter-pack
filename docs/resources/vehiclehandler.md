@@ -8,7 +8,7 @@
 | Source | [github.com/QuantumMalice/vehiclehandler](https://github.com/QuantumMalice/vehiclehandler) |
 | Version in this pack | release `v1.4.7` |
 | License | GPL-3.0 |
-| Installed at | `resources/[standalone]/vehiclehandler` |
+| Installed at | `resources/[other]/vehiclehandler` |
 
 ## What it does
 

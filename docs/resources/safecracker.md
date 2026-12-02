@@ -8,7 +8,7 @@
 | Source | [github.com/qbox-project/safecracker](https://github.com/qbox-project/safecracker) |
 | Version in this pack | commit `9252ee803f` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[standalone]/safecracker` |
+| Installed at | `resources/[qbx]/safecracker` |
 
 ## What it does
 

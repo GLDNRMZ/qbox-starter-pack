@@ -8,7 +8,7 @@
 | Source | [github.com/wasabirobby/wasabi_fishing](https://github.com/wasabirobby/wasabi_fishing) |
 | Version in this pack | commit `93081d6d23` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[jobs]/wasabi_fishing` |
+| Installed at | `resources/[other]/wasabi_fishing` |
 
 ## What it does
 

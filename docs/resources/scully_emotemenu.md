@@ -8,7 +8,7 @@
 | Source | [github.com/Scullyy/scully_emotemenu](https://github.com/Scullyy/scully_emotemenu) |
 | Version in this pack | commit `494cd18b8a` |
 | License | GPL-3.0 |
-| Installed at | `resources/[standalone]/scully_emotemenu` |
+| Installed at | `resources/[other]/scully_emotemenu` |
 
 ## What it does
 

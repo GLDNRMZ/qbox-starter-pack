@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_carry](https://github.com/Randolio/randol_carry) |
 | Version in this pack | commit `56de25b0d1` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[qol]/randol_carry` |
+| Installed at | `resources/[randolio]/randol_carry` |
 
 ## What it does
 

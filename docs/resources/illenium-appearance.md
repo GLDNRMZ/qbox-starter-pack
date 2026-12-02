@@ -8,7 +8,7 @@
 | Source | [github.com/iLLeniumStudios/illenium-appearance](https://github.com/iLLeniumStudios/illenium-appearance) |
 | Version in this pack | release `v5.7.0` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[standalone]/illenium-appearance` |
+| Installed at | `resources/[other]/illenium-appearance` |
 
 ## What it does
 

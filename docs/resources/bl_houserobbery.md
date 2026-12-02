@@ -8,7 +8,7 @@
 | Source | [github.com/Byte-Labs-Studio/bl_houserobbery](https://github.com/Byte-Labs-Studio/bl_houserobbery) |
 | Version in this pack | commit `9ddd86c39b` |
 | License | MIT |
-| Installed at | `resources/[crime]/bl_houserobbery` |
+| Installed at | `resources/[bytelabs]/bl_houserobbery` |
 | Replaces | `qbx_houserobbery` from Qbox's default recipe |
 
 ## What it does

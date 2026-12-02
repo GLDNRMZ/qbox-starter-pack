@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_burgershot](https://github.com/Randolio/randol_burgershot) |
 | Version in this pack | commit `7c85ab98a8` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[jobs]/randol_burgershot` |
+| Installed at | `resources/[randolio]/randol_burgershot` |
 
 ## What it does
 

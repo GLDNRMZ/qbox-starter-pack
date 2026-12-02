@@ -8,7 +8,7 @@
 | Source | [github.com/Byte-Labs-Studio/bl_vehiclemenu](https://github.com/Byte-Labs-Studio/bl_vehiclemenu) |
 | Version in this pack | commit `f077e05f9c` |
 | License | MIT |
-| Installed at | `resources/[qol]/bl_vehiclemenu` |
+| Installed at | `resources/[bytelabs]/bl_vehiclemenu` |
 
 ## What it does
 

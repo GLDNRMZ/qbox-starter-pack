@@ -8,7 +8,7 @@
 | Source | [github.com/GLDNRMZ/gldnrmz-housekeeper](https://github.com/GLDNRMZ/gldnrmz-housekeeper) |
 | Version in this pack | commit `212113582f` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[jobs]/gldnrmz-housekeeper` |
+| Installed at | `resources/[gldnrmz]/gldnrmz-housekeeper` |
 
 ## What it does
 

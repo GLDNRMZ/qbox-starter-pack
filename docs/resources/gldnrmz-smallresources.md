@@ -8,7 +8,7 @@
 | Source | [github.com/GLDNRMZ/gldnrmz-smallresources](https://github.com/GLDNRMZ/gldnrmz-smallresources) |
 | Version in this pack | commit `94cb461158` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[qol]/gldnrmz-smallresources` |
+| Installed at | `resources/[gldnrmz]/gldnrmz-smallresources` |
 
 ## What it does
 

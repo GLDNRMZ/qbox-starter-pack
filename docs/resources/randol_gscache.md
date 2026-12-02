@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_gscache](https://github.com/Randolio/randol_gscache) |
 | Version in this pack | commit `20c035586a` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[activities]/randol_gscache` |
+| Installed at | `resources/[randolio]/randol_gscache` |
 
 ## What it does
 

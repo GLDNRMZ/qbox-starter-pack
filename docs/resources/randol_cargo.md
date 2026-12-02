@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_cargo](https://github.com/Randolio/randol_cargo) |
 | Version in this pack | commit `666359c992` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[jobs]/randol_cargo` |
+| Installed at | `resources/[randolio]/randol_cargo` |
 
 ## What it does
 

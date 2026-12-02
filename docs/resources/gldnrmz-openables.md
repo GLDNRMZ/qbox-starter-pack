@@ -8,7 +8,7 @@
 | Source | [github.com/GLDNRMZ/gldnrmz-openables](https://github.com/GLDNRMZ/gldnrmz-openables) |
 | Version in this pack | commit `fdb8e57fd4` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[qol]/gldnrmz-openables` |
+| Installed at | `resources/[gldnrmz]/gldnrmz-openables` |
 
 ## What it does
 

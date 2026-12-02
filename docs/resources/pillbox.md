@@ -8,7 +8,7 @@
 | Source | [github.com/Lorenc95/pillbox](https://github.com/Lorenc95/pillbox) |
 | Version in this pack | commit `8b0f64cd64` |
 | License | Custom (see LICENSE file) |
-| Installed at | `resources/[assets]/pillbox` |
+| Installed at | `resources/[other]/pillbox` |
 
 ## What it does
 

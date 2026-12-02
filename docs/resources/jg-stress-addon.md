@@ -8,7 +8,7 @@
 | Source | [github.com/jgscripts/jg-stress-addon](https://github.com/jgscripts/jg-stress-addon) |
 | Version in this pack | commit `7599c7bb9c` |
 | License | None stated. The code is Qbox's qbx_hud stress system (qbx_hud has no license file either), packaged by JG Scripts, who ask that the Qbox project is credited |
-| Installed at | `resources/[standalone]/jg-stress-addon` |
+| Installed at | `resources/[other]/jg-stress-addon` |
 
 ## What it does
 

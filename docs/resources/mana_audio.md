@@ -8,7 +8,7 @@
 | Source | [github.com/Manason/mana_audio](https://github.com/Manason/mana_audio) |
 | Version in this pack | release `v1.1.1` |
 | License | GPL-3.0 |
-| Installed at | `resources/[standalone]/mana_audio` |
+| Installed at | `resources/[other]/mana_audio` |
 
 ## What it does
 

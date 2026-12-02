@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-trapphone](https://github.com/Samuels-Development/sd-trapphone) |
 | Version in this pack | release `v1.0.1` |
 | License | GPL-3.0 |
-| Installed at | `resources/[crime]/sd-trapphone` |
+| Installed at | `resources/[samuel]/sd-trapphone` |
 
 ## What it does
 

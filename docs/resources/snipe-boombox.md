@@ -8,7 +8,7 @@
 | Source | [github.com/snipe-scripts/snipe-boombox](https://github.com/snipe-scripts/snipe-boombox) |
 | Version in this pack | commit `ab08fe6999` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[activities]/snipe-boombox` |
+| Installed at | `resources/[snipe]/snipe-boombox` |
 
 ## What it does
 

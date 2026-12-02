@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-tablet](https://github.com/Samuels-Development/sd-tablet) |
 | Version in this pack | release `v1.0.8` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[phone]/sd-tablet` |
+| Installed at | `resources/[samuel]/sd-tablet` |
 
 ## What it does
 

@@ -24,7 +24,7 @@ The full list, with what each one does and how to use it, is in [docs/resources/
 3. **Start txAdmin and paste this recipe URL** when it asks for a template:
 
    ```
-   https://raw.githubusercontent.com/GLDNRMZ/qbox-starter-pack/0.1.6/recipe.yaml
+   https://raw.githubusercontent.com/GLDNRMZ/qbox-starter-pack/0.1.7/recipe.yaml
    ```
 
    Step-by-step: [docs/03-install.md](docs/03-install.md).
@@ -36,7 +36,7 @@ Optional extras (phone photos, video calls, logging): [docs/05-optional-keys.md]
 
 This repository holds a **txAdmin recipe**, not a copy of anyone's resources. When you install, txAdmin downloads each resource from its creator's own GitHub at the exact version listed in [`pack.lock.json`](pack.lock.json), then lays the pack's settings on top: the combined item list, extra jobs, and config changes that connect the resources to each other. Every resource is pinned to a version, so everyone gets the same set that was tested together.
 
-Every resource folder gets a `PACK_README.md` beside the creator's own README, explaining how it is set up in this pack. The guides from `docs/` are copied into your server folder too.
+Resources are sorted into one folder per creator (`[qbx]`, `[ox]`, `[randolio]`, `[samuel]`, `[gldnrmz]` and so on), with single resources from other creators in `[other]`. Every resource folder gets a `PACK_README.md` beside the creator's own README, explaining how it is set up in this pack. The guides from `docs/` are copied into your server folder too.
 
 ## Credits and licenses
 

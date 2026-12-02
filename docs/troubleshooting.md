@@ -40,7 +40,7 @@ Read the **first** error, not the last. One missing resource causes a chain of e
 | Phone camera doesn't save photos | Set `sd_fivemanage_key` in `pack.cfg`. See [optional keys](05-optional-keys.md). |
 | F1 does nothing | You need a phone item in your inventory. New characters get a black phone; more are sold at the Digital Den. |
 | Can't open the MDT | You must be police and on duty. The key is **F11**. |
-| Interiors missing (car meet, apartments) | `bob74_ipl` must be running (`ensure [standalone]`). |
+| Interiors missing (car meet, apartments) | `bob74_ipl` (in `resources/[other]`) must be running (`ensure [other]`). |
 
 ## Getting more help
 

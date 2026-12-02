@@ -8,7 +8,7 @@
 | Source | [github.com/GLDNRMZ/gldnrmz-elevators](https://github.com/GLDNRMZ/gldnrmz-elevators) |
 | Version in this pack | commit `8e12f01962` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[qol]/gldnrmz-elevators` |
+| Installed at | `resources/[gldnrmz]/gldnrmz-elevators` |
 
 ## What it does
 

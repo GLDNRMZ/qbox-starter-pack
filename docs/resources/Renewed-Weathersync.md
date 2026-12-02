@@ -8,7 +8,7 @@
 | Source | [github.com/Renewed-Scripts/Renewed-Weathersync](https://github.com/Renewed-Scripts/Renewed-Weathersync) |
 | Version in this pack | release `v1.1.8` |
 | License | GPL-3.0 |
-| Installed at | `resources/[standalone]/Renewed-Weathersync` |
+| Installed at | `resources/[renewed]/Renewed-Weathersync` |
 
 ## What it does
 

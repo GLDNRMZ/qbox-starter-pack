@@ -8,7 +8,7 @@
 | Source | [github.com/xT-Development/xt-prison](https://github.com/xT-Development/xt-prison) |
 | Version in this pack | release `v1.4.9` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[standalone]/xt-prison` |
+| Installed at | `resources/[other]/xt-prison` |
 
 ## What it does
 

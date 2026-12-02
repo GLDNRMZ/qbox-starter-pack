@@ -8,7 +8,7 @@
 | Source | [github.com/GLDNRMZ/gldnrmz-hostage](https://github.com/GLDNRMZ/gldnrmz-hostage) |
 | Version in this pack | commit `34c09faf9f` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[crime]/gldnrmz-hostage` |
+| Installed at | `resources/[gldnrmz]/gldnrmz-hostage` |
 
 ## What it does
 

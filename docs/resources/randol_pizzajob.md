@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_pizzajob](https://github.com/Randolio/randol_pizzajob) |
 | Version in this pack | commit `a1a7cc1ede` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[jobs]/randol_pizzajob` |
+| Installed at | `resources/[randolio]/randol_pizzajob` |
 
 ## What it does
 

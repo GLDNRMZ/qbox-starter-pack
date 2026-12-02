@@ -8,7 +8,7 @@
 | Source | [github.com/Byte-Labs-Studio/bl_ui](https://github.com/Byte-Labs-Studio/bl_ui) |
 | Version in this pack | release `v2.1.0` |
 | License | MIT |
-| Installed at | `resources/[libs]/bl_ui` |
+| Installed at | `resources/[bytelabs]/bl_ui` |
 
 ## What it does
 

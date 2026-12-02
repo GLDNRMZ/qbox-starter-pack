@@ -8,7 +8,7 @@
 | Source | [github.com/jellyton255/ef_shops](https://github.com/jellyton255/ef_shops) |
 | Version in this pack | release `v1.2.0` |
 | License | GPL-3.0 |
-| Installed at | `resources/[standalone]/ef_shops` |
+| Installed at | `resources/[other]/ef_shops` |
 
 ## What it does
 

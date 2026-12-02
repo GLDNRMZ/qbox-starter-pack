@@ -8,7 +8,7 @@
 | Source | [github.com/GLDNRMZ/gldnrmz-dumpsters](https://github.com/GLDNRMZ/gldnrmz-dumpsters) |
 | Version in this pack | commit `ac4507111d` |
 | License | GPL-3.0 |
-| Installed at | `resources/[crime]/gldnrmz-dumpsters` |
+| Installed at | `resources/[gldnrmz]/gldnrmz-dumpsters` |
 
 ## What it does
 

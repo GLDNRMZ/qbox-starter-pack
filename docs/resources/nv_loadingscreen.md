@@ -8,7 +8,7 @@
 | Source | [github.com/Seekiii/nv_loadingscreen](https://github.com/Seekiii/nv_loadingscreen) |
 | Version in this pack | commit `696e6c7632` on branch `v1.6` |
 | License | Custom (Nevera Development): use on your server, download only from the original GitHub repository, no redistribution or resale, changed or not |
-| Installed at | `resources/[standalone]/nv_loadingscreen` |
+| Installed at | `resources/[other]/nv_loadingscreen` |
 
 ## What it does
 

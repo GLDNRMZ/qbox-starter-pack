@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_exporting](https://github.com/Randolio/randol_exporting) |
 | Version in this pack | commit `a32300cd4a` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[crime]/randol_exporting` |
+| Installed at | `resources/[randolio]/randol_exporting` |
 
 ## What it does
 

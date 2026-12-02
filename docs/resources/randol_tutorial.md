@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_tutorial](https://github.com/Randolio/randol_tutorial) |
 | Version in this pack | commit `707d19984d` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[qol]/randol_tutorial` |
+| Installed at | `resources/[randolio]/randol_tutorial` |
 
 ## What it does
 

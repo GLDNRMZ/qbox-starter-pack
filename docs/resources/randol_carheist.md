@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_carheist](https://github.com/Randolio/randol_carheist) |
 | Version in this pack | commit `858842631a` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[crime]/randol_carheist` |
+| Installed at | `resources/[randolio]/randol_carheist` |
 
 ## What it does
 

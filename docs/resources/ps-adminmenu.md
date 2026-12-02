@@ -8,7 +8,7 @@
 | Source | [github.com/Project-Sloth/ps-adminmenu](https://github.com/Project-Sloth/ps-adminmenu) |
 | Version in this pack | commit `5157d513e2` |
 | License | CC-BY-NC-SA-4.0 |
-| Installed at | `resources/[admin]/ps-adminmenu` |
+| Installed at | `resources/[projectsloth]/ps-adminmenu` |
 | Replaces | `qbx_adminmenu` from Qbox's default recipe |
 
 > **Note:** Non-commercial license: free to use on your server. If you sell anything on your server (Tebex perks, priority queue), read the license or ask the creator first.

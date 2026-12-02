@@ -8,7 +8,7 @@
 | Source | [github.com/JustCxsper/cx-hud](https://github.com/JustCxsper/cx-hud) |
 | Version in this pack | commit `f397af6d76` |
 | License | GPL-3.0 |
-| Installed at | `resources/[standalone]/cx-hud` |
+| Installed at | `resources/[other]/cx-hud` |
 | Replaces | `qbx_hud` from Qbox's default recipe |
 
 ## What it does

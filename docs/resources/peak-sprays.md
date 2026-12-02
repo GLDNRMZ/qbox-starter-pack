@@ -8,7 +8,7 @@
 | Source | [github.com/Peak-Studios/peak-sprays](https://github.com/Peak-Studios/peak-sprays) |
 | Version in this pack | commit `d4668f076f` |
 | License | MIT |
-| Installed at | `resources/[crime]/peak-sprays` |
+| Installed at | `resources/[other]/peak-sprays` |
 
 ## What it does
 

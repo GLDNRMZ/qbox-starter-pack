@@ -51,7 +51,7 @@ INSTALL_EDITS = {
         ('html/config.js', r'const tipsConfig = \[[\s\S]*?\n\];', NV_TIPS),
         ('html/config.js', r'const name = "[^"\n]*"', 'const name = "<strong>YOUR</strong> SERVER"'),
         ('html/config.js', r'const underName = "[^"\n]*"', 'const underName = "ROLE<b>PLAY</b>"'),
-        ('html/config.js', r'const desc = "[^"\n]*"', 'const desc = "Change this text in resources/[standalone]/nv_loadingscreen/html/config.js"'),
+        ('html/config.js', r'const desc = "[^"\n]*"', 'const desc = "Change this text in resources/[other]/nv_loadingscreen/html/config.js"'),
         ('html/config.js', r'const discord = "[^"\n]*"', 'const discord = ""'),
     ],
 }

@@ -8,7 +8,7 @@
 | Source | [github.com/jimathy/jim-mining](https://github.com/jimathy/jim-mining) |
 | Version in this pack | release `v3.0.12` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[jobs]/jim-mining` |
+| Installed at | `resources/[jimathy]/jim-mining` |
 
 ## What it does
 

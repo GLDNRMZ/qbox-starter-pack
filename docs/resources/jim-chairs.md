@@ -8,7 +8,7 @@
 | Source | [github.com/jimathy/jim-chairs](https://github.com/jimathy/jim-chairs) |
 | Version in this pack | commit `62dd66491d` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[qol]/jim-chairs` |
+| Installed at | `resources/[jimathy]/jim-chairs` |
 
 ## What it does
 

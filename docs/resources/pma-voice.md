@@ -8,7 +8,7 @@
 | Source | [github.com/AvarianKnight/pma-voice](https://github.com/AvarianKnight/pma-voice) |
 | Version in this pack | commit `6c9d96ed7a` |
 | License | MIT |
-| Installed at | `resources/[voice]/pma-voice` |
+| Installed at | `resources/[other]/pma-voice` |
 
 ## What it does
 

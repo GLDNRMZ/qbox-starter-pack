@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-levels](https://github.com/Samuels-Development/sd-levels) |
 | Version in this pack | commit `d822c0119f` |
 | License | GPL-3.0 |
-| Installed at | `resources/[jobs]/sd-levels` |
+| Installed at | `resources/[samuel]/sd-levels` |
 
 ## What it does
 

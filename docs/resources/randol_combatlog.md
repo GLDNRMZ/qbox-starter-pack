@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_combatlog](https://github.com/Randolio/randol_combatlog) |
 | Version in this pack | commit `3eeb160ce0` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[qol]/randol_combatlog` |
+| Installed at | `resources/[randolio]/randol_combatlog` |
 
 ## What it does
 

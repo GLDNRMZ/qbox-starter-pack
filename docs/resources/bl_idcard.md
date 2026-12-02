@@ -8,7 +8,7 @@
 | Source | [github.com/Byte-Labs-Studio/bl_idcard](https://github.com/Byte-Labs-Studio/bl_idcard) |
 | Version in this pack | release `v2.0.0` |
 | License | GPL-3.0 |
-| Installed at | `resources/[qol]/bl_idcard` |
+| Installed at | `resources/[bytelabs]/bl_idcard` |
 | Replaces | `qbx_idcard` from Qbox's default recipe |
 
 ## What it does

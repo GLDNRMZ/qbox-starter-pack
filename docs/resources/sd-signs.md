@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-signs](https://github.com/Samuels-Development/sd-signs) |
 | Version in this pack | release `v1.1.0` |
 | License | GPL-3.0 |
-| Installed at | `resources/[qol]/sd-signs` |
+| Installed at | `resources/[samuel]/sd-signs` |
 
 ## What it does
 

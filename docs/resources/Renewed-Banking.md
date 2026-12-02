@@ -8,7 +8,7 @@
 | Source | [github.com/Renewed-Scripts/Renewed-Banking](https://github.com/Renewed-Scripts/Renewed-Banking) |
 | Version in this pack | release `v2.1.4` |
 | License | CC-BY-NC-SA-4.0 |
-| Installed at | `resources/[standalone]/Renewed-Banking` |
+| Installed at | `resources/[renewed]/Renewed-Banking` |
 
 > **Note:** Non-commercial license: free to use on your server. If you sell anything on your server (Tebex perks, priority queue), read the license or ask the creator first.
 

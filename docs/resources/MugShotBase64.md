@@ -8,7 +8,7 @@
 | Source | [github.com/BaziForYou/MugShotBase64](https://github.com/BaziForYou/MugShotBase64) |
 | Version in this pack | commit `9fac1e8783` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[standalone]/MugShotBase64` |
+| Installed at | `resources/[other]/MugShotBase64` |
 
 ## What it does
 

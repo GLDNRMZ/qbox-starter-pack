@@ -4,7 +4,7 @@ Keys are paths relative to the server's resources folder. `why` goes in the file
 """
 
 PATCHES = {
-    '[admin]/sws-report/config/main.lua': {
+    '[other]/sws-report/config/main.lua': {
         'why': ("staff groups switched on and mapped to the pack's ACE groups in permissions.cfg (mods handle reports, "
                 "admins also get kick, freeze and inventory tools); screenshots use the pack's screencapture resource; "
                 "messages use ox_lib notifications."),
@@ -19,14 +19,14 @@ PATCHES = {
         ],
     },
 
-    '[admin]/mps-cfx-db-backuper/config.lua': {
+    '[other]/mps-cfx-db-backuper/config.lua': {
         'why': "automatic daily backup switched on (06:00 server time). Backups older than 7 days are deleted, keeping at least 3.",
         'edits': [
             ('\t\tEnabled = false,\n', '\t\tEnabled = true,\n'),
         ],
     },
 
-    '[standalone]/cx-hud/config.lua': {
+    '[other]/cx-hud/config.lua': {
         'why': ("cx-hud's own seatbelt is off because the pack uses qbx_seatbelt (B), and the HUD shows qbx_seatbelt's state "
                 "instead (see client/seatbelt.lua). The creator's logo URL is removed, so the optional logo slot stays empty until you set your own."),
         'edits': [
@@ -35,7 +35,7 @@ PATCHES = {
         ],
     },
 
-    '[standalone]/cx-hud/client/seatbelt.lua': {
+    '[other]/cx-hud/client/seatbelt.lua': {
         'why': "with cx-hud's own seatbelt off, the HUD's belt indicator follows qbx_seatbelt (seatbelt or harness) instead of staying off.",
         'edits': [
             ("""                if not beltEnabled and State.seatbeltOn then
@@ -47,7 +47,7 @@ PATCHES = {
         ],
     },
 
-    '[standalone]/cx-hud/client/vehicle.lua': {
+    '[other]/cx-hud/client/vehicle.lua': {
         'why': "the belt indicator is sent to the HUD even with cx-hud's own seatbelt off (it shows qbx_seatbelt's state).",
         'edits': [
             ('seatbelt = Config.EnableSeatbelt ~= false and State.seatbeltOn or false,', 'seatbelt = State.seatbeltOn,'),
@@ -85,7 +85,7 @@ PATCHES = {
         ],
     },
 
-    '[libs]/ps_lib/Config.lua': {
+    '[projectsloth]/ps_lib/Config.lua': {
         'why': 'banking set to Renewed-Banking and emotes to scully_emotemenu, which this pack uses (defaults: qb-banking, rpemotes).',
         'edits': [
             ('Config.Banking = "qb" -- qb, okok, Renewed, none', 'Config.Banking = "Renewed" -- qb, okok, Renewed, none'),
@@ -98,27 +98,27 @@ PATCHES = {
                 "from the call stack, and inside an ox_lib callback that is ox_lib itself, so `require 'data.houses'` "
                 "failed with \"module 'data.houses' not found\". Every require is changed, so each module still loads once."),
         'files': [
-            '[crime]/bl_houserobbery/client/init.lua',
-            '[crime]/bl_houserobbery/client/utils.lua',
-            '[crime]/bl_houserobbery/client/modules/camera.lua',
-            '[crime]/bl_houserobbery/client/modules/ghost.lua',
-            '[crime]/bl_houserobbery/client/modules/interior.lua',
-            '[crime]/bl_houserobbery/server/init.lua',
-            '[crime]/bl_houserobbery/server/modules/class.lua',
+            '[bytelabs]/bl_houserobbery/client/init.lua',
+            '[bytelabs]/bl_houserobbery/client/utils.lua',
+            '[bytelabs]/bl_houserobbery/client/modules/camera.lua',
+            '[bytelabs]/bl_houserobbery/client/modules/ghost.lua',
+            '[bytelabs]/bl_houserobbery/client/modules/interior.lua',
+            '[bytelabs]/bl_houserobbery/server/init.lua',
+            '[bytelabs]/bl_houserobbery/server/modules/class.lua',
         ],
         'edits': [
             ('re', r"""require\s*(\(?)\s*'((?:data|client|server)\.[\w.]+)'""", r"""require \1'@bl_houserobbery/\2'"""),
         ],
     },
 
-    '[activities]/snipe-boombox/client/cl_target.lua': {
+    '[snipe]/snipe-boombox/client/cl_target.lua': {
         'why': "uses ox_target's qtarget compatibility. It called qb-target, which this pack does not have (ox_target only answers qtarget calls).",
         'edits': [
             ('exports["qb-target"]:AddTargetModel(props, {', 'exports.qtarget:AddTargetModel(props, {'),
         ],
     },
 
-    '[qol]/jim-payments/config.lua': {
+    '[jimathy]/jim-payments/config.lua': {
         'why': ("Banking set to Renewed-Banking (the business-to-bank transfer reads Config.Banking, which the default config "
                 "never sets), and no bank cashier peds, because Renewed-Banking already has them."),
         'edits': [
@@ -128,14 +128,14 @@ PATCHES = {
         ],
     },
 
-    '[jobs]/jim-mining/config.lua': {
+    '[jimathy]/jim-mining/config.lua': {
         'why': "the mining store sells Qbox's `water` item (this pack has no `water_bottle`).",
         'edits': [
             ('{ name = "water_bottle", price = 2,', '{ name = "water", price = 2,'),
         ],
     },
 
-    '[qol]/gldnrmz-elevators/config.lua': {
+    '[gldnrmz]/gldnrmz-elevators/config.lua': {
         'why': 'PaletoBayMedical removed: it was a copy of LosSantosMedical (same coordinates), so the two overlapped.',
         'edits': [
             ("""    PaletoBayMedical = {
@@ -167,7 +167,7 @@ PATCHES = {
         ],
     },
 
-    '[qol]/gldnrmz-smallresources/config.lua': {
+    '[gldnrmz]/gldnrmz-smallresources/config.lua': {
         'why': 'noHelmet off, because qbx_smallresources already does it (as the original comment notes).',
         'edits': [
             ("    noHelmet      = true,   -- Stops the automatic motorcycle helmet (qbx_smallresources has the same feature)",
@@ -176,7 +176,7 @@ PATCHES = {
     },
 
 
-    '[jobs]/gldnrmz-housekeeper/config.lua': {
+    '[gldnrmz]/gldnrmz-housekeeper/config.lua': {
         'why': 'loot uses items that exist in this pack.',
         'edits': [
             ("{ item = 'bank_card',  amount = { min = 1, max = 1 },     chance = 25 },",
@@ -184,7 +184,7 @@ PATCHES = {
         ],
     },
 
-    '[crime]/gldnrmz-dumpsters/config.lua': {
+    '[gldnrmz]/gldnrmz-dumpsters/config.lua': {
         'why': 'loot, sell and steal lists use items that exist in this pack.',
         'edits': [
             ("{item = 'tosti',            min = 1,    max = 3},", "{item = 'sandwich',         min = 1,    max = 3},"),

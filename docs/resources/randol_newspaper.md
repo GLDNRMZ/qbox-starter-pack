@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_newspaper](https://github.com/Randolio/randol_newspaper) |
 | Version in this pack | commit `b5eaef0fa5` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[jobs]/randol_newspaper` |
+| Installed at | `resources/[randolio]/randol_newspaper` |
 
 ## What it does
 

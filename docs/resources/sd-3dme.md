@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-3dme](https://github.com/Samuels-Development/sd-3dme) |
 | Version in this pack | commit `11f6c2756e` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[qol]/sd-3dme` |
+| Installed at | `resources/[samuel]/sd-3dme` |
 
 ## What it does
 

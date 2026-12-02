@@ -8,7 +8,7 @@
 | Source | [github.com/Project-Sloth/ps-mdt](https://github.com/Project-Sloth/ps-mdt) |
 | Version in this pack | release `3.1.4` |
 | License | CC-BY-NC-SA-4.0 |
-| Installed at | `resources/[police]/ps-mdt` |
+| Installed at | `resources/[projectsloth]/ps-mdt` |
 
 > **Note:** Non-commercial license: free to use on your server. If you sell anything on your server (Tebex perks, priority queue), read the license or ask the creator first.
 

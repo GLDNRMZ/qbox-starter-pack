@@ -8,7 +8,7 @@
 | Source | [github.com/Randolio/randol_pickpocket](https://github.com/Randolio/randol_pickpocket) |
 | Version in this pack | commit `d4357ed025` |
 | License | Custom (use on your server; no redistribution - see README) |
-| Installed at | `resources/[crime]/randol_pickpocket` |
+| Installed at | `resources/[randolio]/randol_pickpocket` |
 
 ## What it does
 

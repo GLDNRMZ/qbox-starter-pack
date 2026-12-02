@@ -8,7 +8,7 @@
 | Source | [github.com/Bob74/bob74_ipl](https://github.com/Bob74/bob74_ipl) |
 | Version in this pack | commit `037dd6c71f` |
 | License | MIT |
-| Installed at | `resources/[standalone]/bob74_ipl` |
+| Installed at | `resources/[other]/bob74_ipl` |
 
 ## What it does
 

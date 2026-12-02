@@ -8,7 +8,7 @@
 | Source | [github.com/qbox-project/mm_radio](https://github.com/qbox-project/mm_radio) |
 | Version in this pack | release `v0.2.1` |
 | License | GPL-3.0 |
-| Installed at | `resources/[voice]/mm_radio` |
+| Installed at | `resources/[qbx]/mm_radio` |
 
 ## What it does
 

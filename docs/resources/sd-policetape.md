@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-policetape](https://github.com/Samuels-Development/sd-policetape) |
 | Version in this pack | release `v1.0.2` |
 | License | GPL-3.0 |
-| Installed at | `resources/[police]/sd-policetape` |
+| Installed at | `resources/[samuel]/sd-policetape` |
 
 ## What it does
 
