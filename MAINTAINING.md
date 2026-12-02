@@ -11,7 +11,7 @@ How the recipe is built, tested and released. For people working on the pack its
 | `recipe.yaml` | The txAdmin recipe. Generated from the two files above; don't edit by hand. |
 | `server/` | `server.cfg`, `pack.cfg` and the other cfg files and logo the recipe installs. |
 | `overrides/resources/` | Files copied over the installed resources, same paths. Hand-written configs plus generated files (items, weapons, jobs, patched configs). |
-| `pack-resources/` | Resources written for the pack (the `qbx_idcard` shim). Installed to `resources/[pack]`. |
+| `pack-resources/` | Resources written for the pack (the `qbx_idcard` shim and the `pack_fuelstate` fuel bridge). Installed to `resources/[pack]`. |
 | `sql/pack.sql` | SQL the pack runs after all resources' own SQL. Generated. |
 | `docs/` | Guides, plus `docs/resources/*.md` (generated) installed as each resource's `PACK_README.md`. |
 | `tools/` | The build scripts. |

@@ -24,7 +24,7 @@ Lumberjack: chop trees, haul logs, craft planks, handles, firewood and wooden to
 
 ## Set up by this pack
 
-- Notifications, menus and progress bars use ox_lib; fuel uses ox_fuel.
+- Notifications, menus and progress bars use ox_lib; fuel uses lc_fuel.
 - Fixed: every payment used an item called `cash`, which Qbox doesn't have, so van rental, refunds and sales all failed. They now use Qbox cash.
 - Needs mt_lib (in `[libs]`) for its NPC conversations.
 - Items and images added to ox_inventory.

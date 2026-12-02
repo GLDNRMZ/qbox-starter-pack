@@ -64,6 +64,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [gldnrmz-elevators](https://github.com/GLDNRMZ/gldnrmz-elevators) | Custom (use on your server; no redistribution - see README) | commit `8e12f01962` |
 | [gldnrmz-smallresources](https://github.com/GLDNRMZ/gldnrmz-smallresources) | Custom (use on your server; no redistribution - see README) | commit `94cb461158` |
 
+## [iamlation](https://github.com/iamlation)
+
+| Resource | License | Version |
+|---|---|---|
+| [lation_247robbery](https://github.com/iamlation/lation_247robbery) | GPL-3.0 | commit `1c0c34418c` |
+
 ## [iLLeniumStudios](https://github.com/iLLeniumStudios)
 
 | Resource | License | Version |
@@ -105,6 +111,19 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | Resource | License | Version |
 |---|---|---|
 | [cx-hud](https://github.com/JustCxsper/cx-hud) | GPL-3.0 | commit `f397af6d76` |
+
+## [Kiminaze](https://github.com/Kiminaze)
+
+| Resource | License | Version |
+|---|---|---|
+| [VehicleDeformation](https://github.com/Kiminaze/VehicleDeformation) | Custom (see LICENSE file) | release `v3.0.1` |
+
+## [LeonardoSoares98](https://github.com/LeonardoSoares98)
+
+| Resource | License | Version |
+|---|---|---|
+| [lc_fuel](https://github.com/LeonardoSoares98/lc_fuel) | GPL-3.0 | commit `5cf82f0c0d` |
+| [lc_utils](https://github.com/LeonardoSoares98/lc_utils) | GPL-3.0 | commit `8a361237ce` |
 
 ## [Lorenc95](https://github.com/Lorenc95)
 
@@ -162,7 +181,6 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [oxmysql](https://github.com/overextended/oxmysql) | LGPL-3.0 | release `v2.14.4` |
 | [ox_target](https://github.com/overextended/ox_target) | MIT | release `v1.18.1` |
 | [ox_doorlock](https://github.com/overextended/ox_doorlock) | GPL-3.0 | release `v1.23.0` |
-| [ox_fuel](https://github.com/overextended/ox_fuel) | GPL-3.0 | release `v1.5.4` |
 
 ## [Peak-Studios](https://github.com/Peak-Studios)
 
@@ -210,7 +228,6 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [qbx_scrapyard](https://github.com/qbox-project/qbx_scrapyard) | GPL-3.0 | commit `f175d09f2c` |
 | [qbx_towjob](https://github.com/qbox-project/qbx_towjob) | GPL-3.0 | commit `b396db0229` |
 | [qbx_streetraces](https://github.com/qbox-project/qbx_streetraces) | GPL-3.0 | commit `8495bcd1db` |
-| [qbx_storerobbery](https://github.com/qbox-project/qbx_storerobbery) | GPL-3.0 | commit `9ba1cc7f76` |
 | [qbx_spawn](https://github.com/qbox-project/qbx_spawn) | GPL-3.0 | commit `4165493796` |
 | [qbx_smallresources](https://github.com/qbox-project/qbx_smallresources) | GPL-3.0 | commit `2d295d2155` |
 | [qbx_diving](https://github.com/qbox-project/qbx_diving) | GPL-3.0 | commit `287ea57cd2` |

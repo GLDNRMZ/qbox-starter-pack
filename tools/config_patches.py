@@ -61,12 +61,54 @@ PATCHES = {
     },
 
     '[other]/tr-lumberjack/shared/config.lua': {
-        'why': "notifications, progress bars and menus use ox_lib like the rest of the pack, and fuel uses ox_fuel (defaults: qbcore UI, cdn-fuel).",
+        'why': "notifications, progress bars and menus use ox_lib like the rest of the pack, and fuel uses lc_fuel, the pack's fuel script (defaults: qbcore UI, cdn-fuel).",
         'edits': [
             ('Config.notification = "qbcore"', 'Config.notification = "ox"'),
             ('Config.progress = "qbcore"', 'Config.progress = "ox"'),
             ('Config.menu = "qbcore"', 'Config.menu = "ox"'),
-            ('Config.fuel = "cdn-fuel"', 'Config.fuel = "ox"'),
+            ('Config.fuel = "cdn-fuel"', 'Config.fuel = "lc_fuel"'),
+        ],
+    },
+
+    '[libs]/lc_utils/config.lua': {
+        'why': "set up for this pack: Qbox, lc_fuel, ox_inventory, ox_target, ox_lib notifications and ps-mdt (defaults: QBCore, markers, no integrations).",
+        'edits': [
+            ('Config.framework = "QBCore"', 'Config.framework = "Qbox"'),
+            ("\t['fuel'] = \"default\",", "\t['fuel'] = \"lc_fuel\","),
+            ("\t['inventory'] = \"default\",", "\t['inventory'] = \"ox_inventory\","),
+            ("\t['mdt'] = \"default\",", "\t['mdt'] = \"ps-mdt\","),
+            ("\t['target'] = \"disabled\",", "\t['target'] = \"ox_target\","),
+            ("\t['notification'] = \"default\",", "\t['notification'] = \"ox_lib\","),
+        ],
+    },
+
+    '[libs]/lc_utils/fxmanifest.lua': {
+        'why': "uses oxmysql's MySQL library (the pack has no mysql-async; oxmysql provides the same functions).",
+        'edits': [('"@mysql-async/lib/MySQL.lua",', '"@oxmysql/lib/MySQL.lua",')],
+    },
+
+    '[other]/lc_fuel/fxmanifest.lua': {
+        'why': "uses oxmysql's MySQL library (the pack has no mysql-async; oxmysql provides the same functions).",
+        'edits': [('"@mysql-async/lib/MySQL.lua",', '"@oxmysql/lib/MySQL.lua",')],
+    },
+
+    '[other]/lc_fuel/config.lua': {
+        'why': "the fuel discount for police covers the pack's other police departments too (bcso, sasp).",
+        'edits': [
+            ('    ["police"] = 90, ', '    ["police"] = 90,\n    ["bcso"] = 90,\n    ["sasp"] = 90, '),
+        ],
+    },
+
+    '[projectsloth]/ps-adminmenu/shared/config.lua': {
+        'why': "fuel set to lc_fuel, the pack's fuel script. The default (ps-fuel) is not in the pack, so the admin refuel and spawn options failed.",
+        'edits': [('Config.Fuel = "ps-fuel"', 'Config.Fuel = "lc_fuel"')],
+    },
+
+    '[other]/lation_247robbery/config/shared.lua': {
+        'why': "police alerts go to ps-dispatch, and the police jobs are the pack's (police, bcso, sasp; the default listed a `sheriff` job that does not exist).",
+        'edits': [
+            ("jobs = { 'police', 'sheriff' },", "jobs = { 'police', 'bcso', 'sasp' },"),
+            ("dispatch = 'custom',", "dispatch = 'ps-dispatch',"),
         ],
     },
 
@@ -284,9 +326,9 @@ PATCHES = {
     },
 
     '[jimathy]/jim-jobgarage/config.lua': {
-        'why': "fuel set to ox_fuel, the pack's fuel script (default: ps-fuel).",
+        'why': "fuel set to lc_fuel, the pack's fuel script (default: ps-fuel).",
         'edits': [
-            ('Fuel = "ps-fuel",', 'Fuel = "ox_fuel",'),
+            ('Fuel = "ps-fuel",', 'Fuel = "lc_fuel",'),
         ],
     },
 

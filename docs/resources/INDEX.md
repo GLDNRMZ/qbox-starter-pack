@@ -11,7 +11,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [ox_target](ox_target.md) | The "third eye" interaction system | [overextended](https://github.com/overextended/ox_target) | `[ox]` |
 | [ox_doorlock](ox_doorlock.md) | Locks and unlocks doors, with access by job, item or player | [overextended](https://github.com/overextended/ox_doorlock) | `[ox]` |
 | [ox_inventory](ox_inventory.md) | The inventory: slots, weight, item metadata, stashes, drops and weapons | [Samuels-Development](https://github.com/Samuels-Development/ox_inventory) | `[ox]` |
-| [ox_fuel](ox_fuel.md) | Fuel for vehicles: vehicles use fuel as they drive and refuel at gas stations or with a jerry can | [overextended](https://github.com/overextended/ox_fuel) | `[ox]` |
+| [lc_fuel](lc_fuel.md) | Fuel: petrol in three grades, diesel and electric | [LeonardoSoares98](https://github.com/LeonardoSoares98/lc_fuel) | `[other]` |
 
 ## Voice
 
@@ -44,7 +44,6 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [qbx_scrapyard](qbx_scrapyard.md) | Scrap specific vehicles at the scrapyard for materials | [qbox-project](https://github.com/qbox-project/qbx_scrapyard) | `[qbx]` |
 | [qbx_towjob](qbx_towjob.md) | The tow truck job: pick up broken-down vehicles and deliver them to the depot | [qbox-project](https://github.com/qbox-project/qbx_towjob) | `[qbx]` |
 | [qbx_streetraces](qbx_streetraces.md) | Quick street races with a buy-in | [qbox-project](https://github.com/qbox-project/qbx_streetraces) | `[qbx]` |
-| [qbx_storerobbery](qbx_storerobbery.md) | Rob store cash registers and safes | [qbox-project](https://github.com/qbox-project/qbx_storerobbery) | `[qbx]` |
 | [qbx_spawn](qbx_spawn.md) | The spawn selector when you load a character: last location or public spawns | [qbox-project](https://github.com/qbox-project/qbx_spawn) | `[qbx]` |
 | [qbx_smallresources](qbx_smallresources.md) | Many small gameplay features: consumables, crouch (**K**), cruise control, AFK kick, no NPC dispatch, tackling, vehicle push, recoil and more | [qbox-project](https://github.com/qbox-project/qbx_smallresources) | `[qbx]` |
 | [qbx_diving](qbx_diving.md) | Dive for coral to sell, with police alerts for illegal diving | [qbox-project](https://github.com/qbox-project/qbx_diving) | `[qbx]` |
@@ -102,6 +101,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [ps_lib](ps_lib.md) | Project Sloth's library, required by ps-mdt | [Project-Sloth](https://github.com/Project-Sloth/ps_lib) | `[libs]` |
 | [xrb-lib](xrb-lib.md) | Shared helper library for xrb-hunting | [xrb-script](https://github.com/xrb-script/xrb-lib) | `[libs]` |
 | [mt_lib](mt_lib.md) | UI library (NPC dialogue windows and more) used by tr-lumberjack | [MT-Scripts](https://github.com/MT-Scripts/mt_lib) | `[libs]` |
+| [lc_utils](lc_utils.md) | Shared library for lc_fuel: framework, inventory, target and notification bridges | [LeonardoSoares98](https://github.com/LeonardoSoares98/lc_utils) | `[libs]` |
 | [PolyZone](PolyZone.md) | Zone library still used by ps-dispatch | [mkafrin](https://github.com/mkafrin/PolyZone) | `[libs]` |
 | [qb-interior](qb-interior.md) | Interior shells used by gldnrmz-housekeeper's cleaning jobs | [qbcore-framework](https://github.com/qbcore-framework/qb-interior) | `[libs]` |
 | [bl_ui](bl_ui.md) | Byte Labs minigames and UI pieces used by other resources (e.g | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_ui) | `[libs]` |
@@ -172,6 +172,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 
 | Resource | What it does | Creator | Folder |
 |---|---|---|---|
+| [lation_247robbery](lation_247robbery.md) | 24/7 store robbery: pick the register lock, crack the back-office computer for the safe code, then empty the safe | [iamlation](https://github.com/iamlation/lation_247robbery) | `[other]` |
 | [randol_carheist](randol_carheist.md) | High-value car heist: get the papers, steal the target vehicle and deliver it | [Randolio](https://github.com/Randolio/randol_carheist) | `[randolio]` |
 | [randol_subheist](randol_subheist.md) | Submarine heist | [Randolio](https://github.com/Randolio/randol_subheist) | `[randolio]` |
 | [randol_moneywash](randol_moneywash.md) | Wash dirty money into clean cash at a money washer ped, with optional fees | [Randolio](https://github.com/Randolio/randol_moneywash) | `[randolio]` |
@@ -205,6 +206,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | Resource | What it does | Creator | Folder |
 |---|---|---|---|
 | [LNS_Housing](LNS_Housing.md) | Housing and real estate: starter apartments for every player, houses for sale or rent through a real estate job, furniture placement, power and climate in each home, lawns that grow and need mowing, upgradable locks, burglar alarms, doorbell cameras, a locksmith and police raids with a battering ram | [LumaNodeStudios](https://github.com/LumaNodeStudios/LNS_Housing) | `[other]` |
+| [VehicleDeformation](VehicleDeformation.md) | Synced vehicle damage: dents and crash damage look the same for every player, not only the driver | [Kiminaze](https://github.com/Kiminaze/VehicleDeformation) | `[other]` |
 | [randol_tutorial](randol_tutorial.md) | A guided camera tour of useful places for new players | [Randolio](https://github.com/Randolio/randol_tutorial) | `[randolio]` |
 | [gldnrmz-openables](gldnrmz-openables.md) | Items that open into rewards: ammo boxes, cigarette packs, job starter kits and gift boxes | [GLDNRMZ](https://github.com/GLDNRMZ/gldnrmz-openables) | `[gldnrmz]` |
 | [gldnrmz-elevators](gldnrmz-elevators.md) | Multi-floor elevators that can be locked by job, grade, item or citizen ID | [GLDNRMZ](https://github.com/GLDNRMZ/gldnrmz-elevators) | `[gldnrmz]` |

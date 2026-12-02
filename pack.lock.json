@@ -64,6 +64,20 @@
       ]
     }
   },
+  "VehicleDeformation": {
+    "repo": "Kiminaze/VehicleDeformation",
+    "branch": "main",
+    "commit": "e8142ec4e722830b9596f16fa2e7430ee98f77ab",
+    "release": {
+      "tag": "v3.0.1",
+      "assets": [
+        "VehicleDeformation.zip"
+      ],
+      "dirs": [
+        "VehicleDeformation"
+      ]
+    }
+  },
   "__base__": {
     "repo": "Qbox-project/txAdminRecipe",
     "branch": "main",
@@ -420,6 +434,39 @@
       ],
       "dirs": [
         "jim_bridge"
+      ]
+    }
+  },
+  "lation_247robbery": {
+    "repo": "iamlation/lation_247robbery",
+    "branch": "main",
+    "commit": "1c0c34418c7ee96bf1e3ae46286bce0ad3a4cfcd",
+    "release": {
+      "tag": "1.5.1",
+      "assets": [
+        "lation_247robbery.zip"
+      ]
+    }
+  },
+  "lc_fuel": {
+    "repo": "LeonardoSoares98/lc_fuel",
+    "branch": "main",
+    "commit": "5cf82f0c0d4c81664cb7d653f9fa2d93402bb7d6",
+    "release": {
+      "tag": "v1.2.4",
+      "assets": [
+        "lc_fuel.zip"
+      ]
+    }
+  },
+  "lc_utils": {
+    "repo": "LeonardoSoares98/lc_utils",
+    "branch": "main",
+    "commit": "8a361237ce904f3e71beed380107cd0407d5f22b",
+    "release": {
+      "tag": "v1.4.0",
+      "assets": [
+        "lc_utils.zip"
       ]
     }
   },

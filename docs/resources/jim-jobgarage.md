@@ -21,7 +21,7 @@ Job vehicle garages: on-duty workers take out and return job vehicles at a parki
 ## Set up by this pack
 
 - Only the mechanic garage is set up. The creator's police and EMS examples are removed, because those jobs already have vehicle garages in qbx_police and qbx_ambulancejob.
-- Fuel set to ox_fuel.
+- Fuel set to lc_fuel.
 - Files replaced with the pack's version: `config.lua`, `shared/locations.lua`.
 
 ## Settings worth knowing

@@ -60,10 +60,6 @@ DOCS = {
                   'Its license: use it on your server, download it only from the original GitHub repository, and do not redistribute or sell it, changed or not.',
                   'qbx_core closes the loading screen when character selection opens.'],
     },
-    'ox_fuel': {
-        'what': 'Fuel for vehicles: vehicles use fuel as they drive and refuel at gas stations or with a jerry can.',
-        'play': ['Park at a pump, get out and target the pump (or press **E**) to refuel.'],
-    },
     'qbx_invimages': {'what': 'Item images for Qbox\'s base items. Installed straight into ox_inventory\'s image folder.'},
 
     # ------------------------------------------------------------------ voice
@@ -106,7 +102,6 @@ DOCS = {
     'qbx_scrapyard': {'what': 'Scrap specific vehicles at the scrapyard for materials.'},
     'qbx_towjob': {'what': 'The tow truck job: pick up broken-down vehicles and deliver them to the depot.', 'play': ['Tow drivers use `/tow` to hook a vehicle.']},
     'qbx_streetraces': {'what': 'Quick street races with a buy-in.', 'play': ['`/createrace <amount>`, then `/startrace`.']},
-    'qbx_storerobbery': {'what': 'Rob store cash registers and safes. Alerts police.'},
     'qbx_spawn': {'what': 'The spawn selector when you load a character: last location or public spawns. Your starter apartment (LNS_Housing) is at WIWANG Apartments.'},
     'qbx_smallresources': {'what': 'Many small gameplay features: consumables, crouch (**K**), cruise control, AFK kick, no NPC dispatch, tackling, vehicle push, recoil and more.', 'notes': ['Each feature has its own folder and config.']},
     'qbx_diving': {'what': 'Dive for coral to sell, with police alerts for illegal diving.'},
@@ -372,7 +367,7 @@ DOCS = {
         'what': 'Job vehicle garages: on-duty workers take out and return job vehicles at a parking stand, with liveries, extras, colours and items in the trunk set per vehicle.',
         'play': ['Mechanics: use the parking stand at Benny\'s to take out a van, tow truck or flatbed. Return it at the same stand.'],
         'pack': ['Only the mechanic garage is set up. The creator\'s police and EMS examples are removed, because those jobs already have vehicle garages in qbx_police and qbx_ambulancejob.',
-                 'Fuel set to ox_fuel.'],
+                 'Fuel set to lc_fuel.'],
         'notes': ['**Add garages for other jobs** in `shared/locations.lua`: a job name, a spawn point, a parking stand and a list of vehicles. The comments at the top of the file explain every option.'],
     },
 
@@ -395,7 +390,7 @@ DOCS = {
         'play': ['Start at the lumber depot in east Los Santos (blip). Rent a work van with a trailer ($100, refunded $50 on return) and buy an axe at the depot shop.',
                  'Chop trees in the forest, load logs, and process them at the crafting bench near Paleto.',
                  'Sell planks and firewood, or toys and handles, at the two buyers in Cypress Flats. Or take the delivery job: haul a trailer of logs to the docks.'],
-        'pack': ['Notifications, menus and progress bars use ox_lib; fuel uses ox_fuel.',
+        'pack': ['Notifications, menus and progress bars use ox_lib; fuel uses lc_fuel.',
                  "Fixed: every payment used an item called `cash`, which Qbox doesn't have, so van rental, refunds and sales all failed. They now use Qbox cash.",
                  'Needs mt_lib (in `[libs]`) for its NPC conversations.',
                  'Items and images added to ox_inventory.'],
@@ -448,5 +443,35 @@ DOCS = {
         'notes': ['**Give a business its first manager:** in the txAdmin Live Console, `setjob <player id> vu 3` (or `tequilala 3`). The manager then hires everyone else from the till.',
                   'Recipes, prices, stations and catering are in `server/unusedLocations.lua/vu_base.lua` and `tequilala_base.lua`. Its own settings are in `shared/config.lua`.',
                   "**Adding more businesses later:** md-jobs has ready-made Bean Machine, Pop's Diner, Limey's, uWu Café, Pizza This and more in `server/unusedLocations.lua/`. Each needs its custom interior (MLO) installed, then the file added to `fxmanifest.lua` and its items from `items/`."],
+    },
+
+    # ------------------------------------------------------------------ added in 0.1.13
+    'lc_fuel': {
+        'what': "Fuel: petrol in three grades, diesel and electric. Vehicles use fuel by type, class, speed and driving style; diesel vehicles need diesel and electric cars charge at chargers. Pump with a hose from the pump to your car.",
+        'play': ['Park at a pump, get out and use **Left Alt** on the pump, pick the fuel type and amount, pay with cash or bank, then take the nozzle to your car.',
+                 '**Electric cars** charge at the electric chargers (blips on the map).',
+                 'Buy a **jerry can** at a pump to carry fuel. `/fuel_type` shows what your vehicle takes.'],
+        'pack': ['Replaces ox_fuel.',
+                 "Set up for Qbox, ox_inventory, ox_target, ox_lib and ps-mdt through its library, lc_utils (in `[libs]`).",
+                 "Both use oxmysql's database library (they were written for mysql-async).",
+                 "A small pack resource, `pack_fuelstate` (in `[pack]`), keeps ox_fuel-style fuel values in step with lc_fuel, so the job vehicles from Randolio's jobs, vehiclehandler, the vehicle push and the other scripts written for ox_fuel keep working.",
+                 'Police (all three departments) get 90% off fuel and EMS 80%.'],
+        'notes': ['Prices, tank sizes, consumption, diesel vehicles, pump and charger locations are in `config.lua`.',
+                  'Streams two small props (the electric charger and its plug, about 3 MB).'],
+    },
+    'lc_utils': {'what': "Shared library for lc_fuel: framework, inventory, target and notification bridges."},
+    'lation_247robbery': {
+        'what': "24/7 store robbery: pick the register lock, crack the back-office computer for the safe code, then empty the safe.",
+        'play': ['Bring a **lockpick**, target a 24/7 register and pass the skill check. Registers pay dirty money (`black_money`).',
+                 'Find the code on the computer in the back, then open the safe for a bigger payout.',
+                 'Wash dirty money at the money wash (randol_moneywash).'],
+        'pack': ['Replaces qbx_storerobbery.',
+                 "Police alerts go to ps-dispatch, for the pack's police jobs (police, bcso, sasp)."],
+        'notes': ['Rewards, cooldowns, the minimum number of police online (default 0) and the skill checks are in `config/shared.lua`.'],
+    },
+    'VehicleDeformation': {
+        'what': "Synced vehicle damage: dents and crash damage look the same for every player, not only the driver.",
+        'pack': ['Installed as released. Nothing to configure.'],
+        'notes': ["Vehicles do not yet keep their dents after being stored in a garage; that would need qbx_garages to save and reapply them through this resource's exports."],
     },
 }

@@ -1,4 +1,4 @@
--- Qbox Starter Pack: notifications, progress bars and menus use ox_lib like the rest of the pack, and fuel uses ox_fuel (defaults: qbcore UI, cdn-fuel).
+-- Qbox Starter Pack: notifications, progress bars and menus use ox_lib like the rest of the pack, and fuel uses lc_fuel, the pack's fuel script (defaults: qbcore UI, cdn-fuel).
 -- Built by tools/build_configs.py from the creator's file plus the edits in tools/config_patches.py.
 -- Configuration settings
 Config = Config or {}
@@ -14,7 +14,7 @@ Config.progress = "ox"  -- Options: qbcore, ox
 Config.menu = "ox"  -- Options: qbcore, ox
 
 -- Fuel System
-Config.fuel = "ox" -- Export for fuel script (if using ox just put "ox")
+Config.fuel = "lc_fuel" -- Export for fuel script (if using ox just put "ox")
 
 -- Blips
 Config.useBlips = true  -- true = Enabled, false = Disabled

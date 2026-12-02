@@ -27,7 +27,7 @@ Commands found in the code (some are admin-only or need a job): `/admin`, `/head
 
 ## Set up by this pack
 
-Installed as the creator released it. Nothing to configure to get started.
+- Files replaced with the pack's version: `shared/config.lua`.
 
 ## Settings worth knowing
 
