@@ -24,7 +24,7 @@ Inventory extras: weapons and big items show on your back, bulky items make you 
 
 - Carry list set up for this pack's bulky stolen goods (bl_houserobbery, sd-parceltheft).
 - Back items include the hunting musket, pump shotgun and battleaxe.
-- Files replaced with the pack's version: `backItems/config.lua`, `dragCraft/config.lua`, `itemCarry/config.lua`.
+- Files replaced with the pack's version: `backItems/config.lua`, `dragCraft/config.lua`, `itemCarry/client/main.lua`, `itemCarry/config.lua`.
 
 ## Settings worth knowing
 

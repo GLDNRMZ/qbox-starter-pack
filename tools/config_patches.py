@@ -4,6 +4,14 @@ Keys are paths relative to the server's resources folder. `why` goes in the file
 """
 
 PATCHES = {
+    '[other]/VehicleDeformation/client/deformation.lua': {
+        'why': "debug printing off: the creator ships it on, so every player's F8 console logged each damaged vehicle it loaded.",
+        'edits': [("local DEBUG = true", "local DEBUG = false")],
+    },
+    '[other]/sleepless_inventory_addons/itemCarry/client/main.lua': {
+        'why': "a leftover debug print removed: every player's F8 console logged `change handle` whenever anyone picked up or put down a carried item.",
+        'edits': [("    print('change handle', carryItem)\n", "")],
+    },
     '[jimathy]/jim-trains/config.lua': {
         'why': "ticket money is not paid into a `cityhall` society account, which this pack does not create; the fee simply leaves the economy.",
         'edits': [('societyAccount = "cityhall",', 'societyAccount = "",')],
