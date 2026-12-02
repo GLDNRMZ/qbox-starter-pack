@@ -4,7 +4,51 @@ Keys are paths relative to the server's resources folder. `why` goes in the file
 """
 
 PATCHES = {
-    '[other]/md-jobs/shared/config.lua': {
+    '[mustache]/md-drugs/shared/config.lua': {
+        'why': "police alerts go to ps-dispatch and animations use scully_emotemenu, which this pack uses (defaults: ox dispatch, rpemotes).",
+        'edits': [
+            ("Config.Dispatch = 'ox'", "Config.Dispatch = 'ps'"),
+            ("Config.Emotes = 'rpemotes'", "Config.Emotes = 'scully'"),
+        ],
+    },
+
+    '[renewed]/Renewed-Sirensync/config.lua': {
+        'why': "the siren toggle is on G. Its default, Left Alt, is the pack's interact key (ox_target).",
+        'edits': [("sirenToggle  = 'LMENU',", "sirenToggle  = 'G',")],
+    },
+
+    '[xt]/xt-tacvision/configs/client.lua': {
+        'why': "night vision and thermal are on F5 and F6. The defaults clashed: F10 opens the multijob menu.",
+        'edits': [
+            ("toggleNightVision = 'F9',", "toggleNightVision = 'F5',"),
+            ("toggleThermal = 'F10'", "toggleThermal = 'F6'"),
+        ],
+    },
+
+    '[xt]/xt-anchors/config.lua': {
+        'why': "the anchor key is J. The default, N, is FiveM's push-to-talk key.",
+        'edits': [("anchorKey = 'N',", "anchorKey = 'J',")],
+    },
+
+    '[xt]/xt-robnpcs/configs/shared.lua': {
+        'why': "the pack's other police departments (bcso, sasp) cannot rob locals either.",
+        'edits': [("        'police',\n        'ambulance'", "        'police',\n        'bcso',\n        'sasp',\n        'ambulance'")],
+    },
+
+    '[other]/sleepless_inventory_addons/backItems/config.lua': {
+        'why': "the hunting musket, pump shotgun and lumberjack battleaxe also show on the player's back.",
+        'edits': [("Config.BackItems = {", """Config.BackItems = {
+    ['WEAPON_MUSKET'] = { prio = 3, group = 'back' },
+    ['WEAPON_PUMPSHOTGUN'] = { prio = 3, group = 'back' },
+    ['WEAPON_BATTLEAXE'] = { prio = 1, group = 'back' },""")],
+    },
+
+    '[other]/sleepless_inventory_addons/dragCraft/config.lua': {
+        'why': "the example recipe (garbage + metal scrap = lockpick) uses this pack's item name for metal scrap (`metalscrap`).",
+        'edits': [("['scrapmetal'] = { need = 0.1, remove = true },", "['metalscrap'] = { need = 0.1, remove = true },")],
+    },
+
+    '[mustache]/md-jobs/shared/config.lua': {
         'why': "Qbox mode, and business money goes through the bank's Renewed-Banking exports, which lwk_bank answers (defaults: qb, qb banking).",
         'edits': [
             ("Config.Framework = 'qb'", "Config.Framework = 'qbx'"),
@@ -12,7 +56,7 @@ PATCHES = {
         ],
     },
 
-    '[other]/md-jobs/fxmanifest.lua': {
+    '[mustache]/md-jobs/fxmanifest.lua': {
         'why': ("loads Qbox's player data (needed in qbx mode), and runs only the two businesses set in GTA's own interiors, "
                 "Vanilla Unicorn and Tequi-la-la. The other locations need custom interiors (MLOs), and its Burger Shot "
                 "needs a custom interior too."),
@@ -24,7 +68,7 @@ PATCHES = {
         ],
     },
 
-    '[other]/md-jobs/server/unusedLocations.lua/vu_base.lua': {
+    '[mustache]/md-jobs/server/unusedLocations.lua/vu_base.lua': {
         'why': ("the catering van is keyed by job name, as md-jobs reads it (the original had no key, so catering could not spawn a van), "
                 "and cocktails use scully_emotemenu's Bartender emote (the `cocktail` emote is not in scully)."),
         'edits': [
@@ -33,7 +77,7 @@ PATCHES = {
         ],
     },
 
-    '[other]/md-jobs/server/unusedLocations.lua/tequilala_base.lua': {
+    '[mustache]/md-jobs/server/unusedLocations.lua/tequilala_base.lua': {
         'why': ("the catering van is keyed `tequilala` (it was `vu`), the tills use the `Tills` key md-jobs reads (as `till` they never appeared, "
                 "so there was no till or boss menu), and beer is left to jim-consumables, which already handles it."),
         'edits': [
@@ -223,9 +267,12 @@ PATCHES = {
 
     '[ox]/ox_inventory/data/shops.lua': {
         'why': ("General, Liquor, YouTool and Ammunation removed: ef_shops runs the convenience, liquor, hardware and "
-                "Ammu-Nation stores. Job, black-market and vending-machine shops stay here."),
+                "Ammu-Nation stores. Job, black-market and vending-machine shops stay here. The police armoury also sells "
+                "taser cartridges (xt-taser)."),
         'edits': [
             ('re', r'(?s)\tGeneral = \{.*?\n(\tPoliceArmoury = \{)', r'\1'),
+            ("\t\t\t{ name = 'WEAPON_STUNGUN', price = 500, metadata = { registered = true, serial = 'POL'} }",
+             "\t\t\t{ name = 'WEAPON_STUNGUN', price = 500, metadata = { registered = true, serial = 'POL'} },\n\t\t\t{ name = 'ammo-taser', price = 10 }"),
         ],
     },
 

@@ -13,9 +13,6 @@ return {
 ['telescope'] = { label = 'Telescope', weight = 5000, stack = false, description = 'Stolen from a house.' },
 ['wok'] = { label = 'Wok', weight = 1500, stack = false, description = 'Stolen from a house.' },
 
--- randol_meth: ingredients
-['acetone'] = { label = 'Acetone', weight = 500, stack = true, description = 'A cooking ingredient. Not for cooking food.' },
-['lithium'] = { label = 'Lithium', weight = 500, stack = true, description = 'A cooking ingredient. Not for cooking food.' },
 
 -- sd-parceltheft: what you find in stolen parcels
 ['gold_watch'] = { label = 'Gold Watch', weight = 200, stack = true, description = 'Probably not yours.' },

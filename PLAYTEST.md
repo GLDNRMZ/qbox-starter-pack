@@ -42,7 +42,10 @@ Run through this on a fresh install before each release. Note anything that fail
 - [ ] EMS: revive, pulse check. With no EMS on duty: `/help` brings the AI ambulance; Grandma revives.
 
 ## Crime
-- [ ] Store robbery, house robbery (bl_houserobbery), parcel theft, pickpocket, meth van, car heist, money wash.
+- [ ] Store robbery, house robbery (bl_houserobbery), parcel theft, pickpocket, car heist, money wash. Rob a local at gunpoint (xt-robnpcs).
+- [ ] Drugs (md-drugs): meth lab (biker interior via bob74_ipl), coke, weed harvest and blunts, corner selling to NPCs, a delivery. Dispatch alerts reach police.
+- [ ] Police: taser runs out and reloads with cartridges from the armoury; lights (Q), siren (G) and horn (E) in a police car; night vision (F5) with goggles on.
+- [ ] Weapons show on your back; carrying a stolen TV plays the carry animation. Metal detecting at Vespucci Beach. Anchor a boat (J).
 - [ ] Dumpster diving gives loot with images; sell trash to a homeless ped.
 - [ ] Drug dealer (night) buys drugs; pawn shop buys robbery loot.
 - [ ] Trap phone, vehicle hacking, hostage.

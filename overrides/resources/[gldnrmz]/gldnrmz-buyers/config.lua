@@ -1,10 +1,10 @@
 -- Qbox Starter Pack version of gldnrmz-buyers/config.lua.
 -- Same options as the original. What changed:
---   * Drug Dealer buys the drugs this pack's resources produce (qbx_drugs, qbx_weed, randol_meth).
+--   * Drug Dealer buys the finished drugs md-drugs makes (and Qbox's base drug items).
 --   * Pawn Shop buys jim-mining jewellery and the loot from bl_houserobbery, sd-parceltheft and
---     qbx_storerobbery/jewelery. Its society cut is off: the pack has no "pawn" society account.
---   * Meat grinder, Rx buyer and fish buyer removed: the pack has no hunting or pill scripts, and
---     wasabi_fishing has its own fish buyer at the Del Perro pier.
+--     qbx_jewelery. Its society cut is off: the pack has no "pawn" society account.
+--   * Meat grinder, Rx buyer and fish buyer removed: xrb-hunting, md-drugs and wasabi_fishing
+--     each have their own buyers.
 
 Config = {}
 
@@ -83,6 +83,19 @@ Config.Shops = {
         },
         items = {
             ['cokebaggy']            = { price = { min = 100, max = 140 }, label = 'Bag of Coke' },
+            ['cokebaggystagetwo']    = { price = { min = 130, max = 170 }, label = 'Bag of Coke (Tier 2)' },
+            ['cokebaggystagethree']  = { price = { min = 160, max = 210 }, label = 'Bag of Coke (Tier 3)' },
+            ['baggedcracked']        = { price = { min = 80, max = 120 },  label = 'Bag of Crack' },
+            ['baggedcrackedstagetwo']   = { price = { min = 100, max = 140 }, label = 'Bag of Crack (Tier 2)' },
+            ['baggedcrackedstagethree'] = { price = { min = 120, max = 170 }, label = 'Bag of Crack (Tier 3)' },
+            ['heroin_ready']         = { price = { min = 110, max = 150 }, label = 'Heroin Syringe' },
+            ['heroin_readystagetwo'] = { price = { min = 140, max = 180 }, label = 'Heroin Syringe (Tier 2)' },
+            ['heroin_readystagethree'] = { price = { min = 170, max = 220 }, label = 'Heroin Syringe (Tier 3)' },
+            ['methbags']             = { price = { min = 130, max = 170 }, label = 'Bag of Meth' },
+            ['smiley_tabs']          = { price = { min = 60, max = 90 },   label = 'LSD Tabs' },
+            ['shrooms']              = { price = { min = 40, max = 70 },   label = 'Shrooms' },
+            ['cupoflean']            = { price = { min = 60, max = 90 },   label = 'Cup of Lean' },
+            ['blunt']                = { price = { min = 40, max = 60 },   label = 'Blunt' },
             ['crack_baggy']          = { price = { min = 80, max = 120 },  label = 'Bag of Crack' },
             ['xtcbaggy']             = { price = { min = 60, max = 90 },   label = 'Bag of XTC' },
             ['oxy']                  = { price = { min = 120, max = 150 }, label = 'Oxycodone' },

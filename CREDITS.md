@@ -172,6 +172,8 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | Resource | License | Version |
 |---|---|---|
 | [md-jobs](https://github.com/Mustachedom/md-jobs) | GPL-3.0 | commit `863d0fb097` |
+| [md-drugs](https://github.com/Mustachedom/md-drugs) | CC-BY-NC-SA-4.0 | commit `0e55a18676` |
+| [md-metaldetecting](https://github.com/Mustachedom/md-metaldetecting) | CC-BY-NC-SA-4.0 | commit `be1451d064` |
 
 ## [overextended](https://github.com/overextended)
 
@@ -215,7 +217,6 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [qbx_vehicleshop](https://github.com/qbox-project/qbx_vehicleshop) | GPL-3.0 | commit `9502c6494c` |
 | [qbx_seatbelt](https://github.com/qbox-project/qbx_seatbelt) | GPL-3.0 | commit `05d4d47a23` |
 | [qbx_management](https://github.com/qbox-project/qbx_management) | GPL-3.0 | commit `8e6913003d` |
-| [qbx_weed](https://github.com/qbox-project/qbx_weed) | GPL-3.0 | commit `04fe6bac0f` |
 | [qbx_lapraces](https://github.com/qbox-project/qbx_lapraces) | GPL-3.0 | commit `5b7d8339ff` |
 | [qbx_garages](https://github.com/qbox-project/qbx_garages) | GPL-3.0 | commit `3dcd903132` |
 | [qbx_ambulancejob](https://github.com/qbox-project/qbx_ambulancejob) | GPL-3.0 | commit `0c2ca3c291` |
@@ -241,7 +242,6 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [qbx_jewelery](https://github.com/qbox-project/qbx_jewelery) | GPL-3.0 | commit `1cce647d37` |
 | [qbx_bankrobbery](https://github.com/qbox-project/qbx_bankrobbery) | GPL-3.0 | commit `8335ddd216` |
 | [qbx_garbagejob](https://github.com/qbox-project/qbx_garbagejob) | GPL-3.0 | commit `0702c5dc2f` |
-| [qbx_drugs](https://github.com/qbox-project/qbx_drugs) | GPL-3.0 | commit `997e5aa208` |
 | [safecracker](https://github.com/qbox-project/safecracker) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `9252ee803f` |
 | [mhacking](https://github.com/qbox-project/mhacking) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | release `v0.2.1` |
 
@@ -277,7 +277,6 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | [randol_pickpocket](https://github.com/Randolio/randol_pickpocket) | Custom (use on your server; no redistribution - see README) | commit `d4357ed025` |
 | [randol_vehhack](https://github.com/Randolio/randol_vehhack) | Custom (use on your server; no redistribution - see README) | commit `bcb1a3bb3d` |
 | [randol_exporting](https://github.com/Randolio/randol_exporting) | Custom (use on your server; no redistribution - see README) | commit `a32300cd4a` |
-| [randol_meth](https://github.com/Randolio/randol_meth) | Custom (use on your server; no redistribution - see README) | commit `12c6387a67` |
 | [randol_skydiving](https://github.com/Randolio/randol_skydiving) | Custom (use on your server; no redistribution - see README) | commit `859ed40257` |
 | [randol_carmeet](https://github.com/Randolio/randol_carmeet) | Custom (use on your server; no redistribution - see README) | commit `a4f88276e9` |
 | [randol_ghosthunting](https://github.com/Randolio/randol_ghosthunting) | Custom (use on your server; no redistribution - see README) | commit `db5ff35517` |
@@ -296,6 +295,8 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | Resource | License | Version |
 |---|---|---|
 | [Renewed-Weathersync](https://github.com/Renewed-Scripts/Renewed-Weathersync) | GPL-3.0 | release `v1.1.8` |
+| [Renewed-Sirensync](https://github.com/Renewed-Scripts/Renewed-Sirensync) | MIT | release `v1.0.2` |
+| [Renewed-Lib](https://github.com/Renewed-Scripts/Renewed-Lib) | GPL-3.0 | release `v2.0.7` |
 
 ## [Samuels-Development](https://github.com/Samuels-Development)
 
@@ -331,6 +332,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | Resource | License | Version |
 |---|---|---|
 | [nv_loadingscreen](https://github.com/Seekiii/nv_loadingscreen) | Custom (Nevera Development): use on your server, download only from the original GitHub repository, no redistribution or resale, changed or not | commit `696e6c7632` on branch `v1.6` |
+
+## [Sleepless-Development](https://github.com/Sleepless-Development)
+
+| Resource | License | Version |
+|---|---|---|
+| [sleepless_inventory_addons](https://github.com/Sleepless-Development/sleepless_inventory_addons) | GPL-3.0 | release `v2.2.11` |
 
 ## [snipe-scripts](https://github.com/snipe-scripts)
 
@@ -382,6 +389,10 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 | Resource | License | Version |
 |---|---|---|
 | [xt-prison](https://github.com/xT-Development/xt-prison) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | release `v1.4.9` |
+| [xt-taser](https://github.com/xT-Development/xt-taser) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `a370c429b2` |
+| [xt-tacvision](https://github.com/xT-Development/xt-tacvision) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `29b1322fd3` |
+| [xt-robnpcs](https://github.com/xT-Development/xt-robnpcs) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `61d5842653` |
+| [xt-anchors](https://github.com/xT-Development/xt-anchors) | Not stated in the release files. Check the repository, and ask the creator before sharing it. | commit `2965bdb5a6` |
 
 ## Item definitions
 

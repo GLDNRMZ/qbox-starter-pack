@@ -1,4 +1,4 @@
--- Qbox Starter Pack: General, Liquor, YouTool and Ammunation removed: ef_shops runs the convenience, liquor, hardware and Ammu-Nation stores. Job, black-market and vending-machine shops stay here.
+-- Qbox Starter Pack: General, Liquor, YouTool and Ammunation removed: ef_shops runs the convenience, liquor, hardware and Ammu-Nation stores. Job, black-market and vending-machine shops stay here. The police armoury also sells taser cartridges (xt-taser).
 -- Built by tools/build_configs.py from the creator's file plus the edits in tools/config_patches.py.
 return {
 	PoliceArmoury = {
@@ -13,7 +13,8 @@ return {
 			{ name = 'WEAPON_NIGHTSTICK', price = 100 },
 			{ name = 'WEAPON_PISTOL', price = 500, metadata = { registered = true, serial = 'POL' }, license = 'weapon' },
 			{ name = 'WEAPON_CARBINERIFLE', price = 1000, metadata = { registered = true, serial = 'POL' }, license = 'weapon', grade = 3 },
-			{ name = 'WEAPON_STUNGUN', price = 500, metadata = { registered = true, serial = 'POL'} }
+			{ name = 'WEAPON_STUNGUN', price = 500, metadata = { registered = true, serial = 'POL'} },
+			{ name = 'ammo-taser', price = 10 }
 		}, locations = {
 			vec3(451.51, -979.44, 30.68)
 		}, targets = {

@@ -31,7 +31,6 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [qbx_vehicleshop](qbx_vehicleshop.md) | Vehicle dealerships with test drives and financing | [qbox-project](https://github.com/qbox-project/qbx_vehicleshop) | `[qbx]` |
 | [qbx_seatbelt](qbx_seatbelt.md) | Seatbelts and harnesses | [qbox-project](https://github.com/qbox-project/qbx_seatbelt) | `[qbx]` |
 | [qbx_management](qbx_management.md) | Boss menus for jobs and gangs: hire, fire, promote and manage the society account | [qbox-project](https://github.com/qbox-project/qbx_management) | `[qbx]` |
-| [qbx_weed](qbx_weed.md) | Grow weed plants from seeds, feed and harvest them | [qbox-project](https://github.com/qbox-project/qbx_weed) | `[qbx]` |
 | [qbx_lapraces](qbx_lapraces.md) | Create and run lap races with checkpoints | [qbox-project](https://github.com/qbox-project/qbx_lapraces) | `[qbx]` |
 | [qbx_garages](qbx_garages.md) | Public, job, gang and house garages for storing and taking out vehicles, plus impound | [qbox-project](https://github.com/qbox-project/qbx_garages) | `[qbx]` |
 | [qbx_ambulancejob](qbx_ambulancejob.md) | The EMS job: hospital check-in, treating and reviving players, EMS vehicles and armory | [qbox-project](https://github.com/qbox-project/qbx_ambulancejob) | `[qbx]` |
@@ -57,7 +56,6 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [qbx_jewelery](qbx_jewelery.md) | Rob the Vangelico jewellery store display cases | [qbox-project](https://github.com/qbox-project/qbx_jewelery) | `[qbx]` |
 | [qbx_bankrobbery](qbx_bankrobbery.md) | Rob Fleeca banks and Pacific Standard using hacking devices and thermite | [qbox-project](https://github.com/qbox-project/qbx_bankrobbery) | `[qbx]` |
 | [qbx_garbagejob](qbx_garbagejob.md) | The garbage collector job: drive a route and collect bags | [qbox-project](https://github.com/qbox-project/qbx_garbagejob) | `[qbx]` |
-| [qbx_drugs](qbx_drugs.md) | Sell drugs to NPCs on corners and run deliveries for dealers | [qbox-project](https://github.com/qbox-project/qbx_drugs) | `[qbx]` |
 | [qbx_binoculars](qbx_binoculars.md) | Use binoculars with zoom | [Qbox-project](https://github.com/Qbox-project/qbx_binoculars) | `[qbx]` |
 | [qbx_fireworks](qbx_fireworks.md) | Firework items you can place and light | [Qbox-project](https://github.com/Qbox-project/qbx_fireworks) | `[qbx]` |
 | [qbx_chat_theme](qbx_chat_theme.md) | A clean theme for the chat box | [Qbox-project](https://github.com/Qbox-project/qbx_chat_theme) | `[qbx]` |
@@ -74,7 +72,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [ultra-voltlab](ultra-voltlab.md) | A voltage-matching minigame used by robberies | [ultrahacx](https://github.com/ultrahacx/ultra-voltlab) | `[other]` |
 | [illenium-appearance](illenium-appearance.md) | Character creation and clothing: create your look, clothing stores, barbers, tattoo shops and saved outfits | [iLLeniumStudios](https://github.com/iLLeniumStudios/illenium-appearance) | `[other]` |
 | [MugShotBase64](MugShotBase64.md) | Takes mugshot images of characters for other resources | [BaziForYou](https://github.com/BaziForYou/MugShotBase64) | `[other]` |
-| [Renewed-Weathersync](Renewed-Weathersync.md) | Syncs weather and time for every player | [Renewed-Scripts](https://github.com/Renewed-Scripts/Renewed-Weathersync) | `[other]` |
+| [Renewed-Weathersync](Renewed-Weathersync.md) | Syncs weather and time for every player | [Renewed-Scripts](https://github.com/Renewed-Scripts/Renewed-Weathersync) | `[renewed]` |
 | [xt-prison](xt-prison.md) | Prison: jail sentences, prison jobs and prison breaks | [xT-Development](https://github.com/xT-Development/xt-prison) | `[other]` |
 | [vehiclehandler](vehiclehandler.md) | Vehicle damage handling and repair/cleaning kits | [QuantumMalice](https://github.com/QuantumMalice/vehiclehandler) | `[other]` |
 | [nv_loadingscreen](nv_loadingscreen.md) | The loading screen: server name, description, social links, a rotating tips panel, a staff list, colour themes and optional music or video | [Seekiii](https://github.com/Seekiii/nv_loadingscreen) | `[other]` |
@@ -102,6 +100,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [xrb-lib](xrb-lib.md) | Shared helper library for xrb-hunting | [xrb-script](https://github.com/xrb-script/xrb-lib) | `[libs]` |
 | [mt_lib](mt_lib.md) | UI library (NPC dialogue windows and more) used by tr-lumberjack | [MT-Scripts](https://github.com/MT-Scripts/mt_lib) | `[libs]` |
 | [lc_utils](lc_utils.md) | Shared library for lc_fuel: framework, inventory, target and notification bridges | [LeonardoSoares98](https://github.com/LeonardoSoares98/lc_utils) | `[libs]` |
+| [Renewed-Lib](Renewed-Lib.md) | Shared library for xt-robnpcs (framework bridge, police count) | [Renewed-Scripts](https://github.com/Renewed-Scripts/Renewed-Lib) | `[libs]` |
 | [PolyZone](PolyZone.md) | Zone library still used by ps-dispatch | [mkafrin](https://github.com/mkafrin/PolyZone) | `[libs]` |
 | [qb-interior](qb-interior.md) | Interior shells used by gldnrmz-housekeeper's cleaning jobs | [qbcore-framework](https://github.com/qbcore-framework/qb-interior) | `[libs]` |
 | [bl_ui](bl_ui.md) | Byte Labs minigames and UI pieces used by other resources (e.g | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_ui) | `[libs]` |
@@ -130,6 +129,9 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 
 | Resource | What it does | Creator | Folder |
 |---|---|---|---|
+| [Renewed-Sirensync](Renewed-Sirensync.md) | Emergency vehicle lights and sirens, synced for everyone: lights, siren tones and the air horn | [Renewed-Scripts](https://github.com/Renewed-Scripts/Renewed-Sirensync) | `[renewed]` |
+| [xt-taser](xt-taser.md) | Tasers with cartridges: the stun gun holds a limited number of shots and needs reloading | [xT-Development](https://github.com/xT-Development/xt-taser) | `[xt]` |
+| [xt-tacvision](xt-tacvision.md) | Night vision and thermal goggles for police and tactical units | [xT-Development](https://github.com/xT-Development/xt-tacvision) | `[xt]` |
 | [ps-dispatch](ps-dispatch.md) | Police and EMS dispatch: alerts for shootings, robberies, 911 calls and more, with a call list and blips | [Project-Sloth](https://github.com/Project-Sloth/ps-dispatch) | `[projectsloth]` |
 | [ps-mdt](ps-mdt.md) | The police MDT: profiles, reports, warrants, BOLOs, vehicles, evidence, cases and court | [Project-Sloth](https://github.com/Project-Sloth/ps-mdt) | `[projectsloth]` |
 | [sd-policeradar](sd-policeradar.md) | A vehicle radar for police: front and rear speed, lock and plate reader | [Samuels-Development](https://github.com/Samuels-Development/sd-policeradar) | `[samuel]` |
@@ -151,7 +153,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [xrb-hunting](xrb-hunting.md) | Hunting: hunt deer, boar, coyotes, rabbits and farm animals in three hunting zones, skin them for meat and pelts, and sell to the butcher | [xrb-script](https://github.com/xrb-script/xrb-hunting) | `[other]` |
 | [tr-lumberjack](tr-lumberjack.md) | Lumberjack: chop trees, haul logs, craft planks, handles, firewood and wooden toys, and sell them | [trclassic92](https://github.com/trclassic92/tr-lumberjack) | `[other]` |
 | [0g_parceldelivery](0g_parceldelivery.md) | Courier work: pick up parcels and deliver them around Los Santos | [BVVS77](https://github.com/BVVS77/0g_parceldelivery) | `[other]` |
-| [md-jobs](md-jobs.md) | Player-run businesses: hireable jobs at the **Vanilla Unicorn** (cocktail bar) and **Tequi-la-la** (rock bar), with crafting stations, ingredient stores, tills, stashes, NPC catering orders and an after-hours shop | [Mustachedom](https://github.com/Mustachedom/md-jobs) | `[other]` |
+| [md-jobs](md-jobs.md) | Player-run businesses: hireable jobs at the **Vanilla Unicorn** (cocktail bar) and **Tequi-la-la** (rock bar), with crafting stations, ingredient stores, tills, stashes, NPC catering orders and an after-hours shop | [Mustachedom](https://github.com/Mustachedom/md-jobs) | `[mustache]` |
 | [anox-itservice](anox-itservice.md) | IT repair: take computer repair jobs, diagnose problems with skill checks, fix software or swap hardware, and watch out for prank calls and scam set-ups | [ANoXShadow](https://github.com/ANoXShadow/anox-itservice) | `[anox]` |
 | [anox-fooddelivery](anox-fooddelivery.md) | Food delivery: accept orders, collect food from restaurants and deliver it in your own vehicle | [ANoXShadow](https://github.com/ANoXShadow/anox-fooddelivery) | `[anox]` |
 | [anox-cardelivery](anox-cardelivery.md) | Car delivery: collect a car from a pick-up point and drive it to the drop-off without damaging it | [ANoXShadow](https://github.com/ANoXShadow/anox-cardelivery) | `[anox]` |
@@ -172,6 +174,8 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 
 | Resource | What it does | Creator | Folder |
 |---|---|---|---|
+| [md-drugs](md-drugs.md) | The drug trade: grow and process weed (blunts, edibles, dabs), cook meth, cocaine, crack and heroin, make LSD, XTC, shrooms, mescaline and lean, run oxy deliveries and pharmacy scams, then sell on corners, to wholesale buyers, a travelling merchant or by delivery | [Mustachedom](https://github.com/Mustachedom/md-drugs) | `[mustache]` |
+| [xt-robnpcs](xt-robnpcs.md) | Rob locals at gunpoint: aim at a pedestrian, they put their hands up (or run, or fight back), and you take their cash and valuables | [xT-Development](https://github.com/xT-Development/xt-robnpcs) | `[xt]` |
 | [lation_247robbery](lation_247robbery.md) | 24/7 store robbery: pick the register lock, crack the back-office computer for the safe code, then empty the safe | [iamlation](https://github.com/iamlation/lation_247robbery) | `[other]` |
 | [randol_carheist](randol_carheist.md) | High-value car heist: get the papers, steal the target vehicle and deliver it | [Randolio](https://github.com/Randolio/randol_carheist) | `[randolio]` |
 | [randol_subheist](randol_subheist.md) | Submarine heist | [Randolio](https://github.com/Randolio/randol_subheist) | `[randolio]` |
@@ -179,7 +183,6 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | [randol_pickpocket](randol_pickpocket.md) | Pickpocket NPCs in certain zones of the city | [Randolio](https://github.com/Randolio/randol_pickpocket) | `[randolio]` |
 | [randol_vehhack](randol_vehhack.md) | Sabotage vehicles in different ways with a hacking device | [Randolio](https://github.com/Randolio/randol_vehhack) | `[randolio]` |
 | [randol_exporting](randol_exporting.md) | Steal requested vehicles and export them, with a twist | [Randolio](https://github.com/Randolio/randol_exporting) | `[randolio]` |
-| [randol_meth](randol_meth.md) | Cook meth in a van with a skill minigame, Breaking Bad style | [Randolio](https://github.com/Randolio/randol_meth) | `[randolio]` |
 | [sd-trapphone](sd-trapphone.md) | A burner trap phone that runs a street business: corner sales, drop-offs, plugs and turf | [Samuels-Development](https://github.com/Samuels-Development/sd-trapphone) | `[samuel]` |
 | [sd-parceltheft](sd-parceltheft.md) | Steal parcels from porches around the city and open them for loot | [Samuels-Development](https://github.com/Samuels-Development/sd-parceltheft) | `[samuel]` |
 | [bl_houserobbery](bl_houserobbery.md) | House robbery: break into houses, avoid waking the owners, and carry out furniture | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_houserobbery) | `[bytelabs]` |
@@ -192,6 +195,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 
 | Resource | What it does | Creator | Folder |
 |---|---|---|---|
+| [md-metaldetecting](md-metaldetecting.md) | Metal detecting on beaches and grass: dig up coins, jewellery, scrap and junk, level up to detect faster, and sell your finds | [Mustachedom](https://github.com/Mustachedom/md-metaldetecting) | `[mustache]` |
 | [randol_skydiving](randol_skydiving.md) | Solo skydiving jumps based on GTA Online's Junk Energy jumps, with several paid jump spots, parachute styles and smoke trails | [Randolio](https://github.com/Randolio/randol_skydiving) | `[randolio]` |
 | [randol_carmeet](randol_carmeet.md) | The LS Car Meet from GTA Online, using the game's own interior | [Randolio](https://github.com/Randolio/randol_carmeet) | `[randolio]` |
 | [randol_ghosthunting](randol_ghosthunting.md) | GTA Online inspired ghost hunting: photograph ghosts at night | [Randolio](https://github.com/Randolio/randol_ghosthunting) | `[randolio]` |
@@ -206,6 +210,8 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 | Resource | What it does | Creator | Folder |
 |---|---|---|---|
 | [LNS_Housing](LNS_Housing.md) | Housing and real estate: starter apartments for every player, houses for sale or rent through a real estate job, furniture placement, power and climate in each home, lawns that grow and need mowing, upgradable locks, burglar alarms, doorbell cameras, a locksmith and police raids with a battering ram | [LumaNodeStudios](https://github.com/LumaNodeStudios/LNS_Housing) | `[other]` |
+| [sleepless_inventory_addons](sleepless_inventory_addons.md) | Inventory extras: weapons and big items show on your back, bulky items make you carry them in both hands, and you can craft by dragging one item onto another | [Sleepless-Development](https://github.com/Sleepless-Development/sleepless_inventory_addons) | `[other]` |
+| [xt-anchors](xt-anchors.md) | Boat anchors: drop anchor so your boat stays put | [xT-Development](https://github.com/xT-Development/xt-anchors) | `[xt]` |
 | [VehicleDeformation](VehicleDeformation.md) | Synced vehicle damage: dents and crash damage look the same for every player, not only the driver | [Kiminaze](https://github.com/Kiminaze/VehicleDeformation) | `[other]` |
 | [randol_tutorial](randol_tutorial.md) | A guided camera tour of useful places for new players | [Randolio](https://github.com/Randolio/randol_tutorial) | `[randolio]` |
 | [gldnrmz-openables](gldnrmz-openables.md) | Items that open into rewards: ammo boxes, cigarette packs, job starter kits and gift boxes | [GLDNRMZ](https://github.com/GLDNRMZ/gldnrmz-openables) | `[gldnrmz]` |

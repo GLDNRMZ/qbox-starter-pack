@@ -50,6 +50,34 @@
       ]
     }
   },
+  "Renewed-Lib": {
+    "repo": "Renewed-Scripts/Renewed-Lib",
+    "branch": "main",
+    "commit": "2f3f09c7c81c9c4d6c3c0bca404de1673683f3be",
+    "release": {
+      "tag": "v2.0.7",
+      "assets": [
+        "Renewed-Lib.zip"
+      ],
+      "dirs": [
+        "Renewed-Lib"
+      ]
+    }
+  },
+  "Renewed-Sirensync": {
+    "repo": "Renewed-Scripts/Renewed-Sirensync",
+    "branch": "main",
+    "commit": "a0df198c8a5ef69de73c629ed359f1b1418f77c3",
+    "release": {
+      "tag": "v1.0.2",
+      "assets": [
+        "Renewed-Sirensync.zip"
+      ],
+      "dirs": [
+        "Renewed-Sirensync"
+      ]
+    }
+  },
   "Renewed-Weathersync": {
     "repo": "Renewed-Scripts/Renewed-Weathersync",
     "branch": "main",
@@ -114,6 +142,17 @@
       "tag": "anox-itservice",
       "assets": [
         "anox-itservice.zip"
+      ]
+    }
+  },
+  "ate_balloon": {
+    "repo": "Mustachedom/md-drugs",
+    "branch": "main",
+    "commit": "0e55a186767c8233814fa3221be6bc3513665877",
+    "release": {
+      "tag": "v.4",
+      "assets": [
+        "md-drugs.zip"
       ]
     }
   },
@@ -208,6 +247,12 @@
       "tag": "2.7.1",
       "assets": []
     }
+  },
+  "bostra_metaldetector": {
+    "repo": "Mustachedom/md-metaldetecting",
+    "branch": "main",
+    "commit": "be1451d0640004e6937f5b0cd4d1a3d4bfcd72f8",
+    "release": null
   },
   "cfx-server-data": {
     "repo": "citizenfx/cfx-server-data",
@@ -498,10 +543,27 @@
       ]
     }
   },
+  "md-drugs": {
+    "repo": "Mustachedom/md-drugs",
+    "branch": "main",
+    "commit": "0e55a186767c8233814fa3221be6bc3513665877",
+    "release": {
+      "tag": "v.4",
+      "assets": [
+        "md-drugs.zip"
+      ]
+    }
+  },
   "md-jobs": {
     "repo": "Mustachedom/md-jobs",
     "branch": "main",
     "commit": "863d0fb097176c822777943606ca379252eab221",
+    "release": null
+  },
+  "md-metaldetecting": {
+    "repo": "Mustachedom/md-metaldetecting",
+    "branch": "main",
+    "commit": "be1451d0640004e6937f5b0cd4d1a3d4bfcd72f8",
     "release": null
   },
   "mhacking": {
@@ -1483,6 +1545,20 @@
       "assets": []
     }
   },
+  "sleepless_inventory_addons": {
+    "repo": "Sleepless-Development/sleepless_inventory_addons",
+    "branch": "main",
+    "commit": "dff1de10339f4d650cc8ffa0979ec41d8acedc8c",
+    "release": {
+      "tag": "v2.2.11",
+      "assets": [
+        "sleepless_inventory_addons.zip"
+      ],
+      "dirs": [
+        "sleepless_inventory_addons"
+      ]
+    }
+  },
   "snipe-boombox": {
     "repo": "snipe-scripts/snipe-boombox",
     "branch": "master",
@@ -1568,6 +1644,12 @@
     "commit": "95139576a7d4c3ebff6dd48bb18a5aef6c563bec",
     "release": null
   },
+  "xt-anchors": {
+    "repo": "xT-Development/xt-anchors",
+    "branch": "main",
+    "commit": "2965bdb5a602794d02592b6c9f79b733f682543a",
+    "release": null
+  },
   "xt-prison": {
     "repo": "xT-Development/xt-prison",
     "branch": "main",
@@ -1581,5 +1663,28 @@
         "xt-prison"
       ]
     }
+  },
+  "xt-robnpcs": {
+    "repo": "xT-Development/xt-robnpcs",
+    "branch": "main",
+    "commit": "61d584265363c06172998b9f4202460f9e80fd7f",
+    "release": {
+      "tag": "v1.1.1",
+      "assets": [
+        "xt-robnpcs-v1.1.1.zip"
+      ]
+    }
+  },
+  "xt-tacvision": {
+    "repo": "xT-Development/xt-tacvision",
+    "branch": "main",
+    "commit": "29b1322fd36434359a6e1e5a98ed03dfa7c23569",
+    "release": null
+  },
+  "xt-taser": {
+    "repo": "xT-Development/xt-taser",
+    "branch": "main",
+    "commit": "a370c429b2509e8e708678a15ecbdac7f29e6a4f",
+    "release": null
   }
 }

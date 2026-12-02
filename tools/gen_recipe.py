@@ -128,7 +128,10 @@ def main():
                 # txAdmin sends files straight to the server, which rejects DELIMITER. The server accepts a
                 # trigger's BEGIN...END body as a normal statement, so drop DELIMITER and end with `;`.
                 # NO_AUTO_CREATE_USER is also removed: MySQL 8 no longer accepts it.
-                for search, replace in SQL_FIXES:
+                # `"sqlFix": true` applies those fixes; a list of [search, replace] pairs applies just those
+                # (for example making a creator's `DROP TABLE` + `CREATE TABLE` safe to run on a live database).
+                fixes = res['sqlFix'] if isinstance(res['sqlFix'], list) else SQL_FIXES
+                for search, replace in fixes:
                     r.task('replace_string', mode='literal', file=sql_file, search=search, replace=replace)
             r.task('query_database', file=sql_file)
         for p in res.get('remove', []):

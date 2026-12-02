@@ -8,7 +8,7 @@
 | Source | [github.com/Mustachedom/md-jobs](https://github.com/Mustachedom/md-jobs) |
 | Version in this pack | commit `863d0fb097` |
 | License | GPL-3.0 |
-| Installed at | `resources/[other]/md-jobs` |
+| Installed at | `resources/[mustache]/md-jobs` |
 
 ## What it does
 

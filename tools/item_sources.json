@@ -218,11 +218,29 @@
       "pisswaser_dark"
     ],
     "files": [
-      "[other]/md-jobs/items/Morpheous Pub/ox.md",
-      "[other]/md-jobs/items/Limeys/ox.md",
-      "[other]/md-jobs/items/Bean Machine/ox.md",
-      "[other]/md-jobs/items/Burger Shot/ox.md",
-      "[other]/md-jobs/items/Hookies/ox.md"
+      "[mustache]/md-jobs/items/Morpheous Pub/ox.md",
+      "[mustache]/md-jobs/items/Limeys/ox.md",
+      "[mustache]/md-jobs/items/Bean Machine/ox.md",
+      "[mustache]/md-jobs/items/Burger Shot/ox.md",
+      "[mustache]/md-jobs/items/Hookies/ox.md"
+    ]
+  },
+  "md-drugs": {
+    "credit": "Mustachedom/md-drugs (CC-BY-NC-SA-4.0), items_install/item_names/ox_inventory.md",
+    "files": [
+      "[mustache]/md-drugs/items_install/item_names/ox_inventory.md"
+    ]
+  },
+  "md-metaldetecting": {
+    "credit": "Mustachedom/md-metaldetecting (CC-BY-NC-SA-4.0), items/ox.md",
+    "files": [
+      "[mustache]/md-metaldetecting/items/ox.md"
+    ]
+  },
+  "xt-taser": {
+    "credit": "xT-Development/xt-taser, README",
+    "files": [
+      "[xt]/xt-taser/README.md"
     ]
   }
 }
