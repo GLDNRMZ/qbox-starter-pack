@@ -1,7 +1,8 @@
 """Edits the recipe makes on the server owner's machine during install, with txAdmin's replace_string.
 
 Used for resources whose license does not let the pack host a modified copy of their files
-(nv_loadingscreen: "download only from the original GitHub repository", no modified redistribution).
+(nv_loadingscreen: "download only from the original GitHub repository", no modified redistribution;
+VehicleDeformation: no publishing of modified files except a fork of the official repository).
 The pack repository holds only these search/replace rules; the resource itself is downloaded untouched
 from its creator and edited locally, like a server owner editing their own config.
 
@@ -44,6 +45,11 @@ NV_TIPS = '''const tipsConfig = [
 ];'''
 
 INSTALL_EDITS = {
+    'VehicleDeformation': [
+        # License: no publishing of modified files. The creator ships debug printing on, which logged every
+        # damaged vehicle it loaded to each player's F8 console.
+        ('client/deformation.lua', r'local DEBUG = true', 'local DEBUG = false'),
+    ],
     'nv_loadingscreen': [
         # The default config advertises the creator's own server and staff; start neutral instead.
         ('html/config.js', r'var staff_team = \[[\s\S]*?\n\]', 'var staff_team = []'),

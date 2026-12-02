@@ -16,8 +16,7 @@ Synced vehicle damage: dents and crash damage look the same for every player, no
 
 ## Set up by this pack
 
-- Installed as released. Nothing to configure.
-- Files replaced with the pack's version: `client/deformation.lua`.
+- Downloaded as released. During install, its debug printing is switched off (`local DEBUG = false` in `client/deformation.lua`); its license does not allow the pack to host a changed copy.
 
 ## Settings worth knowing
 

@@ -469,7 +469,7 @@ DOCS = {
     },
     'VehicleDeformation': {
         'what': "Synced vehicle damage: dents and crash damage look the same for every player, not only the driver.",
-        'pack': ['Installed as released. Nothing to configure.'],
+        'pack': ["Downloaded as released. During install, its debug printing is switched off (`local DEBUG = false` in `client/deformation.lua`); its license does not allow the pack to host a changed copy."],
         'notes': ["Vehicles do not yet keep their dents after being stored in a garage; that would need qbx_garages to save and reapply them through this resource's exports."],
     },
 

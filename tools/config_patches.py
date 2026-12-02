@@ -4,10 +4,6 @@ Keys are paths relative to the server's resources folder. `why` goes in the file
 """
 
 PATCHES = {
-    '[other]/VehicleDeformation/client/deformation.lua': {
-        'why': "debug printing off: the creator ships it on, so every player's F8 console logged each damaged vehicle it loaded.",
-        'edits': [("local DEBUG = true", "local DEBUG = false")],
-    },
     '[other]/sleepless_inventory_addons/itemCarry/client/main.lua': {
         'why': "a leftover debug print removed: every player's F8 console logged `change handle` whenever anyone picked up or put down a carried item.",
         'edits': [("    print('change handle', carryItem)\n", "")],
