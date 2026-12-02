@@ -2,7 +2,7 @@
 
 ## Removing a resource
 
-1. Check its `PACK_README.md` for the **"Needs these resources"** section of *other* resources: search the `resources` folder's `PACK_README.md` files for its name. Libraries and bridges (ox_lib, community_bridge, bl_bridge, jim_bridge, sd_lib, ps_lib, PolyZone and the others started near the top of `server.cfg`) are used by many resources; leave them in.
+1. Check its `PACK_README.md` for the **"Needs these resources"** section of *other* resources: search the `resources` folder's `PACK_README.md` files for its name. Libraries and bridges (ox_lib in `[ox]`, and everything in `[libs]`) are used by many resources; leave them in.
 2. Stop the server.
 3. Delete (or move out) the resource's folder.
 4. Start the server and read the console for errors.
@@ -21,7 +21,7 @@ Its items stay in `ox_inventory/data/items.lua`, which is harmless. Its database
    - **SQL**: import its `.sql` file into your database (HeidiSQL, or the `mysql` command line).
 4. Restart the server and read the console.
 
-**Tip:** if a resource asks you to `ensure` it after something, add a plain `ensure resource_name` line at the end of the resource list in `server.cfg`. If it is a library other resources need, add it to the libraries list near the top instead.
+**Tip:** if a resource asks you to `ensure` it after something, add a plain `ensure resource_name` line at the end of the resource list in `server.cfg`. If it is a library other resources need, put it in `resources/[libs]`, which starts before the creator folders.
 
 ## Paid or escrowed resources
 

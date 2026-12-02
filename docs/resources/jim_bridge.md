@@ -8,7 +8,7 @@
 | Source | [github.com/jimathy/jim_bridge](https://github.com/jimathy/jim_bridge) |
 | Version in this pack | release `v2.1.09` |
 | License | Not stated in the release files. Check the repository, and ask the creator before sharing it. |
-| Installed at | `resources/[jimathy]/jim_bridge` |
+| Installed at | `resources/[libs]/jim_bridge` |
 
 ## What it does
 

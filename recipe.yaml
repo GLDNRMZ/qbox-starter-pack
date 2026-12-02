@@ -2,7 +2,7 @@
 $engine: 3
 $onesync: on
 name: "Qbox Starter Pack"
-version: "0.1.7"
+version: "0.1.8"
 author: "GLDNRMZ"
 description: "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version."
 
@@ -18,15 +18,15 @@ tasks:
     src: "./tmp/x/qbox-base/txAdminRecipe-0a12aa7c3e023b9d22264db4fb200d5183321b56"
     dest: "./tmp/qbox"
 
-  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.7)
+  # Starter pack files (GLDNRMZ/qbox-starter-pack @ 0.1.8)
   - action: download_file
-    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.7"
+    url: "https://codeload.github.com/GLDNRMZ/qbox-starter-pack/zip/refs/tags/0.1.8"
     path: "./tmp/dl/pack.zip"
   - action: unzip
     src: "./tmp/dl/pack.zip"
     dest: "./tmp/x/pack"
   - action: move_path
-    src: "./tmp/x/pack/qbox-starter-pack-0.1.7"
+    src: "./tmp/x/pack/qbox-starter-pack-0.1.8"
     dest: "./tmp/pack"
   - action: move_path
     src: "./tmp/pack/server/server.cfg"
@@ -638,7 +638,7 @@ tasks:
     dest: "./resources/[qbx]/safecracker"
     overwrite: true
 
-  # [other]
+  # [libs]
   - action: download_file
     url: "https://github.com/itschip/screencapture/releases/download/v0.17.3/screencapture.zip"
     path: "./tmp/dl/screencapture.zip"
@@ -647,7 +647,7 @@ tasks:
     dest: "./tmp/x/screencapture"
   - action: move_path
     src: "./tmp/x/screencapture/screencapture"
-    dest: "./resources/[other]/screencapture"
+    dest: "./resources/[libs]/screencapture"
     overwrite: true
 
   # [qbx]
@@ -846,6 +846,8 @@ tasks:
     src: "./tmp/x/pillbox/pillbox-8b0f64cd64e86d1d0f4d48f96d74b8a74724a1fd"
     dest: "./resources/[other]/pillbox"
     overwrite: true
+
+  # [libs]
   - action: download_file
     url: "https://github.com/TheOrderFivem/community_bridge/releases/download/0.13.6/community_bridge.zip"
     path: "./tmp/dl/community_bridge.zip"
@@ -854,10 +856,8 @@ tasks:
     dest: "./tmp/x/community_bridge"
   - action: move_path
     src: "./tmp/x/community_bridge/community_bridge"
-    dest: "./resources/[other]/community_bridge"
+    dest: "./resources/[libs]/community_bridge"
     overwrite: true
-
-  # [jimathy]
   - action: download_file
     url: "https://github.com/jimathy/jim_bridge/releases/download/v2.1.09/jim_bridge-2.1.09.zip"
     path: "./tmp/dl/jim_bridge.zip"
@@ -866,10 +866,8 @@ tasks:
     dest: "./tmp/x/jim_bridge"
   - action: move_path
     src: "./tmp/x/jim_bridge/jim_bridge"
-    dest: "./resources/[jimathy]/jim_bridge"
+    dest: "./resources/[libs]/jim_bridge"
     overwrite: true
-
-  # [samuel]
   - action: download_file
     url: "https://codeload.github.com/Samuels-Development/sd_lib/zip/a009ce95c1dfe21edd2005ea86a0640ec8544195"
     path: "./tmp/dl/sd_lib.zip"
@@ -878,10 +876,8 @@ tasks:
     dest: "./tmp/x/sd_lib"
   - action: move_path
     src: "./tmp/x/sd_lib/sd_lib-a009ce95c1dfe21edd2005ea86a0640ec8544195"
-    dest: "./resources/[samuel]/sd_lib"
+    dest: "./resources/[libs]/sd_lib"
     overwrite: true
-
-  # [bytelabs]
   - action: download_file
     url: "https://codeload.github.com/Byte-Labs-Studio/bl_bridge/zip/cf425c651ff4a6cbfe232f004d017a9c4231f700"
     path: "./tmp/dl/bl_bridge.zip"
@@ -890,10 +886,8 @@ tasks:
     dest: "./tmp/x/bl_bridge"
   - action: move_path
     src: "./tmp/x/bl_bridge/bl_bridge-cf425c651ff4a6cbfe232f004d017a9c4231f700"
-    dest: "./resources/[bytelabs]/bl_bridge"
+    dest: "./resources/[libs]/bl_bridge"
     overwrite: true
-
-  # [projectsloth]
   - action: download_file
     url: "https://codeload.github.com/Project-Sloth/ps_lib/zip/03ef1861d34a977b4374b4cf20bbaa806e154833"
     path: "./tmp/dl/ps_lib.zip"
@@ -902,12 +896,10 @@ tasks:
     dest: "./tmp/x/ps_lib"
   - action: move_path
     src: "./tmp/x/ps_lib/ps_lib-03ef1861d34a977b4374b4cf20bbaa806e154833"
-    dest: "./resources/[projectsloth]/ps_lib"
+    dest: "./resources/[libs]/ps_lib"
     overwrite: true
   - action: query_database
-    file: "./resources/[projectsloth]/ps_lib/modules/ORM/server/orm.sql"
-
-  # [other]
+    file: "./resources/[libs]/ps_lib/modules/ORM/server/orm.sql"
   - action: download_file
     url: "https://github.com/mkafrin/PolyZone/releases/download/v2.6.2/PolyZone.zip"
     path: "./tmp/dl/PolyZone.zip"
@@ -916,7 +908,7 @@ tasks:
     dest: "./tmp/x/PolyZone"
   - action: move_path
     src: "./tmp/x/PolyZone"
-    dest: "./resources/[other]/PolyZone"
+    dest: "./resources/[libs]/PolyZone"
     overwrite: true
   - action: download_file
     url: "https://codeload.github.com/qbcore-framework/qb-interior/zip/0af85e04673eeee832dd607b8972fe02e9795e72"
@@ -926,10 +918,8 @@ tasks:
     dest: "./tmp/x/qb-interior"
   - action: move_path
     src: "./tmp/x/qb-interior/qb-interior-0af85e04673eeee832dd607b8972fe02e9795e72"
-    dest: "./resources/[other]/qb-interior"
+    dest: "./resources/[libs]/qb-interior"
     overwrite: true
-
-  # [bytelabs]
   - action: download_file
     url: "https://github.com/Byte-Labs-Studio/bl_ui/releases/download/v2.1.0/bl_ui.zip"
     path: "./tmp/dl/bl_ui.zip"
@@ -938,7 +928,7 @@ tasks:
     dest: "./tmp/x/bl_ui"
   - action: move_path
     src: "./tmp/x/bl_ui/bl_ui"
-    dest: "./resources/[bytelabs]/bl_ui"
+    dest: "./resources/[libs]/bl_ui"
     overwrite: true
   - action: download_file
     url: "https://github.com/Byte-Labs-Studio/bl_dialog/releases/download/v1.1.0/bl_dialog.zip"
@@ -948,10 +938,8 @@ tasks:
     dest: "./tmp/x/bl_dialog"
   - action: move_path
     src: "./tmp/x/bl_dialog"
-    dest: "./resources/[bytelabs]/bl_dialog"
+    dest: "./resources/[libs]/bl_dialog"
     overwrite: true
-
-  # [samuel]
   - action: download_file
     url: "https://github.com/Samuels-Development/sd-interact/releases/download/v1.0.2/sd-interact.zip"
     path: "./tmp/dl/sd-interact.zip"
@@ -960,8 +948,10 @@ tasks:
     dest: "./tmp/x/sd-interact"
   - action: move_path
     src: "./tmp/x/sd-interact/sd-interact"
-    dest: "./resources/[samuel]/sd-interact"
+    dest: "./resources/[libs]/sd-interact"
     overwrite: true
+
+  # [samuel]
   - action: download_file
     url: "https://github.com/Samuels-Development/sd-phone/releases/download/v1.1.2/sd-phone.zip"
     path: "./tmp/dl/sd-phone.zip"
@@ -2259,7 +2249,7 @@ tasks:
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/screencapture.md"
-    dest: "./resources/[other]/screencapture/PACK_README.md"
+    dest: "./resources/[libs]/screencapture/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/mhacking.md"
@@ -2323,43 +2313,43 @@ tasks:
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/community_bridge.md"
-    dest: "./resources/[other]/community_bridge/PACK_README.md"
+    dest: "./resources/[libs]/community_bridge/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/jim_bridge.md"
-    dest: "./resources/[jimathy]/jim_bridge/PACK_README.md"
+    dest: "./resources/[libs]/jim_bridge/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd_lib.md"
-    dest: "./resources/[samuel]/sd_lib/PACK_README.md"
+    dest: "./resources/[libs]/sd_lib/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/bl_bridge.md"
-    dest: "./resources/[bytelabs]/bl_bridge/PACK_README.md"
+    dest: "./resources/[libs]/bl_bridge/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/ps_lib.md"
-    dest: "./resources/[projectsloth]/ps_lib/PACK_README.md"
+    dest: "./resources/[libs]/ps_lib/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/PolyZone.md"
-    dest: "./resources/[other]/PolyZone/PACK_README.md"
+    dest: "./resources/[libs]/PolyZone/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/qb-interior.md"
-    dest: "./resources/[other]/qb-interior/PACK_README.md"
+    dest: "./resources/[libs]/qb-interior/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/bl_ui.md"
-    dest: "./resources/[bytelabs]/bl_ui/PACK_README.md"
+    dest: "./resources/[libs]/bl_ui/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/bl_dialog.md"
-    dest: "./resources/[bytelabs]/bl_dialog/PACK_README.md"
+    dest: "./resources/[libs]/bl_dialog/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-interact.md"
-    dest: "./resources/[samuel]/sd-interact/PACK_README.md"
+    dest: "./resources/[libs]/sd-interact/PACK_README.md"
     overwrite: true
   - action: copy_path
     src: "./tmp/pack/docs/resources/sd-phone.md"

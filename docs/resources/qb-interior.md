@@ -8,7 +8,7 @@
 | Source | [github.com/qbcore-framework/qb-interior](https://github.com/qbcore-framework/qb-interior) |
 | Version in this pack | commit `0af85e0467` |
 | License | GPL-3.0 |
-| Installed at | `resources/[other]/qb-interior` |
+| Installed at | `resources/[libs]/qb-interior` |
 
 ## What it does
 

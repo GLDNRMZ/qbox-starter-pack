@@ -8,7 +8,7 @@
 | Source | [github.com/Project-Sloth/ps_lib](https://github.com/Project-Sloth/ps_lib) |
 | Version in this pack | commit `03ef1861d3` |
 | License | CC-BY-NC-SA-4.0 |
-| Installed at | `resources/[projectsloth]/ps_lib` |
+| Installed at | `resources/[libs]/ps_lib` |
 
 > **Note:** Non-commercial license: free to use on your server. If you sell anything on your server (Tebex perks, priority queue), read the license or ask the creator first.
 

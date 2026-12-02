@@ -8,7 +8,7 @@
 | Source | [github.com/Byte-Labs-Studio/bl_dialog](https://github.com/Byte-Labs-Studio/bl_dialog) |
 | Version in this pack | release `v1.1.0` |
 | License | MIT |
-| Installed at | `resources/[bytelabs]/bl_dialog` |
+| Installed at | `resources/[libs]/bl_dialog` |
 
 ## What it does
 

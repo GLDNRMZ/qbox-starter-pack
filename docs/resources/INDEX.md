@@ -1,6 +1,6 @@
 # Resources in the pack
 
-Every resource, grouped by what it does. In your server, `resources/` is sorted by creator instead: the "Installed at" line on each page shows where it is. Click a name for how it is set up and how to use it.
+Every resource, grouped by what it does. In your server, `resources/` is sorted by creator instead (libraries in `[libs]`): the "Installed at" line on each page shows where it is. Click a name for how it is set up and how to use it.
 
 ## Overextended core
 
@@ -72,7 +72,7 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 |---|---|---|---|
 | [bob74_ipl](bob74_ipl.md) | Loads GTA Online interiors and map changes (apartments, offices, the LS Car Meet, etc.) | [Bob74](https://github.com/Bob74/bob74_ipl) | `[other]` |
 | [safecracker](safecracker.md) | A safe-cracking minigame used by robberies | [qbox-project](https://github.com/qbox-project/safecracker) | `[qbx]` |
-| [screencapture](screencapture.md) | Takes in-game screenshots for other resources (phone camera, mugshots) | [itschip](https://github.com/itschip/screencapture) | `[other]` |
+| [screencapture](screencapture.md) | Takes in-game screenshots for other resources (phone camera, mugshots) | [itschip](https://github.com/itschip/screencapture) | `[libs]` |
 | [mhacking](mhacking.md) | A hacking minigame used by robberies | [qbox-project](https://github.com/qbox-project/mhacking) | `[qbx]` |
 | [scully_emotemenu](scully_emotemenu.md) | Emotes, walk styles and expressions | [Scullyy](https://github.com/Scullyy/scully_emotemenu) | `[other]` |
 | [ultra-voltlab](ultra-voltlab.md) | A voltage-matching minigame used by robberies | [ultrahacx](https://github.com/ultrahacx/ultra-voltlab) | `[other]` |
@@ -98,16 +98,16 @@ Every resource, grouped by what it does. In your server, `resources/` is sorted 
 
 | Resource | What it does | Creator | Folder |
 |---|---|---|---|
-| [community_bridge](community_bridge.md) | A shared bridge that lets GLDNRMZ resources work on any framework | [TheOrderFivem](https://github.com/TheOrderFivem/community_bridge) | `[other]` |
-| [jim_bridge](jim_bridge.md) | Jimathy's bridge library, required by jim-mining, jim-recycle, jim-payments and jim-chairs | [jimathy](https://github.com/jimathy/jim_bridge) | `[jimathy]` |
-| [sd_lib](sd_lib.md) | Samuel's library, required by sd-parceltheft and some other sd- resources | [Samuels-Development](https://github.com/Samuels-Development/sd_lib) | `[samuel]` |
-| [bl_bridge](bl_bridge.md) | Byte Labs' bridge, required by bl_idcard and bl_houserobbery | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_bridge) | `[bytelabs]` |
-| [ps_lib](ps_lib.md) | Project Sloth's library, required by ps-mdt | [Project-Sloth](https://github.com/Project-Sloth/ps_lib) | `[projectsloth]` |
-| [PolyZone](PolyZone.md) | Zone library still used by ps-dispatch | [mkafrin](https://github.com/mkafrin/PolyZone) | `[other]` |
-| [qb-interior](qb-interior.md) | Interior shells used by gldnrmz-housekeeper's cleaning jobs | [qbcore-framework](https://github.com/qbcore-framework/qb-interior) | `[other]` |
-| [bl_ui](bl_ui.md) | Byte Labs minigames and UI pieces used by other resources (e.g | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_ui) | `[bytelabs]` |
-| [bl_dialog](bl_dialog.md) | NPC dialogue windows, used by GLDNRMZ resources | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_dialog) | `[bytelabs]` |
-| [sd-interact](sd-interact.md) | Floating interaction prompts drawn on objects, used by sd- resources | [Samuels-Development](https://github.com/Samuels-Development/sd-interact) | `[samuel]` |
+| [community_bridge](community_bridge.md) | A shared bridge that lets GLDNRMZ resources work on any framework | [TheOrderFivem](https://github.com/TheOrderFivem/community_bridge) | `[libs]` |
+| [jim_bridge](jim_bridge.md) | Jimathy's bridge library, required by jim-mining, jim-recycle, jim-payments and jim-chairs | [jimathy](https://github.com/jimathy/jim_bridge) | `[libs]` |
+| [sd_lib](sd_lib.md) | Samuel's library, required by sd-parceltheft and some other sd- resources | [Samuels-Development](https://github.com/Samuels-Development/sd_lib) | `[libs]` |
+| [bl_bridge](bl_bridge.md) | Byte Labs' bridge, required by bl_idcard and bl_houserobbery | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_bridge) | `[libs]` |
+| [ps_lib](ps_lib.md) | Project Sloth's library, required by ps-mdt | [Project-Sloth](https://github.com/Project-Sloth/ps_lib) | `[libs]` |
+| [PolyZone](PolyZone.md) | Zone library still used by ps-dispatch | [mkafrin](https://github.com/mkafrin/PolyZone) | `[libs]` |
+| [qb-interior](qb-interior.md) | Interior shells used by gldnrmz-housekeeper's cleaning jobs | [qbcore-framework](https://github.com/qbcore-framework/qb-interior) | `[libs]` |
+| [bl_ui](bl_ui.md) | Byte Labs minigames and UI pieces used by other resources (e.g | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_ui) | `[libs]` |
+| [bl_dialog](bl_dialog.md) | NPC dialogue windows, used by GLDNRMZ resources | [Byte-Labs-Studio](https://github.com/Byte-Labs-Studio/bl_dialog) | `[libs]` |
+| [sd-interact](sd-interact.md) | Floating interaction prompts drawn on objects, used by sd- resources | [Samuels-Development](https://github.com/Samuels-Development/sd-interact) | `[libs]` |
 
 ## Phone & tablet
 

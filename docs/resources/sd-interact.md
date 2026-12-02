@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd-interact](https://github.com/Samuels-Development/sd-interact) |
 | Version in this pack | release `v1.0.2` |
 | License | GPL-3.0 |
-| Installed at | `resources/[samuel]/sd-interact` |
+| Installed at | `resources/[libs]/sd-interact` |
 
 ## What it does
 

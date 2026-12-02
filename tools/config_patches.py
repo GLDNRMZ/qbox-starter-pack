@@ -85,7 +85,7 @@ PATCHES = {
         ],
     },
 
-    '[projectsloth]/ps_lib/Config.lua': {
+    '[libs]/ps_lib/Config.lua': {
         'why': 'banking set to Renewed-Banking and emotes to scully_emotemenu, which this pack uses (defaults: qb-banking, rpemotes).',
         'edits': [
             ('Config.Banking = "qb" -- qb, okok, Renewed, none', 'Config.Banking = "Renewed" -- qb, okok, Renewed, none'),

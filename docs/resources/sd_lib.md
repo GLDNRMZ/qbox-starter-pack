@@ -8,7 +8,7 @@
 | Source | [github.com/Samuels-Development/sd_lib](https://github.com/Samuels-Development/sd_lib) |
 | Version in this pack | commit `a009ce95c1` |
 | License | LGPL-3.0 |
-| Installed at | `resources/[samuel]/sd_lib` |
+| Installed at | `resources/[libs]/sd_lib` |
 
 ## What it does
 

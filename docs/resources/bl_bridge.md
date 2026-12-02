@@ -8,7 +8,7 @@
 | Source | [github.com/Byte-Labs-Studio/bl_bridge](https://github.com/Byte-Labs-Studio/bl_bridge) |
 | Version in this pack | commit `cf425c651f` |
 | License | GPL-3.0 |
-| Installed at | `resources/[bytelabs]/bl_bridge` |
+| Installed at | `resources/[libs]/bl_bridge` |
 
 ## What it does
 

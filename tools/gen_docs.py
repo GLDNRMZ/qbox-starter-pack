@@ -161,7 +161,7 @@ def main():
         credits.setdefault(owner, []).append((rid, res['repo'], license_text(rid, f), version_text(f)))
 
     idx = ['# Resources in the pack', '',
-           'Every resource, grouped by what it does. In your server, `resources/` is sorted by creator instead: the "Installed at" line on each page shows where it is. Click a name for how it is set up and how to use it.', '']
+           'Every resource, grouped by what it does. In your server, `resources/` is sorted by creator instead (libraries in `[libs]`): the "Installed at" line on each page shows where it is. Click a name for how it is set up and how to use it.', '']
     for cat in [CATEGORY[k] for k in CATEGORY if CATEGORY[k] in rows]:
         idx += [f'## {cat}', '', '| Resource | What it does | Creator | Folder |', '|---|---|---|---|', *rows[cat], '']
     open(os.path.join(OUT, 'INDEX.md'), 'w', encoding='utf8', newline='\n').write('\n'.join(idx))

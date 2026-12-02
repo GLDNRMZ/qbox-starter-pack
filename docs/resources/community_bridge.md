@@ -8,7 +8,7 @@
 | Source | [github.com/TheOrderFivem/community_bridge](https://github.com/TheOrderFivem/community_bridge) |
 | Version in this pack | release `0.13.6` |
 | License | GPL-3.0 |
-| Installed at | `resources/[other]/community_bridge` |
+| Installed at | `resources/[libs]/community_bridge` |
 
 ## What it does
 
