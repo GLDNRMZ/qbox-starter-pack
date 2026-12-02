@@ -44,3 +44,5 @@ Only needed if you want players' Steam IDs (for example for bans or whitelists b
 ## Discord link
 
 `qbx:discordLink` in `pack.cfg`: shown by Qbox where it points players to your community.
+
+Next: [6. Making it yours](06-making-it-yours.md)

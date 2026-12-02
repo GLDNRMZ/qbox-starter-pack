@@ -26,13 +26,13 @@ The full list, with what each one does and how to use it, is in [docs/resources/
 3. **Start txAdmin and paste this recipe URL** when it asks for a template:
 
    ```
-   https://raw.githubusercontent.com/GLDNRMZ/qbox-starter-pack/0.1.14/recipe.yaml
+   https://raw.githubusercontent.com/GLDNRMZ/qbox-starter-pack/0.1.15/recipe.yaml
    ```
 
    Step-by-step: [docs/03-install.md](docs/03-install.md).
 4. **Join, make yourself admin and look around.** See [docs/04-first-steps.md](docs/04-first-steps.md).
 
-Optional extras (phone photos, video calls, logging): [docs/05-optional-keys.md](docs/05-optional-keys.md). Problems: [docs/troubleshooting.md](docs/troubleshooting.md).
+Optional extras (phone photos, video calls, logging): [docs/05-optional-keys.md](docs/05-optional-keys.md). Adding your own maps, cars, doors, jobs and prices: [docs/06-making-it-yours.md](docs/06-making-it-yours.md). Problems: [docs/troubleshooting.md](docs/troubleshooting.md).
 
 ## How it works
 

@@ -1,10 +1,10 @@
 {
   "name": "Qbox Starter Pack",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "author": "GLDNRMZ",
   "description": "A ready-to-play Qbox server built from free community resources. Every resource is downloaded from its creator's GitHub at a pinned version.",
   "packRepo": "GLDNRMZ/qbox-starter-pack",
-  "packTag": "0.1.14",
+  "packTag": "0.1.15",
   "base": {"repo": "Qbox-project/txAdminRecipe"},
   "resources": [
     {"id": "cfx-server-data", "repo": "citizenfx/cfx-server-data", "folder": "[cfx-default]", "subpath": "resources", "flatten": true, "docs": false, "remove": ["[gameplay]/chat"]},
