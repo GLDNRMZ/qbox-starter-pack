@@ -184,5 +184,51 @@
     "files": [
       "https://trclassic.gitbook.io/trclassic/tr-lumberjack-v2/items.md"
     ]
+  },
+  "md-jobs": {
+    "credit": "Mustachedom/md-jobs (GPL-3.0): drinks and ingredients for Vanilla Unicorn and Tequi-la-la, from its items/*/ox.md files",
+    "only": [
+      "tequila",
+      "rum",
+      "gin",
+      "lime",
+      "lemon",
+      "orange",
+      "sugar",
+      "salt",
+      "ice",
+      "tonic_water",
+      "ecola",
+      "ginger_ale",
+      "bitters",
+      "grenadine",
+      "vermouth",
+      "simple_syrup",
+      "vodka_soda",
+      "moscow_mule",
+      "tequila_sunrise",
+      "whiskey_sour",
+      "gin_and_tonic",
+      "rum_and_coke",
+      "gin_fizz",
+      "rum_punch",
+      "screwdriver",
+      "mojito",
+      "daiquiri",
+      "ambeer",
+      "dusche",
+      "logger",
+      "patochebeer",
+      "pisswaser",
+      "pisswaser_light",
+      "pisswaser_dark"
+    ],
+    "files": [
+      "[other]/md-jobs/items/Morpheous Pub/ox.md",
+      "[other]/md-jobs/items/Limeys/ox.md",
+      "[other]/md-jobs/items/Bean Machine/ox.md",
+      "[other]/md-jobs/items/Burger Shot/ox.md",
+      "[other]/md-jobs/items/Hookies/ox.md"
+    ]
   }
 }

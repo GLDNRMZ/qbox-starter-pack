@@ -4,6 +4,46 @@ Keys are paths relative to the server's resources folder. `why` goes in the file
 """
 
 PATCHES = {
+    '[other]/md-jobs/shared/config.lua': {
+        'why': "Qbox mode, and business money goes through the bank's Renewed-Banking exports, which lwk_bank answers (defaults: qb, qb banking).",
+        'edits': [
+            ("Config.Framework = 'qb'", "Config.Framework = 'qbx'"),
+            ("Config.Banking = 'qb'", "Config.Banking = 'renewed'"),
+        ],
+    },
+
+    '[other]/md-jobs/fxmanifest.lua': {
+        'why': ("loads Qbox's player data (needed in qbx mode), and runs only the two businesses set in GTA's own interiors, "
+                "Vanilla Unicorn and Tequi-la-la. The other locations need custom interiors (MLOs), and its default Burger Shot "
+                "would clash with randol_burgershot."),
+        'edits': [
+            ("    -- '@qbx_core/modules/playerdata.lua', -- uncomment out if you're using qbx",
+             "    '@qbx_core/modules/playerdata.lua',"),
+            ("    'server/locations/**.lua',",
+             "    'server/unusedLocations.lua/vu_base.lua',\n    'server/unusedLocations.lua/tequilala_base.lua',"),
+        ],
+    },
+
+    '[other]/md-jobs/server/unusedLocations.lua/vu_base.lua': {
+        'why': ("the catering van is keyed by job name, as md-jobs reads it (the original had no key, so catering could not spawn a van), "
+                "and cocktails use scully_emotemenu's Bartender emote (the `cocktail` emote is not in scully)."),
+        'edits': [
+            ('re', r"Van = (\{model = 'burrito'[^\n]*?VUCATER[^\n]*?\})", r"Van = { vu = \1 }"),
+            ('re', r"anim = 'cocktail'", "anim = 'bartender'"),
+        ],
+    },
+
+    '[other]/md-jobs/server/unusedLocations.lua/tequilala_base.lua': {
+        'why': ("the catering van is keyed `tequilala` (it was `vu`), the tills use the `Tills` key md-jobs reads (as `till` they never appeared, "
+                "so there was no till or boss menu), and beer is left to jim-consumables, which already handles it."),
+        'edits': [
+            ("            vu = {model = 'burrito', label = 'Burrito', plate = 'TEQCATER',",
+             "            tequilala = {model = 'burrito', label = 'Burrito', plate = 'TEQCATER',"),
+            ("        till = {", "        Tills = {"),
+            ("        beer = {anim = 'drink', label = 'Drinking', add = {thirst = 10}},\n", ""),
+        ],
+    },
+
     '[other]/xrb-hunting/server.lua': {
         'why': "selling pays into Qbox's cash item (`money`). The original added an item named `cash`, which does not exist in Qbox, so sellers lost their goods and got nothing.",
         'edits': [

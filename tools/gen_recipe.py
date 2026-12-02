@@ -142,8 +142,9 @@ def main():
     # ---- pack overlays: pre-tuned configs, items, jobs ----
     r.comment('Item images: each creator ships icons for their items; Qbox images are kept when names clash')
     for res in pack['resources']:
-        if res.get('images'):
-            r.task('copy_path', src=f"./resources/{res['folder']}/{res['id']}/{res['images']}",
+        imgs = res.get('images') or []
+        for img_dir in ([imgs] if isinstance(imgs, str) else imgs):
+            r.task('copy_path', src=f"./resources/{res['folder']}/{res['id']}/{img_dir}",
                    dest='./resources/[ox]/ox_inventory/web/images', overwrite=False)
 
     # Icon packs only fill items that still have no picture: existing images are never replaced, so

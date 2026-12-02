@@ -22,6 +22,7 @@ Run through this on a fresh install before each release. Note anything that fail
 - [ ] Fuel, seatbelt (**B**), vehicle menu (**End**).
 - [ ] Bank / ATM (lwk_bank): get a card, set a PIN, use an ATM. A police/EMS boss sees the job account. jim-payments receipts cash in at the Pacific Bank window. A sale at the dealership pays the dealership account.
 - [ ] Customs (bl_customs) charges at public shops and is free for police at Mission Row. Car wash (randol_carwash) charges $50.
+- [ ] Businesses (md-jobs): `setjob <id> vu 3`, then at the Vanilla Unicorn buy ingredients, make a cocktail, use the till, open the boss menu from the till and hire a second player. Catering spawns the van. Same at Tequi-la-la (pour beer, till, boss menu).
 - [ ] Civilian jobs: hunting (buy knife + musket, skin, sell for cash), lumberjack (rent van, chop, sell), IT repair (part from Digital Den), food delivery, car delivery (keys work), parcel delivery (ox_target pick-up pays).
 - [ ] Eating a sandwich while sitting keeps you seated (jim-consumables). Mechanic job vehicles at Benny's (jim-jobgarage).
 - [ ] Item images show for items from every category (phone, mining, Burgershot, chairs, fishing, trash).

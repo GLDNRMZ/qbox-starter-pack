@@ -148,6 +148,12 @@ Licenses are as found in each release. Where a creator's README sets its own ter
 |---|---|---|
 | [mt_lib](https://github.com/MT-Scripts/mt_lib) | GPL-3.0 | commit `8978039de7` |
 
+## [Mustachedom](https://github.com/Mustachedom)
+
+| Resource | License | Version |
+|---|---|---|
+| [md-jobs](https://github.com/Mustachedom/md-jobs) | GPL-3.0 | commit `863d0fb097` |
+
 ## [overextended](https://github.com/overextended)
 
 | Resource | License | Version |

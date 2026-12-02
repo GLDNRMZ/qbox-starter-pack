@@ -1028,6 +1028,314 @@ return {
     	}
     },
 
+    -- ===== md-jobs =====
+    -- Mustachedom/md-jobs (GPL-3.0): drinks and ingredients for Vanilla Unicorn and Tequi-la-la, from its items/*/ox.md files
+    ["ambeer"] = {
+        label = 'Ambeer',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'ambeer.png' }
+    },
+
+    ["bitters"] = {
+        label = 'Bitters',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'bitters.png' }
+    },
+
+    ["daiquiri"] = {
+        label = 'Daiquiri',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'daiquiri.png' }
+    },
+
+    ["dusche"] = {
+        label = 'Dusche',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'dusche.png' }
+    },
+
+    ["ecola"] = {
+        label = 'Ecola',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'ecola.png' }
+    },
+
+    ["gin"] = {
+        label = 'Gin',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'gin.png' }
+    },
+
+    ["ginger_ale"] = {
+        label = 'Ginger Ale',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'ginger_ale.png' }
+    },
+
+    ["gin_and_tonic"] = {
+        label = 'Gin And Tonic',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'gin_and_tonic.png' }
+    },
+
+    ["gin_fizz"] = {
+        label = 'Gin Fizz',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'gin_fizz.png' }
+    },
+
+    ["grenadine"] = {
+        label = 'Grenadine',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'grenadine.png' }
+    },
+
+    ["ice"] = {
+        label = 'Ice',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'ice.png' }
+    },
+
+    ["lemon"] = {
+        label = 'Lemon',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'lemon.png' }
+    },
+
+    ["lime"] = {
+        label = 'Lime',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'lime.png' }
+    },
+
+    ["logger"] = {
+        label = 'Logger',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'logger.png' }
+    },
+
+    ["mojito"] = {
+        label = 'Mojito',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'mojito.png' }
+    },
+
+    ["moscow_mule"] = {
+        label = 'Moscow Mule',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'moscow_mule.png' }
+    },
+
+    ["orange"] = {
+        label = 'Orange',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'orange.png' }
+    },
+
+    ["patochebeer"] = {
+        label = 'Patochebeer',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'patochebeer.png' }
+    },
+
+    ["pisswaser"] = {
+        label = 'Pisswaser',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'pisswaser.png' }
+    },
+
+    ["pisswaser_dark"] = {
+        label = 'Pisswaser Dark',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'pisswaser_dark.png' }
+    },
+
+    ["pisswaser_light"] = {
+        label = 'Pisswaser Light',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'pisswaser_light.png' }
+    },
+
+    ["rum"] = {
+        label = 'Rum',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'rum.png' }
+    },
+
+    ["rum_and_coke"] = {
+        label = 'Rum And Coke',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'rum_and_coke.png' }
+    },
+
+    ["rum_punch"] = {
+        label = 'Rum Punch',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'rum_punch.png' }
+    },
+
+    ["salt"] = {
+        label = 'Salt',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'salt.png' }
+    },
+
+    ["screwdriver"] = {
+        label = 'Screwdriver',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'screwdriver.png' }
+    },
+
+    ["simple_syrup"] = {
+        label = 'Simple Syrup',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'simple_syrup.png' }
+    },
+
+    ["sugar"] = {
+        label = 'Sugar',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'sugar.png' }
+    },
+
+    ["tequila"] = {
+        label = 'Tequila',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'tequila.png' }
+    },
+
+    ["tequila_sunrise"] = {
+        label = 'Tequila Sunrise',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'tequila_sunrise.png' }
+    },
+
+    ["tonic_water"] = {
+        label = 'Tonic Water',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'tonic_water.png' }
+    },
+
+    ["vermouth"] = {
+        label = 'Vermouth',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'vermouth.png' }
+    },
+
+    ["vodka_soda"] = {
+        label = 'Vodka Soda',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'vodka_soda.png' }
+    },
+
+    ["whiskey_sour"] = {
+        label = 'Whiskey Sour',
+        description = "",
+        weight = 100,
+        stack = true,
+        close = true,
+        client = { image = 'whiskey_sour.png' }
+    },
+
     -- ===== sd-phone =====
     -- Samuels-Development/sd-phone (GPL-3.0). From https://docs.samueldev.shop/resources/phone/installation
     ['phone_black'] = {
@@ -3967,4 +4275,6 @@ return {
     ['motherboard'] = { label = 'Motherboard', weight = 800, stack = true, close = true, description = 'A replacement motherboard.' },
 
     ['thermal_paste'] = { label = 'Thermal Paste', weight = 50, stack = true, close = true, description = 'For CPU cooling repairs.' },
+
+    ['soda_water'] = { label = 'Soda Water', weight = 300, stack = true, close = true, description = 'Fizzy water for mixed drinks.' },
 }

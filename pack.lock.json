@@ -451,6 +451,12 @@
       ]
     }
   },
+  "md-jobs": {
+    "repo": "Mustachedom/md-jobs",
+    "branch": "main",
+    "commit": "863d0fb097176c822777943606ca379252eab221",
+    "release": null
+  },
   "mhacking": {
     "repo": "qbox-project/mhacking",
     "branch": "main",

@@ -63,4 +63,7 @@ return {
 ['power_supply'] = { label = 'Power Supply', weight = 1500, stack = true, close = true, description = 'A replacement PSU.' },
 ['motherboard'] = { label = 'Motherboard', weight = 800, stack = true, close = true, description = 'A replacement motherboard.' },
 ['thermal_paste'] = { label = 'Thermal Paste', weight = 50, stack = true, close = true, description = 'For CPU cooling repairs.' },
+
+-- md-jobs: Vanilla Unicorn's cocktail mixer (no md-jobs item file defines it)
+['soda_water'] = { label = 'Soda Water', weight = 300, stack = true, close = true, description = 'Fizzy water for mixed drinks.' },
 }

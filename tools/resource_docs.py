@@ -434,4 +434,21 @@ DOCS = {
         'pack': ['Job cars get keys through qbx_vehiclekeys (its key setting was off), and debug logging is off.'],
         'notes': ['Pay, deposit, damage penalties, cars and locations are in `shared/config.lua`.'],
     },
+
+    # ------------------------------------------------------------------ added in 0.1.11 (businesses)
+    'md-jobs': {
+        'what': 'Player-run businesses: hireable jobs at the **Vanilla Unicorn** (cocktail bar) and **Tequi-la-la** (rock bar), with crafting stations, ingredient stores, tills, stashes, NPC catering orders and an after-hours shop.',
+        'play': ['**Staff:** clock in, make drinks at the bar stations (Vanilla Unicorn: cocktails, coffee and ice from ingredients bought behind the bar; Tequi-la-la: draught beers), and sell them at the till.',
+                 '**Catering:** from the till, take a big NPC order, collect the catering van, deliver it and earn a commission.',
+                 '**Customers:** when nobody is working, an NPC by the door runs the after-hours shop.',
+                 '**Managers:** hire, fire, promote and manage the business account from the boss menu at the till.'],
+        'pack': ["Runs the two businesses that are set in GTA's own interiors. md-jobs' other locations need custom interiors (MLOs), and its default Burger Shot would clash with randol_burgershot, so they are off.",
+                 'Jobs `vu` and `tequilala` added to `jobs.lua` (4 ranks each; the top rank is the boss).',
+                 'Its drink and ingredient items and images are added to ox_inventory.',
+                 'Fixed in its location files: both catering vans were filed under the wrong key, so catering could not spawn a van, and Tequi-la-la\'s tills used the wrong key, so it had no till or boss menu.',
+                 "Set to Qbox mode; business money goes through the bank (lwk_bank). Cocktails use scully_emotemenu's Bartender emote."],
+        'notes': ['**Give a business its first manager:** in the txAdmin Live Console, `setjob <player id> vu 3` (or `tequilala 3`). The manager then hires everyone else from the till.',
+                  'Recipes, prices, stations and catering are in `server/unusedLocations.lua/vu_base.lua` and `tequilala_base.lua`. Its own settings are in `shared/config.lua`.',
+                  "**Adding more businesses later:** md-jobs has ready-made Bean Machine, Pop's Diner, Limey's, uWu Café, Pizza This and more in `server/unusedLocations.lua/`. Each needs its custom interior (MLO) installed, then the file added to `fxmanifest.lua` and its items from `items/`."],
+    },
 }

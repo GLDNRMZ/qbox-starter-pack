@@ -110,7 +110,8 @@ def render(res, f, d):
         shown = ', '.join(f'`{i}`' for i in f['items'][:8]) + (f' and {n - 8} more' if n > 8 else '')
         pack_lines.append(f'Items added to ox_inventory: {shown}.')
     if res.get('images') and not any('image' in x.lower() for x in d.get('pack', [])):
-        pack_lines.append(f"Item images from `{res['images']}/` are copied into `ox_inventory/web/images`.")
+        dirs = [res['images']] if isinstance(res['images'], str) else res['images']
+        pack_lines.append('Item images from ' + ', '.join(f'`{x}/`' for x in dirs) + ' are copied into `ox_inventory/web/images`.')
     if f['overrides']:
         pack_lines.append('Files replaced with the pack\'s version: ' + ', '.join(f'`{o}`' for o in f['overrides']) + '.')
     if pack_lines:
